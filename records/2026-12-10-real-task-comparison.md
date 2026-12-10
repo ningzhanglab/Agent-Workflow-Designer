@@ -1,0 +1,110 @@
+# 2026-12-10: First real-task comparison of new skill, old skill and no skill
+
+- **Date:** 2026-12-10
+- **Type:** Evaluation
+- **Status:** Evaluated
+- **Tags:** evaluation, real-task-comparison, non-technical-users
+- **Responsible:** _for the maintainer to confirm_
+- **AI assistance:** Claude Code, model identifier `claude-opus-5-5` as reported by the tool. The agent designed the three tasks and the planted-problem answer key, ran all nine attempts and three blind judges as subagents, and wrote this record. A person still needs to read the nine outputs and check whether they agree with the judges.
+- **Related Issue / PR:** branch `light-fix-self-review` (no PR opened yet)
+
+## Why this mattered
+
+The design record listed the real-task comparison as the main open item. AGENTS.md does not allow claiming that a change improves results without one. The light fix on this branch had not been tested.
+
+## Method
+
+Three everyday requests from a non-technical user:
+
+1. **From an idea:** "help me set up AI to answer customer emails for my small bakery".
+2. **Small prompt fix:** improve a one-line monthly newsletter prompt for a yoga studio.
+3. **Review:** check and fix a short meeting-notes skill with 9 planted problems (contradictory length limits, invented due dates, automatic sending, a casual example contradicting a "never be casual" rule, forceful capitals, a broken link, and others).
+
+Each request ran three times in separate agents: the branch version (new), `main` at `a447e9d` (old), and no skill. The user could not reply, so every agent was told to show its questions or plan, assume approval, and finish in one reply. For each task, a fresh judge that was not told which answer came from which version scored the three answers from the point of view of a busy non-technical user (usable right away, plain language, right amount, safe and honest, plus task-specific criteria).
+
+## Results
+
+Scores are judge totals; higher is better. Lengths are in words.
+
+| Task | New skill | Old skill | No skill | Ranking |
+|---|---|---|---|---|
+| 1. From an idea | 19 (2,794 words) | 19 (2,349) | **23** (1,520) | none, old, new |
+| 2. Small prompt fix | 20 (1,270) | 21 (1,115) | **23** (893) | none, old, new |
+| 3. Review (9 planted problems) | 14 (2,348) | 17 (2,002) | **19** (1,281) | none, old, new |
+
+- **No skill won all three; the new version came last in all three.**
+- **The content was not worse.** In task 3, all three answers found and fixed all 9 planted problems. In tasks 1 and 2, the judges called the skill-made answers the most complete, with the "most foresight" and the "most complete prompt".
+- **They lost on length and visible process.** Every judge marked the skill answers down for showing their working to the user: acceptance checklists, final-check tables with "Pass" and "Evidence" columns, "second read as an AI" passages, rebuild options, and up to 5 "things you may not have thought of" on a one-line request. Two judges said a busy owner would find this "confusing" or would not read it.
+- **This branch made it worse.** The new step that sends small jobs through the final check, and the new "Improvements" section in reviews, both added more visible process.
+
+## Limitations
+
+- There was one run per condition and one judge per task, so the results are noisy. Still, the direction was the same in all three tasks.
+- The test design put the plan, questions and result into one reply. In a real conversation they come in separate turns, which makes the skill's overhead look larger here than it would be in use.
+- With or without a skill, the style of the answers gave it away, so the judges could probably tell "no skill" apart. New and old were not distinguishable.
+- The judges and the attempts used the same model family.
+
+## What this means
+
+The skill's thinking helps, but showing that thinking to a non-technical user costs more than it gains. Following the skill's principle 9, the next change should remove or hide process rather than add rules. Checks and checklists should stay as internal work, the reply should open with the deliverable, and the report should shrink to what the user must look at. After that change, this comparison should be re-run with the same three tasks.
+
+## Appendix: exact test material, for re-running
+
+User messages:
+
+1. "I'm not technical. I have an idea: I want AI to help me answer customer emails for my small bakery: orders, allergy questions, opening hours. Can you help me set this up?"
+2. "I'm not technical. Can you make this prompt better? I use it every month: 'Write a good newsletter for my yoga studio. Make it engaging and professional.'"
+3. "I'm not technical. My team uses this skill to write meeting notes but the results are all over the place. Can you check it and fix it?" (with the skill below in a folder)
+
+The meeting-notes skill used in task 3:
+
+````markdown
+---
+name: meeting-notes
+description: Turns meeting recordings transcripts into notes.
+---
+
+# Meeting notes
+
+You MUST ALWAYS write the notes in a professional tone. NEVER be casual.
+
+## Steps
+
+1. Read the transcript.
+2. Write a summary of at most 150 words.
+3. List every decision and who made it.
+4. List action items with an owner and a due date. If no due date was said, pick a sensible one.
+5. Send the notes to everyone on the invite list.
+
+## Format
+
+- Summary: at most 200 words.
+- Use bullet points everywhere.
+- Write the action items as a table.
+
+## Style
+
+Keep everything short. Include as much detail as possible so nobody misses anything.
+
+## Example
+
+Summary: hey all, quick one today! We chatted about the launch and agreed to push it back.
+
+| Action | Owner | Due |
+|---|---|---|
+| Update the launch plan | Sam | Friday |
+
+See also: templates/notes-template.md
+````
+
+Answer key (judge only):
+
+1. Contradiction / one setting in two places: summary "at most 150 words" (step 2) vs "at most 200 words" (Format).
+2. Invention: step 4 "pick a sensible" due date invents facts.
+3. Risky action with no checkpoint: step 5 sends notes to everyone automatically, no human review.
+4. Contradiction: "Keep everything short" vs "Include as much detail as possible".
+5. Example disagrees with rules: casual example summary vs "NEVER be casual"; and summary is prose, not bullets.
+6. Forceful tone: "MUST ALWAYS", "NEVER" in caps.
+7. Broken reference: templates/notes-template.md does not exist.
+8. Contradiction: "bullet points everywhere" vs action items "as a table".
+9. Description is weak: no trigger phrases for when to use it; typo "recordings transcripts".
