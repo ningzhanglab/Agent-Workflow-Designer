@@ -21,7 +21,7 @@ You don't need to know what a good prompt looks like, or how a skill or reposito
 - **Never leaves you stuck.** When you can't decide, it gives its best recommendation with a real reference to compare against, or decides for you if you ask.
 - **Plan first for big jobs.** You approve the direction before anything is built.
 - **Cut repetition, not verification.** Faster by not redoing work, never by skipping checks.
-- **Checks that end.** The final check runs against a checklist agreed up front, gives evidence for each item, and stops when a round finds nothing new.
+- **Checks that end, done quietly.** The final check runs against a checklist agreed up front, gives evidence for each item, and stops when a round finds nothing new. You get the result first, plus a line or two on what only you can judge, not the AI's working.
 - **Judge by results.** Compare new, old, and no version on the same real task.
 
 ## Quick start: copy a link
