@@ -6,7 +6,7 @@
 - **Tags:** evaluation, real-task-comparison, non-technical-users
 - **Responsible:** _for the maintainer to confirm_
 - **AI assistance:** Claude Code, model identifier `claude-opus-5-5` as reported by the tool. The agent designed the three tasks and the planted-problem answer key, ran all nine attempts and three blind judges as subagents, and wrote this record. A person still needs to read the nine outputs and check whether they agree with the judges.
-- **Related Issue / PR:** branch `light-fix-self-review` (no PR opened yet)
+- **Related Issue / PR:** None. Branch `light-fix-self-review` was merged directly to `main` at the maintainer's request.
 
 ## Why this mattered
 
