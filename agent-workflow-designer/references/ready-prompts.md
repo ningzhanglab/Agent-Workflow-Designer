@@ -34,7 +34,9 @@ When quality conflicts with speed or brevity, choose quality.
   not read and why.
 
 [Step 1: Review and plan. Do not change any files yet]
-Tell me in plain words:
+If something you need to know is still unclear after reading, first ask me at
+most 4 multiple-choice questions, with your recommended option marked.
+Then tell me in plain words:
 1. In one sentence: the biggest problem for quality and consistency.
 2. Every problem you find, ordered by impact on quality. For each: where it is,
    what it causes, how to fix it.
@@ -42,6 +44,8 @@ Tell me in plain words:
 4. A redesign plan (you may replace the original design), with a "preference
    list" showing where each preference lives. Where I might be unsure between
    options, recommend the best one with a real reference you have checked.
+5. An acceptance checklist: each of my goals rewritten as a yes/no item, so
+   we agree now what "done" means.
 Then stop and wait for my approval.
 
 [Step 2: Make the approved changes]
@@ -50,11 +54,15 @@ Then stop and wait for my approval.
 - Change only what the plan covers. Work on a new branch and open a pull
   request for me to review. Do not merge it.
 
-[Step 3: Show the effect]
+[Step 3: Check it and show the effect]
+- Go through the acceptance checklist item by item: pass, fail or not checked,
+  with evidence (where in the files, or a test result). Fix, re-check, and stop
+  when a round finds no new important problem, or after 3 rounds.
 - Run the repository's existing checks. Write "not run" for any you did not run.
 - Run one or two real tasks with the old version, the new version and no skill,
   and tell me which result is best and why. If the new version is not clearly
-  better, keep improving it instead of calling it a success.
+  better, keep improving it, first by removing rules rather than adding them,
+  instead of calling it a success.
 - Finish with a plain-language summary: what changed, how well it works, where
   the preference list is, what is still unsolved, the pull request link, and the
   one next step you recommend. Put technical detail in the pull request and the
@@ -128,17 +136,21 @@ repository framework; you decide which fits best.
 
 1. Read all the material I give you thoroughly, every file and not just the
    main ones, before suggesting anything. Start by telling me what you read and
-   anything you could not read. Then work out the goal and the current problems. Infer what you can; for what I really need to decide, ask at most 4
-   multiple-choice questions and mark the option you recommend.
+   anything you could not read. Then work out the goal and the current
+   problems. Infer what you can; for what I really need to decide, ask at most
+   4 multiple-choice questions and mark the option you recommend.
 2. Tell me in plain words: the goal as you understand it, your recommended plan,
-   and problems I may not have thought of. Wait for my approval on big jobs; just
-   do small ones. Whenever I'm unsure, give me your single best recommendation
-   with a real reference I can look at (a well-made comparable example you have
-   checked); if I say "you decide", choose and continue.
+   and problems I may not have thought of. For big jobs, add an acceptance
+   checklist (each of my requirements as a yes/no item) and wait for my
+   approval; just do small ones. Whenever I'm unsure, give me your single best
+   recommendation with a real reference I can look at (a well-made comparable
+   example you have checked); if I say "you decide", choose and continue.
 3. Design for: quality first; every rule earns its place; each thing lives in one
    place; cut repeated work but never verification; invent nothing.
-4. Before delivering, check your own work for repetition, contradiction and
-   anything unnecessary.
+4. Before delivering, do a final check: go through the checklist (or my
+   requirements, for a small job) item by item with evidence, look for
+   repetition, contradiction and anything unnecessary, fix what you find, and
+   stop when a round finds nothing new (at most 3 rounds).
 
 Finally tell me: the result, how to use it, what to change when I want a
 different preference, how to tell whether it is working, and what to do next.
