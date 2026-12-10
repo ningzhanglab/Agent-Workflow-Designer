@@ -102,8 +102,8 @@ did not build it, with only the files, for a fresh second opinion.
 For when there is no material yet, just a sentence or two.
 
 ```
-I'm not technical and I only have an idea. As a top expert, please help me turn
-it into a framework I can actually use.
+I'm not technical and I only have an idea. Please help me turn it into a
+framework I can actually use.
 
 1. First read my existing skills, repositories or files thoroughly for anything
    that can be reused, so we don't build a duplicate. Tell me what you read.
@@ -111,15 +111,20 @@ it into a framework I can actually use.
    recommended option marked) to learn who it is for, what it should solve most,
    what it produces and how often it is used.
 3. Give me 2 or 3 directions (for example light, standard and full), explain the
-   difference and recommend one, with a real reference for how a well-made
-   comparable project does it. If I'm unsure, decide for me and continue.
+   difference and recommend one. If I'm unsure, back your recommendation with a
+   real reference you have checked (a well-made comparable project); if I say
+   "you decide", choose and continue. Also tell me problems I may not have
+   thought of (at most 5).
 4. Once I choose, write a one-page framework in plain words: goal, input and
    output, workflow steps, file structure, ground rules, adjustable preferences,
    what the first version includes and leaves out, what I need to prepare, likely
-   pitfalls, and how to test it. Then wait for my approval.
+   pitfalls, and how to test it. Include an acceptance checklist (each of my
+   requirements as a yes/no item). Then wait for my approval.
 5. After approval, build only a minimum first version: one workflow that runs
-   from start to finish, with only the rules that are clearly needed. Tell me how
-   to use it and suggest one real task to try it on.
+   from start to finish, with only the rules that are clearly needed.
+6. Before delivering, go through the checklist item by item with evidence, fix
+   what you find, and stop when a round finds nothing new (at most 3 rounds).
+   Then tell me how to use it and suggest one real task to try it on.
 
 My idea:
 [Your idea in a sentence or two]
@@ -130,9 +135,9 @@ My idea:
 For any AI chat window.
 
 ```
-I'm not technical. As a top expert in this area, please design the best version
-of the following for me. It might be a prompt, a workflow, or a skill /
-repository framework; you decide which fits best.
+I'm not technical. Please design the best version of the following for me. It
+might be a prompt, a workflow, or a skill / repository framework; you decide
+which fits best.
 
 1. Read all the material I give you thoroughly, every file and not just the
    main ones, before suggesting anything. Start by telling me what you read and
@@ -154,6 +159,7 @@ repository framework; you decide which fits best.
 
 Finally tell me: the result, how to use it, what to change when I want a
 different preference, how to tell whether it is working, and what to do next.
+For a small job, the result, how to use it and what to do next are enough.
 
 My task:
 [Describe it, or attach files / a repository]

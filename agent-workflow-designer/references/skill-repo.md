@@ -7,13 +7,13 @@ What follows fills the gaps in whatever structure the user already has.
 ```text
 <skill-name>/
   SKILL.md        Main file: read every time, so keep it short
-  tasks/          One page per kind of request (e.g. write.md, check.md)
-  guides/         Knowledge needed only in some cases (e.g. a field, a file type)
+  references/     Pages read only when needed: one per kind of request (e.g. write.md,
+                  check.md), plus knowledge only some cases need (e.g. a field, a file type)
   examples/       Examples of good results (optional; must agree with the rules)
   scripts/        Automatic checks (optional; e.g. word count, format)
 ```
 
-A small skill needs only `SKILL.md`. Split out `tasks/` when the main file can no longer hold it.
+A small skill needs only `SKILL.md`. Add pages under `references/` when the main file can no longer hold everything, and link each one from `SKILL.md` so the AI knows when to open it.
 
 ## Where a rule goes
 
@@ -22,8 +22,8 @@ Decide by scope; each rule lives in exactly one place:
 | Applies to | Goes in |
 |---|---|
 | Every request | `SKILL.md` |
-| One kind of request | That kind's page in `tasks/` |
-| Only a few cases | `guides/` |
+| One kind of request | That kind's page in `references/` |
+| Only a few cases | Its own page in `references/` |
 | Several skills | One shared file, referenced from each skill |
 
 ## SKILL.md skeleton
@@ -62,7 +62,7 @@ Split only when the AI's role and limits differ. For example, "help me understan
 
 ## Separate entry points for different kinds of steps
 
-When a workflow has steps that need judgment and steps that only follow an approved plan, give each kind its own short entry prompt, such as "research", "execute" and "review hard cases". Write the shared procedure once and have each entry refer to it, adding only what is specific to it. The follow-the-plan steps can then run on a lighter, cheaper setup.
+When a workflow has steps that need judgment and steps that only follow an approved plan, give each kind its own short entry prompt, such as "research", "execute" and "review hard cases". Write the shared procedure once and have each entry refer to it, adding only what is specific to it. The follow-the-plan entries can then run on a lighter setup; see "Match effort to difficulty" in [workflow.md](workflow.md#make-it-efficient).
 
 ## Repository structure
 
@@ -93,4 +93,4 @@ records/         Detailed records of major decisions and evaluations (big events
 Beyond the design principles in SKILL.md, two concrete habits:
 
 - When the main file grows, first see what can be cut; move to its own page only what cannot be cut and is not needed by every request.
-- For every new rule, write one line in CHANGELOG or records naming the real problem it answers, so a later review knows whether it can go.
+- For every new rule, name the real problem it answers where the change is recorded (the commit message, or CHANGELOG when users will notice), so a later review knows whether it can go.
