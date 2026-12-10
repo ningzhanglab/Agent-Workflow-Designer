@@ -1,6 +1,6 @@
 # Agent instructions
 
-These instructions apply to AI agents maintaining **this repository**. When this starter is copied into a new project, review and tailor them to that project's scope, tools, data, and risks before making substantive changes. Agent tools differ: do not assume this file is automatically loaded. Explicitly read it at the start of work. `CLAUDE.md` and `.github/copilot-instructions.md` only point here; put rules in this file, not in those pointers, so they cannot drift apart.
+These instructions apply to AI agents maintaining **Agent Workflow Designer**, a public Claude skill that helps non-technical users design prompts, workflows, skills and repositories. Agent tools differ: do not assume this file is automatically loaded. Explicitly read it at the start of work. `CLAUDE.md` and `.github/copilot-instructions.md` only point here; put rules in this file, not in those pointers, so they cannot drift apart.
 
 ## Priorities
 
@@ -9,6 +9,18 @@ These instructions apply to AI agents maintaining **this repository**. When this
 3. Prefer correct, reproducible, beginner-accessible explanations when the project's intended audience includes beginners.
 4. Never fabricate test results, data, citations, screenshots, links, capabilities, or completed actions.
 5. Protect secrets, confidential information, private course or research data, and third-party rights.
+
+## Project rules: the skill
+
+The skill is the folder `agent-workflow-designer/`. Users install it by zipping or copying that folder; there is no build step.
+
+- **Public and generic.** The repository is public and in English. No personal, client, company or private-repository information goes into any tracked file; examples use generic scenarios.
+- **The skill follows its own principles.** Changes must respect the design principles in `agent-workflow-designer/SKILL.md`, in particular: a new rule needs a real observed problem or a maintainer's request; each rule and setting lives in one place.
+- **Settings live only in the Defaults section of `SKILL.md`.** Other pages refer to Defaults instead of restating numbers or preferences. This includes the main-file length guidance, which applies to this skill's own `SKILL.md`.
+- **`references/ready-prompts.md` is a deliberate copy** of the process in `SKILL.md`, because those prompts must work without the skill installed. Whenever the steps or Defaults in `SKILL.md` change, update `ready-prompts.md` in the same commit, and update the README's list of prompts if one is added or removed.
+- **Keep the README in step with the skill.** The README's capability table, principles, prompt list and folder structure describe the skill; change them in the same commit as the skill.
+- **Checks before committing a skill change:** no non-English text in the skill or README, no private names or details, every relative link resolves. Report them as Pass, Fail or Not run.
+- **Quality claims need a real-task comparison.** Structural checks do not show the skill works. Before claiming a change improves results, run the same real task with the new version, the previous version and no skill, and record the outcome in `records/`.
 
 ## Development workflow
 

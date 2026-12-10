@@ -1,0 +1,78 @@
+# Designing a framework from just an idea
+
+The user has a one-sentence idea, such as "I want AI to help my team write weekly client reports", with no material and no details. Your job is to turn the idea into a complete framework that can actually be used.
+
+## Step 1: Check what already exists
+
+Before designing anything new, read what the user already has (existing skills, repositories, files, similar past work) as thoroughly as ground rule 2 in SKILL.md requires.
+
+- If something already covers part of the idea, extend it rather than building a duplicate.
+- Reuse existing rules, style and folder conventions so the new piece fits with the old.
+- Tell the user in one sentence what can be reused and why.
+
+## Step 2: Ask one round of multiple-choice questions
+
+Follow the question limits in Defaults. Ask only what would change the framework, usually:
+
+1. **Who will use it?** Me / My team / Clients or customers / The public
+2. **What should it solve most?** Consistent quality / Saving time / One shared way of working / Something new
+3. **What does it produce?** A document / A spreadsheet / Images / Chat answers / A bundle of files
+4. **How often?** Once / Weekly or daily / Once per client or project
+
+A one-off small job does not need a framework; one prompt is enough. Tell the user so, then follow [prompt.md](prompt.md).
+
+## Step 3: Offer 2 to 3 directions
+
+Develop the idea into clearly different directions (how many: see Defaults), for example "light: one prompt", "standard: one skill", "full: a skill plus a workflow plus a reference library". For each, write one sentence: what it is, when it fits, how much effort it takes. Recommend one and say why.
+
+## Step 4: A one-page framework
+
+Once the user picks a direction, write a one-page framework in plain words and wait for approval:
+
+| Part | What to write |
+|---|---|
+| One-sentence goal | Who it is for and what problem it solves |
+| Input and output | What material the user provides; what it produces and in what format |
+| Workflow | A 3 to 6 step table: what each step does, what it hands over, who approves; see [workflow.md](workflow.md) |
+| Structure | Which files and folders are needed, as a simple tree; see [skill-repo.md](skill-repo.md) |
+| Ground rules | Things it must never do, such as inventing facts or leaking private data; at most 5 |
+| Defaults | Choices the user may want to adjust later, such as language, length and style, and where each lives |
+| First version: in and out | The first version does only the core workflow; everything else goes on a "later" list |
+| What the user should prepare | For example 2 or 3 examples of good results, house rules, common reference material |
+| Likely pitfalls | Common problems for this kind of work and how the framework prevents them |
+| How to test | Which real task to try the first version on, and what to look at |
+
+## Step 5: Build the first version
+
+After approval, build the first version's files following [skill-repo.md](skill-repo.md).
+
+- Build only the minimum usable version: one complete workflow that runs from start to finish.
+- Write only the rules that are clearly needed; add others when real use shows a problem. Rules written up front for imagined problems are what make projects messy later.
+- Include a ready-to-use prompt (see [ready-prompts.md](ready-prompts.md)) and a suggested first real task.
+
+## Step 6: Improve after real use
+
+After the user tries it, improve it based on real results:
+
+- Where a result falls short, add a rule or change a step for exactly that problem, and note which problem each change answers.
+- Add items from the "later" list one at a time once the first version is stable.
+- From here on, this is improving something that exists; follow [review.md](review.md).
+
+## Example
+
+**The idea:** "I want AI to help my team write weekly client reports."
+
+**What already exists:** The team already keeps meeting notes for each client in one shared folder. The report workflow can read those notes instead of collecting the information again.
+
+**Answers to the questions:** Used by the team; consistent quality matters most; produces a document; once a week per client.
+
+**Three directions:**
+- Light: one prompt; a teammate pastes the week's notes and gets a draft. Least effort, but everyone will use it a little differently.
+- Standard (recommended): one skill that reads the client's notes folder and writes the report in a fixed structure. Reuses the existing notes and gives the team one shared way of working.
+- Full: adds a metrics dashboard and automatic sending. Bigger effort; worth it once the standard version is stable.
+
+**One-page framework (excerpt):**
+- Workflow: read this week's notes → list what happened, decisions and open issues → draft the report → teammate reviews → export the document.
+- Not in the first version: metrics, charts, automatic sending.
+- To prepare: 2 past reports the team considers good.
+- Likely pitfall: the AI fills gaps with plausible but invented progress. Matching ground rule: report only what the notes say, and mark gaps for the teammate to fill.

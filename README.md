@@ -1,39 +1,71 @@
-# Project Name
+# Agent Workflow Designer
 
-> **Starter README:** Replace this title and the placeholder text when creating a project from the template.
+Design prompts, workflows, and Claude skills from a simple idea — built for non-technical users.
 
-## Purpose
+You don't need to know what a good prompt looks like, or how a skill or repository should be organized. Describe what you want, even in one sentence. The AI thinks ahead for you: it reads your material, asks a few multiple-choice questions, recommends a plan, points out problems you may not have noticed, and hands you something you can use right away. You only choose and approve.
 
-In 2–3 sentences, explain what this project does, who it serves, and the problem it solves.
+## What it can do
 
-## Start here
+| You have | You get |
+|---|---|
+| Just an idea | 2–3 directions to choose from, a one-page framework, then a minimal first version |
+| A task you want AI to do well | A ready-to-copy prompt |
+| A recurring job that feels messy | A step-by-step workflow with clear checkpoints |
+| A skill or repository that has grown messy | A review, a redesign plan, and the improved version |
 
-Describe the shortest path for a new reader or contributor to use the project. Include concrete setup and run commands **only after** they have been tested for this project.
+## Principles
 
-## Repository structure
+- **Read everything first.** Before any suggestion or prompt, it reads the whole skill or repository (every page, script, test, and the change history) and tells you what it read.
+- **Less is more.** Every rule must answer a real problem. Too many rules interfere with each other.
+- **Right the first time.** It aims to finish and meet your goal in one go, with few rounds of "not quite, try again". It reads everything first, agrees a checklist with you, and keeps each rule and preference in one place, so a change you ask for lands the first time.
+- **Never leaves you stuck.** When you can't decide, it gives its best recommendation with a real reference to compare against, or decides for you if you ask.
+- **Plan first for big jobs.** You approve the direction before anything is built.
+- **Cut repetition, not verification.** Faster by not redoing work, never by skipping checks.
+- **Checks that end.** The final check runs against a checklist agreed up front, gives evidence for each item, and stops when a round finds nothing new.
+- **Judge by results.** Compare new, old, and no version on the same real task.
 
-Describe the main folders and identify which files are sources versus generated outputs. Update this section as the project takes shape.
+## Install
 
-## Reproducibility and data
+The skill lives in [`agent-workflow-designer/`](agent-workflow-designer/SKILL.md).
 
-Document dependencies, environment setup, data provenance and licensing, and how to reproduce important outputs. Never commit private data, credentials, secrets, or unlicensed material.
+- **Claude apps:** zip the `agent-workflow-designer` folder and upload it as a custom skill, if your plan allows custom skills. See Anthropic's help center for the current steps.
+- **Claude Code:** copy the folder into your skills folder, for all projects or for one project. See the Claude Code documentation on skills for the exact location.
+
+Then just say something like "I have an idea…" or "help me improve this skill".
+
+## No skill? Use a prompt
+
+Four copy-and-paste prompts work in any AI chat window, with no installation: [ready-prompts.md](agent-workflow-designer/references/ready-prompts.md).
+
+1. Improve a skill or repository
+2. Final check: a complete, finite check instead of asking "check again" over and over
+3. When you only have an idea
+4. General purpose
+
+## Structure
+
+```text
+agent-workflow-designer/
+  SKILL.md                 Role, steps, and design principles (read every time)
+  references/
+    from-idea.md           From a one-sentence idea to a framework
+    prompt.md              Writing or improving a prompt
+    workflow.md            Designing a workflow, and making it efficient
+    skill-repo.md          Skill and repository structure
+    review.md              Reviewing and redesigning something existing
+    ready-prompts.md       Prompts to copy and paste
+```
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for human contributors and [AGENTS.md](AGENTS.md) for AI-agent maintenance instructions. `CLAUDE.md` and `.github/copilot-instructions.md` are one-line pointers to `AGENTS.md` for tools that look for those filenames; keep the rules in `AGENTS.md` only.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for human contributors and [AGENTS.md](AGENTS.md) for AI-agent maintenance instructions. `CLAUDE.md` and `.github/copilot-instructions.md` are one-line pointers to `AGENTS.md`; keep the rules in `AGENTS.md` only.
 
 ## Project history
 
 - [CHANGELOG.md](CHANGELOG.md) summarizes significant user-facing changes.
-- [records/README.md](records/README.md) explains when to write a detailed decision, experiment, or evaluation record.
-- Git commits and pull requests are the authoritative record of file changes.
+- [records/](records/README.md) holds detailed records of major design decisions and evaluations.
+- Git history is the authoritative record of file changes.
 
-## Before publishing this project
+## License
 
-- [ ] Replace the starter title, purpose, and setup instructions.
-- [ ] Tailor `AGENTS.md` and `CONTRIBUTING.md` to the project's audience.
-- [ ] Add appropriate tests and CI only after selecting the actual language and build tools.
-- [ ] Choose an appropriate license and verify data/content sharing permissions.
-- [ ] Remove placeholder guidance that no longer applies.
-
-This template is intentionally language-neutral; it does not assume Python, JavaScript, LaTeX, or a particular research method.
+No license has been chosen yet. Until one is added as `LICENSE`, others may read this repository but have no permission to reuse it. See [LICENSE_GUIDANCE.md](LICENSE_GUIDANCE.md).

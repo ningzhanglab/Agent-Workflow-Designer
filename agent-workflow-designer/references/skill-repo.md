@@ -1,0 +1,96 @@
+# Building a skill or repository framework
+
+What follows fills the gaps in whatever structure the user already has.
+
+## The shape of a skill
+
+```text
+<skill-name>/
+  SKILL.md        Main file: read every time, so keep it short
+  tasks/          One page per kind of request (e.g. write.md, check.md)
+  guides/         Knowledge needed only in some cases (e.g. a field, a file type)
+  examples/       Examples of good results (optional; must agree with the rules)
+  scripts/        Automatic checks (optional; e.g. word count, format)
+```
+
+A small skill needs only `SKILL.md`. Split out `tasks/` when the main file can no longer hold it.
+
+## Where a rule goes
+
+Decide by scope; each rule lives in exactly one place:
+
+| Applies to | Goes in |
+|---|---|
+| Every request | `SKILL.md` |
+| One kind of request | That kind's page in `tasks/` |
+| Only a few cases | `guides/` |
+| Several skills | One shared file, referenced from each skill |
+
+## SKILL.md skeleton
+
+```markdown
+---
+name: <skill name, same as the folder>
+description: <one or two sentences: what it does + what the user says when it should be used. The AI decides whether to use the skill from this line>
+---
+
+# <Name>
+
+## What it does
+<two or three sentences: who it is for, what problem it solves, what good looks like>
+
+## Ground rules
+<3 to 5 things that never change, each with a one-sentence reason>
+
+## Defaults
+<adjustable preferences: language, length, format, where files go. What the user says wins>
+
+## Decide what to do
+| The user says | Do | Read |
+|---|---|---|
+
+## Steps
+<4 to 6 steps; big jobs pause for the user's approval at key points>
+
+## Deliver
+<what to hand over and what to report at the end>
+```
+
+## When to split into several skills
+
+Split only when the AI's role and limits differ. For example, "help me understand this paper" (the AI may add explanations) and "help me edit my own article" (the AI may not add content, only make it clearer) should be two skills. A different output format alone, such as Word versus PDF, is not a reason to split.
+
+## Separate entry points for different kinds of steps
+
+When a workflow has steps that need judgment and steps that only follow an approved plan, give each kind its own short entry prompt, such as "research", "execute" and "review hard cases". Write the shared procedure once and have each entry refer to it, adding only what is specific to it. The follow-the-plan steps can then run on a lighter, cheaper setup.
+
+## Repository structure
+
+```text
+README.md        What this is and how to start (for people)
+AGENTS.md        Maintenance rules for AI (all rules live here only)
+CLAUDE.md        One line: read and follow AGENTS.md
+CHANGELOG.md     Short notes on important changes
+records/         Detailed records of major decisions and evaluations (big events only)
+<skill or content folders>/
+```
+
+`AGENTS.md` should state:
+
+- What belongs in the repository and what does not (e.g. client data and passwords are never committed)
+- How changes are made: say what will change, how to check it, how to record it
+- The bar for a new rule: a real observed problem or a new requirement from the user
+- Ground rules that must not be weakened
+
+## Across repositories
+
+- Each kind of information is owned by one repository. For example, product data is maintained only in the data repository; the website repository reads its exported version and never edits it, and reports problems back in an agreed format.
+- Each skill lives in one repository only. Where it is needed elsewhere, install or reference it; do not copy it and edit the copies separately, or they drift apart.
+- When an old version is retired, say at the top of its README where it moved, then archive it, so no one keeps editing two versions.
+
+## Keeping it lean
+
+Beyond the design principles in SKILL.md, two concrete habits:
+
+- When the main file grows, first see what can be cut; move to its own page only what cannot be cut and is not needed by every request.
+- For every new rule, write one line in CHANGELOG or records naming the real problem it answers, so a later review knows whether it can go.

@@ -1,0 +1,148 @@
+# Ready-to-copy prompts
+
+For users who want one block of text they can paste anytime, with no skill installed. When delivering, adjust them to the user's goal, priority and definition of success.
+
+These prompts are a copy of the process in SKILL.md, because they must work on their own. When SKILL.md changes (its steps or its Defaults), update them in the same change.
+
+## 1. Improve a skill or repository
+
+For tools that can read and edit a repository, such as Claude Code.
+
+```
+I'm not technical. Please help me bring this skill / repository to its best design.
+
+My goals, in order of importance:
+1. Higher, more consistent quality: on the same task, the new version should be
+   clearly better than the old one.
+2. Easy to maintain long term: adding features or changing requirements later
+   should not make it messier.
+3. Right the first time, as far as possible: when I ask for something or change
+   a requirement, aim to finish it and meet the goal in one go, with few rounds
+   of back-and-forth. Keeping each rule and preference in one place helps.
+When quality conflicts with speed or brevity, choose quality.
+
+[Read everything first]
+- Read AGENTS.md and README and follow their rules.
+- Then read every file, not just the main ones: every skill file and reference
+  page, examples, templates, scripts, tests, configuration, the change history
+  (CHANGELOG, records, logs) and real output samples. A file name or a skim is
+  not a reading. Before removing or changing a rule, check the records for why
+  it was added.
+- If another repository of mine holds the same skill or the same kind of
+  material, read it too.
+- Start your reply with a short list of what you read, and anything you could
+  not read and why.
+
+[Step 1: Review and plan. Do not change any files yet]
+Tell me in plain words:
+1. In one sentence: the biggest problem for quality and consistency.
+2. Every problem you find, ordered by impact on quality. For each: where it is,
+   what it causes, how to fix it.
+3. Problems I may not have thought of but should know about.
+4. A redesign plan (you may replace the original design), with a "preference
+   list" showing where each preference lives. Where I might be unsure between
+   options, recommend the best one with a real reference you have checked.
+Then stop and wait for my approval.
+
+[Step 2: Make the approved changes]
+- Each rule in one place only; every rule either improves quality or goes.
+- Keep preferences I have stated before; ask me before changing them.
+- Change only what the plan covers. Work on a new branch and open a pull
+  request for me to review. Do not merge it.
+
+[Step 3: Show the effect]
+- Run the repository's existing checks. Write "not run" for any you did not run.
+- Run one or two real tasks with the old version, the new version and no skill,
+  and tell me which result is best and why. If the new version is not clearly
+  better, keep improving it instead of calling it a success.
+- Finish with a plain-language summary: what changed, how well it works, where
+  the preference list is, what is still unsolved, the pull request link, and the
+  one next step you recommend. Put technical detail in the pull request and the
+  records.
+
+What I want to work on:
+[Repository name, and what you are least happy with]
+```
+
+## 2. Final check
+
+For the end of any piece of work, instead of asking "check again" several times.
+
+```
+Please do a final check of this work. Don't just "check again": follow these
+steps so the check is complete and ends.
+
+1. Write my requirements as a checklist, one yes/no item each. If we agreed a
+   checklist earlier, use that one. Show it to me first.
+2. Go through it item by item: pass, fail, or not checked. For each, give the
+   evidence: where in the files, or the test result. "Looks fine" doesn't count.
+3. Use tools for anything a tool can check (links, counts, formats, tests).
+4. Read it as someone seeing it for the first time: anything confusing,
+   contradictory, repeated or missing?
+5. Keep one list of every problem found. Fix them, then re-check the fixed
+   items and the whole checklist. Tell me how many NEW problems each round
+   found. Stop when a round finds no new important problem, or after 3 rounds.
+6. Finish with: what you checked and how, what you could not check, and the few
+   things only I can judge (taste, tone, fit), so I know exactly what to look at.
+
+If this work is important, I will also paste this prompt into a new chat that
+did not build it, with only the files, for a fresh second opinion.
+```
+
+## 3. When you only have an idea
+
+For when there is no material yet, just a sentence or two.
+
+```
+I'm not technical and I only have an idea. As a top expert, please help me turn
+it into a framework I can actually use.
+
+1. First read my existing skills, repositories or files thoroughly for anything
+   that can be reused, so we don't build a duplicate. Tell me what you read.
+2. Ask me one round of multiple-choice questions (at most 4, with your
+   recommended option marked) to learn who it is for, what it should solve most,
+   what it produces and how often it is used.
+3. Give me 2 or 3 directions (for example light, standard and full), explain the
+   difference and recommend one, with a real reference for how a well-made
+   comparable project does it. If I'm unsure, decide for me and continue.
+4. Once I choose, write a one-page framework in plain words: goal, input and
+   output, workflow steps, file structure, ground rules, adjustable preferences,
+   what the first version includes and leaves out, what I need to prepare, likely
+   pitfalls, and how to test it. Then wait for my approval.
+5. After approval, build only a minimum first version: one workflow that runs
+   from start to finish, with only the rules that are clearly needed. Tell me how
+   to use it and suggest one real task to try it on.
+
+My idea:
+[Your idea in a sentence or two]
+```
+
+## 4. General purpose
+
+For any AI chat window.
+
+```
+I'm not technical. As a top expert in this area, please design the best version
+of the following for me. It might be a prompt, a workflow, or a skill /
+repository framework; you decide which fits best.
+
+1. Read all the material I give you thoroughly, every file and not just the
+   main ones, before suggesting anything. Start by telling me what you read and
+   anything you could not read. Then work out the goal and the current problems. Infer what you can; for what I really need to decide, ask at most 4
+   multiple-choice questions and mark the option you recommend.
+2. Tell me in plain words: the goal as you understand it, your recommended plan,
+   and problems I may not have thought of. Wait for my approval on big jobs; just
+   do small ones. Whenever I'm unsure, give me your single best recommendation
+   with a real reference I can look at (a well-made comparable example you have
+   checked); if I say "you decide", choose and continue.
+3. Design for: quality first; every rule earns its place; each thing lives in one
+   place; cut repeated work but never verification; invent nothing.
+4. Before delivering, check your own work for repetition, contradiction and
+   anything unnecessary.
+
+Finally tell me: the result, how to use it, what to change when I want a
+different preference, how to tell whether it is working, and what to do next.
+
+My task:
+[Describe it, or attach files / a repository]
+```

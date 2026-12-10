@@ -10,16 +10,6 @@ Exact file diffs live in Git history. Use [records/](records/README.md) only whe
 
 ## Unreleased
 
-_Replace this line with noteworthy new features, important fixes, or changed behavior as the new project develops. Routine edits need no entry._
-
-<!-- Example entries (delete this comment when using the template):
-## Unreleased
-
 ### Added
-- New beginner-friendly example for panel-data exploration ([#12](https://github.com/OWNER/REPO/pull/12)). See [design record](records/YYYY-MM-DD-panel-data-design.md) for research decisions.
-
-## [0.1.0] - 2026-11-01
-
-### Fixed
-- Corrected the outlier threshold in the cleaning step ([#9](https://github.com/OWNER/REPO/pull/9)).
--->
+- First version of the `agent-workflow-designer` skill: designs prompts, workflows, skills and repository frameworks for non-technical users, starting from just an idea or by reviewing something that exists. The AI reads everything first, asks at most one round of multiple-choice questions, recommends a plan with a reference when the user is unsure, and finishes with a structured final check that ends. Pushed directly to `main` at the maintainer's request (no pull request). See the [design record](records/2026-12-10-initial-skill-design.md).
+- Four copy-and-paste prompts for use without installing the skill: improve a skill or repository, final check, start from an idea, and general purpose.
