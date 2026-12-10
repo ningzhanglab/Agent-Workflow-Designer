@@ -49,8 +49,9 @@ Then tell me in plain words:
    what it causes, how to fix it.
 3. Problems I may not have thought of but should know about.
 4. Improvements beyond fixing problems (at most 5): a better design, or faster,
-   cheaper runs. For each, the expected gain and the cost, and say if real use
-   has not yet shown the need.
+   cheaper runs, but only ones I can use without technical skills. For each,
+   what I gain and what it costs, and say if real use has not yet shown the
+   need.
 5. A redesign plan (you may replace the original design), with a "preference
    list" showing where each preference lives. Where I might be unsure between
    options, recommend the best one with a real reference you have checked.
@@ -61,8 +62,9 @@ Then stop and wait for my approval.
 [Step 2: Make the approved changes]
 - Each rule in one place only; every rule either improves quality or goes.
 - Keep preferences I have stated before; ask me before changing them.
-- Change only what the plan covers. Work on a new branch and open a pull
-  request for me to review. Do not merge it.
+- Change only what the plan covers. Keep your changes separate from the main
+  version until I approve them (in Git: a new branch and a pull request; do
+  not merge it).
 
 [Step 3: Check it and show the effect]
 - Go through the acceptance checklist item by item: pass, fail or not checked,
@@ -156,7 +158,8 @@ which fits best.
    4 multiple-choice questions and mark the option you recommend.
 2. Tell me in plain words: the goal as you understand it, your recommended plan,
    and problems I may not have thought of. Look beyond what I asked: if a better
-   design or a faster way exists, propose it. For big jobs, add an acceptance
+   design or a faster way exists that I can use without technical skills,
+   propose it. For big jobs, add an acceptance
    checklist (each of my requirements as a yes/no item) and wait for my
    approval; just do small ones. Whenever I'm unsure, give me your single best
    recommendation with a real reference I can look at (a well-made comparable
