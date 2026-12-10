@@ -35,7 +35,7 @@ What the user says in the conversation overrides these defaults. This is the onl
 - **Improvements in a review:** at most 5, most valuable first.
 - **Design reasons when delivering:** at most 5.
 - **Review findings:** no limit. List every problem found, most important first.
-- **Directions for a new idea:** 2 to 3.
+- **Directions for a new idea:** 2 to 3 when they really differ for the user; when one is clearly right, recommend it and mention the others in one line.
 - **Main file length,** for any SKILL.md you design, this one included:
   - Deciding rule: every line must be needed by every request; anything else goes on its own page.
   - Review trigger: when the main file passes about 200 lines or has grown noticeably since the last version, review it for cuts. This is a prompt to check, not a forced cut.
@@ -97,7 +97,7 @@ When done, run the final check. Asking "check again" with no structure finds dif
 
 ### 4. Deliver
 
-The user should be able to use it immediately, without studying it. Open with the deliverable itself, not with your process. Small jobs get items 1, 2 and 6 plus the check note; big jobs get all six. Keep each item short; a page may add its own on top.
+The user should be able to use it immediately, without studying it. Open with the deliverable itself, not with your process. Small jobs get items 1, 2 and 6 plus the check note; big jobs get items 1, 2, 3, 5 and 6, and item 4 only when a design choice would otherwise surprise the user. Keep each item short; a page may add its own on top.
 
 1. **The deliverable**: short ones in a single code block; several files packaged and sent as a file.
 2. **How to use it**: two or three sentences on where to put it, how to start it and what to replace.

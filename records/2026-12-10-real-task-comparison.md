@@ -66,6 +66,21 @@ Each task ran once with the revised skill. A fresh blind judge per task compared
 
 Same limitations as above. In addition, the judges' scale shifted between rounds (the same old and no-skill answers scored differently), so compare rankings within a round, not scores across rounds.
 
+## Second re-test: the idea task only
+
+The fix: in `from-idea.md`, the user now approves a short plan in their own terms (what they get, what to prepare, how it works day to day, what the first version leaves out). The full framework table becomes the AI's own working and goes into the files. The skill offers 2 to 3 directions only when they really differ for the user. Delivery now includes practice examples with what a good result does, and "why it is designed this way" only when a choice would surprise the user. Ready prompt 3 was updated to match.
+
+Task 1 ran twice with this version. Each run was judged blind, in its own round, against the same first-round old-skill and no-skill answers.
+
+| Run | This version | Old skill | No skill |
+|---|---|---|---|
+| 1 | 22 (1,749 words) | 18 | **23** |
+| 2 | 23 (1,432 words) | 18 | 23 (won the tie on safety foresight) |
+
+- **The idea task is now about level with no skill, not better.** Both judges preferred the no-skill answer by a hair. They credited it with a practice email about someone feeling ill after eating, which the skill versions lacked. They also marked down the skill answers for still showing three directions and a "Done means" checklist. In a real chat those come in an earlier turn for approval; the test puts them in the same reply.
+- **The old skill came last in both runs.**
+- No further change was made. Another fix aimed at one missed practice example would be a rule for a single case, which the skill's own "less is more" principle advises against.
+
 ## Appendix: exact test material, for re-running
 
 User messages:

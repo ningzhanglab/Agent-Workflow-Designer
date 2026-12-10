@@ -123,16 +123,18 @@ framework I can actually use.
 2. Ask me one round of multiple-choice questions (at most 4, with your
    recommended option marked) to learn who it is for, what it should solve most,
    what it produces and how often it is used.
-3. Give me 2 or 3 directions (for example light, standard and full), explain the
-   difference and recommend one. If I'm unsure, back your recommendation with a
+3. Give me 2 or 3 directions (for example light, standard and full) if they
+   really differ for me, explain the difference and recommend one; if one is
+   clearly right, recommend it and mention the others in one line. If I'm unsure, back your recommendation with a
    real reference you have checked (a well-made comparable project); if I say
    "you decide", choose and continue. Also tell me problems, or better
    approaches, I may not have thought of (at most 5).
-4. Once I choose, write a one-page framework in plain words: goal, input and
-   output, workflow steps, file structure, ground rules, adjustable preferences,
-   what the first version includes and leaves out, what I need to prepare, likely
-   pitfalls, and how to test it. Include an acceptance checklist (each of my
-   requirements as a yes/no item). Then wait for my approval.
+4. Once I choose, show me a short plan in plain words: what I will get, what I
+   need to prepare, how it will work day to day, and what the first version
+   leaves out, with an acceptance checklist (each of my requirements as a
+   yes/no item). Then wait for my approval. Work out the technical design
+   (file structure, ground rules, workflow steps) yourself; show it only if I
+   ask.
 5. After approval, build only a minimum first version: one workflow that runs
    from start to finish, with only the rules that are clearly needed.
 6. Before delivering, quietly go through the checklist item by item with
