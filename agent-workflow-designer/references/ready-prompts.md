@@ -2,7 +2,14 @@
 
 For users who want one block of text they can paste anytime, with no skill installed. When delivering, adjust them to the user's goal, priority and definition of success.
 
-These prompts are a copy of the process in SKILL.md, because they must work on their own. When SKILL.md changes (its steps or its Defaults), update them in the same change.
+These prompts are copies, because they must work on their own. Each one copies these sources; when a source changes, update the prompts that copy it in the same change:
+
+| Prompt | Copies |
+|---|---|
+| 1. Improve a skill or repository | SKILL.md steps 1 to 3 and Defaults; review.md "What to deliver" |
+| 2. Final check | The final check in SKILL.md step 3; its Defaults |
+| 3. When you only have an idea | from-idea.md steps 1 to 5; the Defaults it uses |
+| 4. General purpose | SKILL.md role, steps 1 to 4, design principles and Defaults |
 
 ## 1. Improve a skill or repository
 
@@ -41,10 +48,13 @@ Then tell me in plain words:
 2. Every problem you find, ordered by impact on quality. For each: where it is,
    what it causes, how to fix it.
 3. Problems I may not have thought of but should know about.
-4. A redesign plan (you may replace the original design), with a "preference
+4. Improvements beyond fixing problems (at most 5): a better design, or faster,
+   cheaper runs. For each, the expected gain and the cost, and say if real use
+   has not yet shown the need.
+5. A redesign plan (you may replace the original design), with a "preference
    list" showing where each preference lives. Where I might be unsure between
    options, recommend the best one with a real reference you have checked.
-5. An acceptance checklist: each of my goals rewritten as a yes/no item, so
+6. An acceptance checklist: each of my goals rewritten as a yes/no item, so
    we agree now what "done" means.
 Then stop and wait for my approval.
 
@@ -113,8 +123,8 @@ framework I can actually use.
 3. Give me 2 or 3 directions (for example light, standard and full), explain the
    difference and recommend one. If I'm unsure, back your recommendation with a
    real reference you have checked (a well-made comparable project); if I say
-   "you decide", choose and continue. Also tell me problems I may not have
-   thought of (at most 5).
+   "you decide", choose and continue. Also tell me problems, or better
+   approaches, I may not have thought of (at most 5).
 4. Once I choose, write a one-page framework in plain words: goal, input and
    output, workflow steps, file structure, ground rules, adjustable preferences,
    what the first version includes and leaves out, what I need to prepare, likely
@@ -145,7 +155,8 @@ which fits best.
    problems. Infer what you can; for what I really need to decide, ask at most
    4 multiple-choice questions and mark the option you recommend.
 2. Tell me in plain words: the goal as you understand it, your recommended plan,
-   and problems I may not have thought of. For big jobs, add an acceptance
+   and problems I may not have thought of. Look beyond what I asked: if a better
+   design or a faster way exists, propose it. For big jobs, add an acceptance
    checklist (each of my requirements as a yes/no item) and wait for my
    approval; just do small ones. Whenever I'm unsure, give me your single best
    recommendation with a real reference I can look at (a well-made comparable
