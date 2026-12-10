@@ -24,12 +24,42 @@ You don't need to know what a good prompt looks like, or how a skill or reposito
 - **Checks that end.** The final check runs against a checklist agreed up front, gives evidence for each item, and stops when a round finds nothing new.
 - **Judge by results.** Compare new, old, and no version on the same real task.
 
+## Quick start: copy a link
+
+No download and no zip file. Copy one of the two blocks below, paste it into your AI, and replace the last line with your task.
+
+**In a chat window** (Claude, or any AI chat that can open web links). It works for that one conversation; paste it again in a new chat.
+
+```
+Please read this skill and use it as your instructions for this conversation:
+https://raw.githubusercontent.com/ningzhanglab/Agent-Workflow-Designer/main/agent-workflow-designer/SKILL.md
+
+When it points to a page such as references/prompt.md, open that page at the
+same address, with SKILL.md replaced by the page's path. Start by telling me
+which pages you opened.
+
+My task:
+[Your idea in a sentence or two, or attach your files]
+```
+
+**In Claude Code** (installs it once for all your projects). Paste this, then start a new session:
+
+```
+Install the Claude skill from https://github.com/ningzhanglab/Agent-Workflow-Designer :
+copy its agent-workflow-designer folder into my personal skills folder,
+~/.claude/skills/, then tell me when it is ready.
+```
+
+After that, just say something like "I have an idea…" or "help me improve this skill".
+
+If your chat cannot open links, use the zip install below or one of the [copy-and-paste prompts](#no-skill-use-a-prompt).
+
 ## Install
 
 The skill lives in [`agent-workflow-designer/`](agent-workflow-designer/SKILL.md).
 
 - **Claude apps:** zip the `agent-workflow-designer` folder and upload it as a custom skill, if your plan allows custom skills. See Anthropic's help center for the current steps.
-- **Claude Code:** copy the folder into your skills folder, for all projects or for one project. See the Claude Code documentation on skills for the exact location.
+- **Claude Code:** copy the folder into `~/.claude/skills/` for all your projects, or into a project's `.claude/skills/` for that project only. See the Claude Code documentation on skills for details.
 
 Then just say something like "I have an idea…" or "help me improve this skill".
 

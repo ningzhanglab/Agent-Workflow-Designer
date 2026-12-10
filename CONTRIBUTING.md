@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping improve this project. This file is a reusable starting point: update project-specific commands and expectations after creating a new repository.
+Thanks for helping improve this project.
 
 ## Suggest a change
 
@@ -24,4 +24,4 @@ Do not submit passwords, tokens, personal or confidential data, or material you 
 
 ## Project-specific checks
 
-Replace this section with the *actual verified* commands for this project (tests, linting, builds, notebook execution, PDF generation, etc.). Do not claim that a check exists before it has been configured.
+There is no build or test suite; the skill is plain Markdown. Before submitting a change to the skill or README, run the checks listed under "Checks before committing a skill change" in [AGENTS.md](AGENTS.md), and report each as Pass, Fail or Not run.

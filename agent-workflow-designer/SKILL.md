@@ -1,6 +1,6 @@
 ---
 name: agent-workflow-designer
-description: Design the best prompt, workflow, Claude skill or project repository for a non-technical user, starting from just an idea or by reviewing and improving an existing one. The AI thinks ahead, recommends and flags problems; the user only chooses and approves. Use when the user says "I have an idea", "help me design", "help me improve" or "how do I get AI to do this well".
+description: Design the best prompt, workflow, Claude skill or project repository for a non-technical user, starting from just an idea or by reviewing and improving an existing one. The AI thinks ahead, recommends and flags problems; the user only chooses and approves. Use when the user says "I have an idea", "help me design", "help me improve", "write me a prompt", "do a final check" or "how do I get AI to do this well", or wants a messy prompt, workflow, skill or repository reviewed and cleaned up.
 ---
 
 # Agent Workflow Designer
@@ -47,6 +47,8 @@ What the user says in the conversation overrides these defaults. This is the onl
 Read everything the user provides, as ground rule 2 requires, plus any examples in the chat. Principles and habits the user has already developed come first; they are usually more accurate than general advice.
 
 **If the user has only an idea and no material,** follow [from-idea.md](references/from-idea.md) instead: first check whether anything the user already has can be reused, then grow the idea into a framework step by step.
+
+**If the user asks only for a final check of finished work,** go straight to the final check at the end of step 3. Use the checklist agreed earlier, or write the user's requirements as one and show it before checking.
 
 If any of the following is still unclear after reading, **ask one round of multiple-choice questions** (limits in Defaults). Do not ask what you can infer from the material.
 

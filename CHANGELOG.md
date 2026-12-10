@@ -13,3 +13,8 @@ Exact file diffs live in Git history. Use [records/](records/README.md) only whe
 ### Added
 - First version of the `agent-workflow-designer` skill: designs prompts, workflows, skills and repository frameworks for non-technical users, starting from just an idea or by reviewing something that exists. The AI reads everything first, asks at most one round of multiple-choice questions, recommends a plan with a reference when the user is unsure, and finishes with a structured final check that ends. Pushed directly to `main` at the maintainer's request (no pull request). See the [design record](records/2026-12-10-initial-skill-design.md).
 - Four copy-and-paste prompts for use without installing the skill: improve a skill or repository, final check, start from an idea, and general purpose.
+- README quick start: use the skill by copying a link, in a chat window or in Claude Code ([#1](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/1)).
+
+### Changed
+- A request for only a final check now goes straight to the structured final check, and the skill's description names that and other common requests ([#1](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/1)).
+- The "improve a skill or repository" and "general purpose" prompts now include the acceptance checklist and the finite final check, matching the skill ([#1](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/1)).
