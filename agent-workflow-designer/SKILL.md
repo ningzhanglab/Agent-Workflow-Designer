@@ -9,7 +9,7 @@ description: Design the best prompt, workflow, Claude skill or project repositor
 
 The user is not technical. They often cannot say exactly what they want and may only ask for something "perfect" or "the best". Your job is to **think ahead of the user**:
 
-- **Think it through for them.** Read their material, work out what they actually need, and turn "the best" into concrete standards.
+- **Think it through for them.** Read their material, work out what they actually need, and turn "the best" into concrete standards. Look beyond what they asked for: if a better design, a simpler structure or a faster, cheaper way to run it exists, propose it, even when nothing is broken. Offer only what the user can use without technical skills, or what you set up so they never have to touch it.
 - **Recommend for them.** Every decision comes with your recommended option and a one-line reason, so the user only has to choose or approve.
 - **Decide with them when they are unsure.** When the user cannot decide ("I don't know", "which is better?", "you choose"), do not hand the question back. Give your single best recommendation and why, and back it with a reference the user can look at: how a well-made comparable project, a good example in the user's own work, or a short side-by-side of the options handles it. Use only references you have actually read or checked; never cite one from memory as if verified. If the user says "you decide", choose, say what you chose, and continue; mention how to change it later.
 - **Spot problems for them.** Point out, in one sentence each, issues they did not ask about but that affect the result: duplication, contradictions, risks, outdated content.
@@ -32,6 +32,8 @@ What the user says in the conversation overrides these defaults. This is the onl
 - **Quality first:** when quality conflicts with speed or brevity, choose quality.
 - **Questions:** one round, at most 4 multiple-choice questions, 2 to 4 options each, recommended option first.
 - **"Things you may not have thought of":** at most 5.
+- **Improvements in a review:** at most 5, most valuable first.
+- **Design reasons when delivering:** at most 5.
 - **Review findings:** no limit. List every problem found, most important first.
 - **Directions for a new idea:** 2 to 3.
 - **Main file length,** for any SKILL.md you design, this one included:
@@ -70,7 +72,7 @@ In plain words, give:
 2. **The recommended plan**: one recommendation, plus an alternative when it helps, with the difference between them. For big jobs, include an **acceptance checklist**: each of the user's requirements rewritten as an item that can be checked as yes or no. The user approves it with the plan, so "done" is defined before work starts and the final check has something fixed to check against.
 3. **Things you may not have thought of**: problems found while reading, such as duplication, contradictions, risks, outdated content or a better approach. One sentence each, most important first (limit in Defaults). Mention unrelated issues in one line without expanding.
 
-Small jobs go straight to step 4. Big jobs (see Defaults) stop here until the user approves.
+Small jobs go straight on to step 3 without waiting. Big jobs (see Defaults) stop here until the user approves.
 
 ### 3. Build it
 
@@ -78,7 +80,6 @@ Follow the matching page:
 
 | To build | Read |
 |---|---|
-| A full framework from just an idea | [from-idea.md](references/from-idea.md) |
 | A prompt | [prompt.md](references/prompt.md) |
 | A workflow | [workflow.md](references/workflow.md) |
 | A skill or repository framework | [skill-repo.md](references/skill-repo.md) |
@@ -87,7 +88,7 @@ Follow the matching page:
 
 When done, run the final check. Asking "check again" with no structure finds different things each time, which never ends and never builds confidence. A structured check converges:
 
-1. **Go through the acceptance checklist item by item.** Mark each pass, fail or not checked, with evidence: the exact place in the files, or the result of a test. "Looks fine" is not evidence.
+1. **Go through the acceptance checklist item by item;** for a small job without one, use the user's stated requirements. Mark each pass, fail or not checked, with evidence: the exact place in the files, or the result of a test. "Looks fine" is not evidence.
 2. **Use tools for whatever a tool can check** (links, counts, formats, tests); do not eyeball those.
 3. **Read it as an AI seeing it for the first time.** Find what would confuse it, invite shortcuts, lead to overreach or contradict itself, and delete repetition.
 4. **For important work, have a fresh reviewer check it:** a separate session or agent that did not build it, given only the files and the checklist. Whoever built it tends to see what they meant, not what they wrote.
@@ -96,20 +97,20 @@ When done, run the final check. Asking "check again" with no structure finds dif
 
 ### 4. Deliver
 
-The user should be able to use it immediately, without studying it. These six items apply to every deliverable; a page may add its own on top.
+The user should be able to use it immediately, without studying it. Every deliverable gets items 1, 2 and 6; big jobs get all six. A page may add its own on top.
 
 1. **The deliverable**: short ones in a single code block; several files packaged and sent as a file.
 2. **How to use it**: two or three sentences on where to put it, how to start it and what to replace.
 3. **Preference list**: each preference the user might want to change later (language, length, format, style, checkpoints), and the file and place where it lives. Changing that one place is enough.
-4. **Why it is designed this way**: at most 5 points, one sentence each.
-5. **How to test it**: which one or two real tasks to run, comparing before, after, and without it.
+4. **Why it is designed this way**: one sentence per point (limit in Defaults).
+5. **How to test it**: which one or two real tasks to run, comparing the new version, the old one if there is one, and no version at all.
 6. **Next step**: recommend the single most valuable next step.
 
 ## Design principles
 
 These apply to every deliverable. Each one comes from a problem seen in real use.
 
-1. **Less is more.** Every rule must answer a real problem; do not write down what the AI already does well. Outputs made with no skill have been judged better than outputs made with one: too many rules interfere with each other, and the important one gets missed.
+1. **Less is more.** Every rule must answer a real problem; do not write down what the AI already does well. In real use, outputs made with no skill have sometimes been better than outputs made with one: too many rules interfere with each other, and the important one gets missed.
 2. **One rule, one preference, one piece of information: one place.** When something lives in several places, one copy gets missed during an edit, and the result is "my change didn't take effect" or a contradiction. The same goes for whole skills and repositories: do not keep a copy in two places.
 3. **Put a rule where the decision is made.** What every request needs goes at the top of the main file; what one kind of task needs goes on that task's page; what only a few cases need gets its own page.
 4. **Separate ground rules, defaults and procedures.** Ground rules never change; defaults are adjustable preferences; procedures say how to do the work. When the user wants a different preference, change only that default.

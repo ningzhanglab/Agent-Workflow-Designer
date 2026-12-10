@@ -1,6 +1,6 @@
 # Reviewing an existing prompt, skill or repository
 
-Goal: find what makes results worse or work slower, and propose a redesign. With the user's permission the original design may be changed substantially, but explain why, and keep the preferences the user has explicitly asked for.
+Goal: find what makes results worse or work slower, find what would make them better even where nothing is broken, and propose a redesign. With the user's permission the original design may be changed substantially, but explain why, and keep the preferences the user has explicitly asked for.
 
 ## What to look at
 
@@ -29,9 +29,10 @@ Read all of it first, as ground rule 2 in SKILL.md requires. In a review, two pa
 
 1. **One-sentence verdict**: the biggest problem right now.
 2. **Problem table**: problem | where (quote the original) | effect | suggestion. Ordered by impact; how many to list: see Defaults.
-3. **Redesign options**: a "light fix" (change a few places) and a "rebuild" (change the structure). Recommend one and say why.
-4. **The revised version**: after the user approves an option. When there are many changes, include a summary of what was removed, merged, moved and added.
-5. **How to test**: which one or two real tasks to compare before and after.
+3. **Improvements**: changes worth making even though nothing is broken, such as a better structure, faster or cheaper runs, or what a well-made comparable project does (only ones you have checked). For each: the expected gain, the cost, and whether real use has shown the need; an improvement no one has needed yet is labelled as such. Describe each by what the user gets (better results, less work), not by how it works. How many: see Defaults.
+4. **Redesign options**: a "light fix" (fix the problems) and a "rebuild" (change the structure), each saying which improvements it includes. Recommend one and say why.
+5. **The revised version**: after the user approves an option. When there are many changes, include a summary of what was removed, merged, moved and added.
+6. **How to test**: which one or two real tasks to compare before and after.
 
 ## Take care
 
