@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-10
 - **Type:** Evaluation
-- **Status:** Evaluated
+- **Status:** Evaluated (re-tested after a fix; see below)
 - **Tags:** evaluation, real-task-comparison, non-technical-users
 - **Responsible:** _for the maintainer to confirm_
 - **AI assistance:** Claude Code, model identifier `claude-opus-5-5` as reported by the tool. The agent designed the three tasks and the planted-problem answer key, ran all nine attempts and three blind judges as subagents, and wrote this record. A person still needs to read the nine outputs and check whether they agree with the judges.
@@ -47,6 +47,24 @@ Scores are judge totals; higher is better. Lengths are in words.
 ## What this means
 
 The skill's thinking helps, but showing that thinking to a non-technical user costs more than it gains. Following the skill's principle 9, the next change should remove or hide process rather than add rules. Checks and checklists should stay as internal work, the reply should open with the deliverable, and the report should shrink to what the user must look at. After that change, this comparison should be re-run with the same three tasks.
+
+## Re-test after the fix
+
+The fix, on the same branch: the AI keeps its own working (checklists, check results, rounds) out of the reply unless asked, opens with the deliverable, and ends with a line or two on what only the user can judge. A prompt or a single short file now counts as a small job, with no plan step. A small review opens with the fixed version. "Things you may not have thought of" lists only items that change what the user should do. A rebuild is offered only when the structure is the problem. The ready prompts were updated to match.
+
+Each task ran once with the revised skill. A fresh blind judge per task compared that answer with the **same** old-skill and no-skill answers from the first round, using the same criteria.
+
+| Task | Revised skill | Old skill | No skill | Ranking |
+|---|---|---|---|---|
+| 1. From an idea | 21 (1,878 words) | 19 | **24** | none, revised, old |
+| 2. Small prompt fix | **25** (651 words) | 20 | 22 | revised, none, old |
+| 3. Review (9 planted problems) | **19** (860 words) | 14 | 16 | revised, none, old |
+
+- **The revised skill beat no skill on two of three tasks and beat the old skill on all three.** It was the shortest answer on tasks 2 and 3.
+- **Task 3:** all three answers again fixed all 9 planted problems. The judge ranked the revised answer first for putting the fixed skill first and explaining in "short plain bullets, with no table or jargon".
+- **Task 1 still lost to no skill.** The judge flagged a one-page plan table, a "Why it's designed this way" section, a "Read: your message only" line, and a test step that asks the owner to rerun every email "in a plain chat with no instructions". The test design forces the plan and the result into one reply; in real use the plan is a separate turn. Two of these were trimmed afterwards: the coverage line is skipped when there was nothing to read, and "How to test it" no longer asks end users to compare with no version. **These last two trims were not re-tested.**
+
+Same limitations as above. In addition, the judges' scale shifted between rounds (the same old and no-skill answers scored differently), so compare rankings within a round, not scores across rounds.
 
 ## Appendix: exact test material, for re-running
 

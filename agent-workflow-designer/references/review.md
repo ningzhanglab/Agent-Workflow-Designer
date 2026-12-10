@@ -27,10 +27,12 @@ Read all of it first, as ground rule 2 in SKILL.md requires. In a review, two pa
 
 ## What to deliver
 
+A small review (a prompt or one short file; see Defaults) is a small job: open with the fixed version, then a short plain list of what was wrong and what you changed. Everything below is for big reviews.
+
 1. **One-sentence verdict**: the biggest problem right now.
 2. **Problem table**: problem | where (quote the original) | effect | suggestion. Ordered by impact; how many to list: see Defaults.
-3. **Improvements**: changes worth making even though nothing is broken, such as a better structure, faster or cheaper runs, or what a well-made comparable project does (only ones you have checked). For each: the expected gain, the cost, and whether real use has shown the need; an improvement no one has needed yet is labelled as such. Describe each by what the user gets (better results, less work), not by how it works. How many: see Defaults.
-4. **Redesign options**: a "light fix" (fix the problems) and a "rebuild" (change the structure), each saying which improvements it includes. Recommend one and say why.
+3. **Improvements**, only if any are worth the user's attention: changes worth making even though nothing is broken, such as a better structure, faster or cheaper runs, or what a well-made comparable project does (only ones you have checked). For each: the expected gain, the cost, and whether real use has shown the need; an improvement no one has needed yet is labelled as such. Describe each by what the user gets (better results, less work), not by how it works. How many: see Defaults.
+4. **Redesign options**: recommend a "light fix" (fix the problems), and offer a "rebuild" (change the structure) only when the structure itself is the problem. Say which improvements each includes.
 5. **The revised version**: after the user approves an option. When there are many changes, include a summary of what was removed, merged, moved and added.
 6. **How to test**: which one or two real tasks to compare before and after.
 

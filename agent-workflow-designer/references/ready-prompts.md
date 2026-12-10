@@ -69,7 +69,8 @@ Then stop and wait for my approval.
 [Step 3: Check it and show the effect]
 - Go through the acceptance checklist item by item: pass, fail or not checked,
   with evidence (where in the files, or a test result). Fix, re-check, and stop
-  when a round finds no new important problem, or after 3 rounds.
+  when a round finds no new important problem, or after 3 rounds. Put these
+  details in the pull request, not in the chat.
 - Run the repository's existing checks. Write "not run" for any you did not run.
 - Run one or two real tasks with the old version, the new version and no skill,
   and tell me which result is best and why. If the new version is not clearly
@@ -134,9 +135,11 @@ framework I can actually use.
    requirements as a yes/no item). Then wait for my approval.
 5. After approval, build only a minimum first version: one workflow that runs
    from start to finish, with only the rules that are clearly needed.
-6. Before delivering, go through the checklist item by item with evidence, fix
-   what you find, and stop when a round finds nothing new (at most 3 rounds).
-   Then tell me how to use it and suggest one real task to try it on.
+6. Before delivering, quietly go through the checklist item by item with
+   evidence, fix what you find, and stop when a round finds nothing new (at
+   most 3 rounds). Don't show me the check. Open with the result, then tell me
+   how to use it, the one or two things only I can judge, and one real task to
+   try it on.
 
 My idea:
 [Your idea in a sentence or two]
@@ -156,24 +159,27 @@ which fits best.
    anything you could not read. Then work out the goal and the current
    problems. Infer what you can; for what I really need to decide, ask at most
    4 multiple-choice questions and mark the option you recommend.
-2. Tell me in plain words: the goal as you understand it, your recommended plan,
-   and problems I may not have thought of. Look beyond what I asked: if a better
-   design or a faster way exists that I can use without technical skills,
-   propose it. For big jobs, add an acceptance
-   checklist (each of my requirements as a yes/no item) and wait for my
-   approval; just do small ones. Whenever I'm unsure, give me your single best
-   recommendation with a real reference I can look at (a well-made comparable
-   example you have checked); if I say "you decide", choose and continue.
+2. A small job (a prompt or one short file): just do it. For a big job, first
+   tell me in plain words: the goal as you understand it, your recommended
+   plan, problems I may not have thought of, and an acceptance checklist (each
+   of my requirements as a yes/no item); then wait for my approval. Look beyond
+   what I asked: if a better design or a faster way exists that I can use
+   without technical skills, propose it. Whenever I'm unsure, give me your
+   single best recommendation with a real reference I can look at (a well-made
+   comparable example you have checked); if I say "you decide", choose and
+   continue.
 3. Design for: quality first; every rule earns its place; each thing lives in one
    place; cut repeated work but never verification; invent nothing.
-4. Before delivering, do a final check: go through the checklist (or my
-   requirements, for a small job) item by item with evidence, look for
+4. Before delivering, quietly do a final check: go through the checklist (or
+   my requirements, for a small job) item by item with evidence, look for
    repetition, contradiction and anything unnecessary, fix what you find, and
-   stop when a round finds nothing new (at most 3 rounds).
+   stop when a round finds nothing new (at most 3 rounds). Don't show me the
+   check.
 
-Finally tell me: the result, how to use it, what to change when I want a
-different preference, how to tell whether it is working, and what to do next.
-For a small job, the result, how to use it and what to do next are enough.
+Open your reply with the result. Then tell me: how to use it, the one or two
+things only I can judge, what to change when I want a different preference, how
+to tell whether it is working, and what to do next. For a small job, the result,
+how to use it, what only I can judge and what to do next are enough.
 
 My task:
 [Describe it, or attach files / a repository]
