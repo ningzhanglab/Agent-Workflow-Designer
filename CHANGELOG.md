@@ -16,6 +16,7 @@ Exact file diffs live in Git history. Use [records/](records/README.md) only whe
 - README quick start: use the skill by copying a link, in a chat window or in Claude Code ([#1](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/1)).
 
 ### Changed
+- Audits and inspection-only checks leave files unchanged. Standalone prompts now cover one-off requests, approval checklists and bounded reviews. The skill template has valid YAML, workflow examples keep sending with a person, and the project now uses the MIT License ([#3](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/3)).
 - A request for only a final check now goes straight to the structured final check, and the skill's description names that and other common requests ([#1](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/1)).
 - The "improve a skill or repository" and "general purpose" prompts now include the acceptance checklist and the finite final check, matching the skill ([#1](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/1)).
 - Small jobs are now built and checked before delivery (previously they skipped straight to delivery), and they get a shorter delivery: the result, how to use it and the next step. The "start from an idea" prompt now includes an acceptance checklist and a final check, and the prompts no longer use a generic "top expert" role ([#2](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/2)).
