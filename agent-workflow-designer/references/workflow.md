@@ -55,11 +55,11 @@ What must not be cut to save effort: checking new or conflicting facts, the fina
 
 **After:**
 
-| Step | What it does | Hands over | Done when | Approves |
-|---|---|---|---|---|
-| 1 Understand | Read the material, check the facts | Fact list with sources | Every fact has a source | — |
-| 2 Text draft | Text only, no design | Draft for approval | Complete, nothing invented | User |
-| 3 Produce | Design from the approved text | Finished post | Matches the approved text | — |
-| 4 Check | Check against the standards | Check results | All checks pass | User takes a final look |
+| Step | What it does | What it needs | Hands over | Done when | Approves |
+|---|---|---|---|---|---|
+| 1 Understand | Read the material, check the facts | Source material | Fact list with sources | Every fact has a source | — |
+| 2 Text draft | Text only, no design | Verified facts | Draft for approval | Complete, nothing invented | User |
+| 3 Produce | Design from the approved text | Approved draft | Finished post | Matches the approved text | — |
+| 4 Check | Check against the standards | Finished post and standards | Check results | All checks pass | User takes a final look |
 
 Why: text changes are cheap and design changes are expensive. Settling the text first avoids redoing the design.

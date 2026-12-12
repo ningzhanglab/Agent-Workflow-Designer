@@ -8,20 +8,21 @@ You don't need to know what a good prompt looks like, or how a skill or reposito
 
 | You have | You get |
 |---|---|
-| Just an idea | 2–3 directions to choose from, a one-page framework, then a minimal first version |
+| Just an idea | A prompt for a one-off task. For larger jobs, a recommended direction, alternatives when useful, a short plan to approve, then a working first version |
 | A task you want AI to do well | A ready-to-copy prompt |
 | A recurring job that feels messy | A step-by-step workflow with clear checkpoints |
+| An audit request | Findings with evidence and suggested fixes, with your files left unchanged |
 | A skill or repository that has grown messy | A review, a redesign plan, and the improved version |
 
 ## Principles
 
 - **Read everything first.** Before any suggestion or prompt, it reads the whole skill or repository (every page, script, test, and the change history) and tells you what it read.
 - **Less is more.** Every rule must answer a real problem. Too many rules interfere with each other.
-- **Right the first time.** It aims to finish and meet your goal in one go, with few rounds of "not quite, try again". It reads everything first, agrees a checklist with you, and keeps each rule and preference in one place, so a change you ask for lands the first time.
+- **Right the first time.** It aims to finish and meet your goal in one go, with few rounds of "not quite, try again". It reads everything first, agrees a checklist with you for larger jobs, and keeps each rule and preference in one place, so a change you ask for lands the first time.
 - **Never leaves you stuck.** When you can't decide, it gives its best recommendation with a real reference to compare against, or decides for you if you ask.
 - **Plan first for big jobs.** You approve the direction before anything is built.
 - **Cut repetition, not verification.** Faster by not redoing work, never by skipping checks.
-- **Checks that end, done quietly.** The final check runs against a checklist agreed up front, gives evidence for each item, and stops when a round finds nothing new. You get the result first, plus a line or two on what only you can judge, not the AI's working.
+- **Checks that end, done quietly.** The final check uses your requirements or agreed checklist. It stops when no new important issues appear or the review limit is reached. You get the result first, plus a line or two on what only you can judge, not the AI's working.
 - **Judge by results.** Compare new, old, and no version on the same real task.
 
 ## Quick start: copy a link
@@ -35,8 +36,8 @@ Please read this skill and use it as your instructions for this conversation:
 https://raw.githubusercontent.com/ningzhanglab/Agent-Workflow-Designer/main/agent-workflow-designer/SKILL.md
 
 When it points to a page such as references/prompt.md, open that page at the
-same address, with SKILL.md replaced by the page's path. Start by telling me
-which pages you opened.
+same address, with SKILL.md replaced by the page's path. Tell me which pages you opened.
+If delivering immediately, put that note after the result.
 
 My task:
 [Your idea in a sentence or two, or attach your files]
@@ -65,7 +66,7 @@ Then just say something like "I have an idea…" or "help me improve this skill"
 
 ## No skill? Use a prompt
 
-Four copy-and-paste prompts work in any AI chat window, with no installation: [ready-prompts.md](agent-workflow-designer/references/ready-prompts.md).
+Four standalone prompts need no installation. For repository edits, choose a tool with file access. See [ready-prompts.md](agent-workflow-designer/references/ready-prompts.md).
 
 1. Improve a skill or repository
 2. Final check: a complete, finite check instead of asking "check again" over and over
@@ -98,4 +99,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for human contributors and [AGENTS.md](AG
 
 ## License
 
-No license has been chosen yet. Until one is added as `LICENSE`, others may read this repository but have no permission to reuse it. See [LICENSE_GUIDANCE.md](LICENSE_GUIDANCE.md).
+This project uses the [MIT License](LICENSE). Include the copyright and permission notices when sharing copies or substantial portions.
