@@ -27,7 +27,9 @@ Read all of it first, as ground rule 2 in SKILL.md requires. In a review, two pa
 
 ## What to deliver
 
-A small review (a prompt or one short file; see Defaults) is a small job: open with the fixed version, then a short plain list of what was wrong and what you changed. Everything below is for big reviews.
+For an audit alone, give the verdict and findings from items 1 and 2 below, even for a single file. Report any limits on coverage. Stop there.
+
+When edits are requested, a small review (a prompt or one short file; see Defaults) is a small job: open with the fixed version, then a short plain list of what was wrong and what you changed. Everything below is for big reviews.
 
 1. **One-sentence verdict**: the biggest problem right now.
 2. **Problem table**: problem | where (quote the original) | effect | suggestion. Ordered by impact; how many to list: see Defaults.

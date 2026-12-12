@@ -28,10 +28,12 @@ Decide by scope; each rule lives in exactly one place:
 
 ## SKILL.md skeleton
 
+Replace the example name with the folder name. Describe what the skill does and when to use it. Keep the quotes around the description so punctuation such as a colon is safe.
+
 ```markdown
 ---
-name: <skill name, same as the folder>
-description: <one or two sentences: what it does + what the user says when it should be used. The AI decides whether to use the skill from this line>
+name: meeting-notes
+description: "Turn transcripts into meeting notes. Use when asked: Summarize this meeting or list action items."
 ---
 
 # <Name>

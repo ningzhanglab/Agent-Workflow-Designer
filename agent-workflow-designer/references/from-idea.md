@@ -10,24 +10,24 @@ Before designing anything new, read what the user already has (existing skills, 
 - Reuse existing rules, style and folder conventions so the new piece fits with the old.
 - Tell the user in one sentence what can be reused and why.
 
-## Step 2: Ask one round of multiple-choice questions
+## Step 2: Clarify what matters
 
 Follow the question limits in Defaults. Ask only what would change the framework, usually:
 
 1. **Who will use it?** Me / My team / Clients or customers / The public
 2. **What should it solve most?** Consistent quality / Saving time / One shared way of working / Something new
-3. **What does it produce?** A document / A spreadsheet / Images / Chat answers / A bundle of files
+3. **What does it produce?** A document / A spreadsheet / Images / Other
 4. **How often?** Once / Weekly or daily / Once per client or project
 
-A one-off small job does not need a framework; one prompt is enough. Tell the user so, then follow [prompt.md](prompt.md).
+A one-off small job does not need a framework; one prompt is enough. Tell the user so, then follow [prompt.md](prompt.md) and finish with the small-job check and delivery in SKILL.md. Skip the remaining steps.
 
-## Step 3: Offer 2 to 3 directions
+## Step 3: Recommend a direction
 
 Develop the idea into clearly different directions (how many: see Defaults), for example "light: one prompt", "standard: one skill", "full: a skill plus a workflow plus a reference library". For each, write one sentence: what it is, when it fits, how much effort it takes. Recommend one and say why.
 
 ## Step 4: A short plan, then the framework behind it
 
-Once the user picks a direction, show a short plan in their words and wait for approval: what they will get, what they need to prepare, how it will work day to day, and what the first version leaves out. A busy user approves that, not a design document; in a real-task comparison, a planning table shown to the user cost more than it helped.
+Once the user picks a direction, follow the plan and acceptance checklist in SKILL.md step 2. Cover what they will get, what they need to prepare, how it will work day to day, and what the first version leaves out. A busy user approves that, not a design document; in a real-task comparison, a planning table shown to the user cost more than it helped.
 
 Work out the full framework yourself and build it into the files; show it only if the user asks:
 
@@ -46,11 +46,13 @@ Work out the full framework yourself and build it into the files; show it only i
 
 ## Step 5: Build the first version
 
-After approval, build the first version's files following [skill-repo.md](skill-repo.md).
+After approval, build the chosen form using SKILL.md step 3. For a prompt alone, use [prompt.md](prompt.md).
 
 - Build only the minimum usable version: one complete workflow that runs from start to finish.
 - Write only the rules that are clearly needed; add others when real use shows a problem. Rules written up front for imagined problems are what make projects messy later.
 - Include a ready-to-use prompt (see [ready-prompts.md](ready-prompts.md)) and a suggested first real task, plus a few practice examples with what a good result does, so the user can test it without knowing how to test.
+
+Run the final check and deliver as described in SKILL.md steps 3 and 4.
 
 ## Step 6: Improve after real use
 
@@ -71,12 +73,13 @@ After the user tries it, improve it based on real results:
 **Three directions:**
 - Light: one prompt; a teammate pastes the week's notes and gets a draft. Least effort, but everyone will use it a little differently.
 - Standard (recommended): one skill that reads the client's notes folder and writes the report in a fixed structure. Reuses the existing notes and gives the team one shared way of working.
-- Full: adds a metrics dashboard and automatic sending. Bigger effort; worth it once the standard version is stable.
+- Full: adds a metrics dashboard and an email draft for a teammate to review and send. Bigger effort; worth it once the standard version is stable.
 
 **Short plan (as shown to the user):**
 - You get: a weekly draft report for each client, written from that client's meeting notes in the same structure every time.
 - You prepare: 2 past reports the team considers good.
 - Day to day: ask for "this week's report for [client]", read the draft, fill any gaps it marks, then send it yourself.
-- Not in the first version: metrics, charts, automatic sending.
+- Not in the first version: metrics, charts, email drafts.
+- Approval checklist: Does each draft use only that client's notes? Does it follow the agreed format? Are gaps flagged for the teammate who reviews and sends it?
 
 **Behind the plan (worked out, not shown):** the workflow (read notes → list events, decisions and open issues → draft → teammate reviews → export), the folder structure, and the ground rule that answers the likely pitfall: the AI may fill gaps with plausible but invented progress, so it reports only what the notes say and marks gaps.
