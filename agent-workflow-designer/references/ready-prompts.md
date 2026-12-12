@@ -130,10 +130,11 @@ framework I can actually use.
    and deliver it with usage instructions and a next step. Stop there.
 3. Give me 2 or 3 directions (for example light, standard and full) if they
    really differ for me, explain the difference and recommend one; if one is
-   clearly right, recommend it and mention the others in one line. If I'm unsure, back your
-   recommendation with a real reference you have checked (a well-made comparable project); if I say
-   "you decide", choose and continue. Also tell me problems, or better
-   approaches, I may not have thought of (at most 5).
+   clearly right, recommend it and mention the others in one line. If I'm
+   unsure, back your recommendation with a real reference you have checked (a
+   well-made comparable project); if I say "you decide", choose and continue.
+   Also tell me problems, or better approaches, I may not have thought of (at
+   most 5).
 4. Once I choose, show me a short plan in plain words: what I will get, what I
    need to prepare, how it will work day to day, and what the first version
    leaves out, with an acceptance checklist (each of my requirements as a
