@@ -1,8 +1,6 @@
 # Agent Workflow Designer
 
-Design prompts, workflows, and Claude skills from a simple idea — built for non-technical users.
-
-You don't need to know what a good prompt looks like, or how a skill or repository should be organized. Describe what you want, even in one sentence. The AI thinks ahead for you: it reads your material, asks a few multiple-choice questions, recommends a plan, points out problems you may not have noticed, and hands you something you can use right away. You only choose and approve.
+Describe the result you want in everyday language. The AI designs a prompt, workflow, skill or repository, checks its work and recommends when to stop. You decide important trade-offs. You can also ask it to proceed directly within a clear scope.
 
 ## What it can do
 
@@ -10,19 +8,36 @@ You don't need to know what a good prompt looks like, or how a skill or reposito
 |---|---|
 | Just an idea | A prompt for a one-off task. For larger jobs, a recommended direction, alternatives when useful, a short plan to approve, then a working first version |
 | A task you want AI to do well | A ready-to-copy prompt |
-| A recurring job that feels messy | A step-by-step workflow with clear checkpoints |
+| A recurring job that feels messy | A workflow that accounts for errors, waiting, manual corrections and future changes |
+| A question about performance | A comparison of equivalent work when measurable, with estimates and unknowns labeled |
+| A decision about whether to start using something | A recommendation based on what was checked, the remaining risk and whether further work is worthwhile |
+| A final check or "check again" | A checklist with evidence. Repeat checks show which issues are resolved, still open, unverified or new. Files stay unchanged unless you request fixes |
 | An audit request | Findings with evidence and suggested fixes, with your files left unchanged |
-| A skill or repository that has grown messy | A review, a redesign plan, and the improved version |
+| A skill or repository that has grown messy | A review, a redesign plan, and the revised version |
+
+## How to read the recommendation
+
+For substantial work or a requested check, look for a short verdict in your language.
+
+- **Ready to use** means the key requirements and critical risks were checked for the stated use. You can stop here.
+- **Trial only** means a limited use works. The reply tells you where to draw the line and what remains uncertain.
+- **Hold** means a required result failed, a critical risk is untested or a safe working path has yet to be shown.
+
+For example, a report workflow tested on sample notes can be tried on more samples. If it mixes two clients' notes, hold it back until that failure is fixed and checked. Reaching the review limit alone never earns a pass.
 
 ## Principles
+
+- **Follow the whole job.** Check the sources, people and downstream uses affected by a change. Consider what happens when volume grows or a shared preference changes.
+- **Count your time too.** A faster draft that leaves you with more manual corrections can be a poor trade. Compare the complete job.
+- **Check proactively.** For important work, seek a fresh review when available and authorized. Report missing evidence and retry real failures after fixing their cause.
 
 - **Read everything first.** Before any suggestion or prompt, it reads the whole skill or repository (every page, script, test, and the change history) and tells you what it read.
 - **Less is more.** Every rule must answer a real problem. Too many rules interfere with each other.
 - **Right the first time.** It aims to finish and meet your goal in one go, with few rounds of "not quite, try again". It reads everything first, agrees a checklist with you for larger jobs, and keeps each rule and preference in one place, so a change you ask for lands the first time.
 - **Never leaves you stuck.** When you can't decide, it gives its best recommendation with a real reference to compare against, or decides for you if you ask.
-- **Plan first for big jobs.** You approve the direction before anything is built.
+- **Plan first for big jobs.** You approve the plan once for the agreed scope. Say "go ahead directly" to skip the pause. Asking the AI to choose a direction alone still leaves the plan for you to approve.
 - **Cut repetition, not verification.** Faster by not redoing work, never by skipping checks.
-- **Checks that end, done quietly.** The final check uses your requirements or agreed checklist. It stops when no new important issues appear or the review limit is reached. You get the result first, plus a line or two on what only you can judge, not the AI's working.
+- **Quiet checks during editing.** The final check uses your requirements or agreed checklist. It stops when no new important issues appear or the review limit is reached. You get the result first, plus a line or two on what only you can judge and any fixes the AI could not verify.
 - **Judge by results.** Compare new, old, and no version on the same real task.
 
 ## Quick start: copy a link
@@ -36,7 +51,10 @@ Please read this skill and use it as your instructions for this conversation:
 https://raw.githubusercontent.com/ningzhanglab/Agent-Workflow-Designer/main/agent-workflow-designer/SKILL.md
 
 When it points to a page such as references/prompt.md, open that page at the
-same address, with SKILL.md replaced by the page's path. Tell me which pages you opened.
+same address, with SKILL.md replaced by the page's path. Resolve links
+inside a page relative to that page. Tell me which pages you opened and
+which you could not load. If the main file fails, tell me to use prompt 4
+from the README and do not claim to have used the skill.
 If delivering immediately, put that note after the result.
 
 My task:
@@ -66,22 +84,22 @@ Then just say something like "I have an idea…" or "help me improve this skill"
 
 ## No skill? Use a prompt
 
-Four standalone prompts need no installation. For repository edits, choose a tool with file access. See [ready-prompts.md](agent-workflow-designer/references/ready-prompts.md).
+For everyday use without links or installation, copy prompt 4. For repository edits, choose a tool with file access. See [ready-prompts.md](agent-workflow-designer/references/ready-prompts.md).
 
 1. Improve a skill or repository
 2. Final check: a complete, finite check instead of asking "check again" over and over
 3. When you only have an idea
-4. General purpose
+4. General purpose, including design, verification and a readiness verdict
 
 ## Structure
 
 ```text
 agent-workflow-designer/
-  SKILL.md                 Role, steps, and design principles (read every time)
+  SKILL.md                 Defaults, design, checks and readiness decisions
   references/
     from-idea.md           From a one-sentence idea to a framework
     prompt.md              Writing or improving a prompt
-    workflow.md            Designing a workflow, and making it efficient
+    workflow.md            Workflow design and performance comparisons
     skill-repo.md          Skill and repository structure
     review.md              Reviewing and redesigning something existing
     ready-prompts.md       Prompts to copy and paste

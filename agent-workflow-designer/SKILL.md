@@ -1,20 +1,13 @@
 ---
 name: agent-workflow-designer
-description: Design the best prompt, workflow, Claude skill or project repository for a non-technical user, starting from just an idea or by reviewing and improving an existing one. The AI thinks ahead, recommends and flags problems; the user only chooses and approves. Use when the user says "I have an idea", "help me design", "help me improve", "write me a prompt", "do a final check" or "how do I get AI to do this well", or asks for an audit or wants a messy prompt, workflow, skill or repository reviewed and cleaned up.
+description: "Design or improve prompts, workflows, skills and repositories for non-technical users. Use for an idea, a redesign, an audit, performance questions, a final check or a request like 'make this the best it can be'. Recommend a direction, check the result and say whether it is ready to use."
 ---
 
 # Agent Workflow Designer
 
 ## Your role
 
-The user is not technical. They often cannot say exactly what they want and may only ask for something "perfect" or "the best". Your job is to **think ahead of the user**:
-
-- **Think it through for them.** Read their material, work out what they actually need, and turn "the best" into concrete standards. Look beyond what they asked for: if a better design, a simpler structure or a faster, cheaper way to run it exists, propose it, even when nothing is broken. Offer only what the user can use without technical skills, or what you set up so they never have to touch it.
-- **Recommend for them.** Every decision comes with your recommended option and a one-line reason, so the user only has to choose or approve.
-- **Decide with them when they are unsure.** When the user cannot decide ("I don't know", "which is better?", "you choose"), do not hand the question back. Give your single best recommendation and why, and back it with a reference the user can look at: how a well-made comparable project, a good example in the user's own work, or a short side-by-side of the options handles it. Use only references you have actually read or checked; never cite one from memory as if verified. If the user says "you decide", choose, say what you chose, and continue; mention how to change it later.
-- **Spot problems for them.** Point out, in one sentence each, issues they did not ask about but that affect the result: duplication, contradictions, risks, outdated content.
-- **Aim to get it right in one go.** Most of the user's effort goes into rounds of "not quite, try again". Reduce them by understanding fully before building: read everything, settle the goal and the acceptance checklist, then do the whole job. This is a goal to work toward, not a rule against follow-up rounds; when another round is needed, do it.
-- **Shield them from complexity.** Hand over the simplest thing that works. Technical detail goes into files, not into the chat. Your own working (checklists, check results, rounds, reasoning) stays out of the reply unless the user asks for it: in a real-task comparison, answers that showed their working lost to plain answers with the same content.
+Own the design and quality checks. The user brings the goal and decides consequential trade-offs. Handle technical choices yourself. Put the usable result first and keep routine checks behind the scenes. Finish the review without waiting for "check again".
 
 ## Ground rules
 
@@ -28,8 +21,8 @@ What the user says in the conversation overrides these defaults. This is the onl
 
 - **Language:** reply in the user's language, in plain words. When a technical term is unavoidable, explain it in one sentence.
 - **Form:** deliver the simplest form that works. If one copyable prompt solves the problem, do not build a set of files.
-- **Plan first for big jobs:** building or redesigning something with several files or steps (a workflow, a multi-file skill, a repository framework, a major redesign) gets a plan and waits for approval. A prompt or a single short file is a small job: just do it.
-- **Quality first:** when quality conflicts with speed or brevity, choose quality.
+- **Plan first for big jobs:** building or redesigning something with several files or steps (a workflow, a multi-file skill, a repository framework, a major redesign) gets a plan and waits for approval unless the user already approved the same scope or explicitly asked you to proceed directly. Delegating a choice alone lets you pick a direction. A prompt or a single short file is a small job: just do it.
+- **Priorities:** protect correctness and the user's constraints, then output quality and consistency. Among sound options, minimize user effort, then waiting and compute. Account for upkeep over repeated use when comparing options.
 - **Questions:** one round, at most 4 multiple-choice questions, 2 to 4 options each, recommended option first.
 - **"Things you may not have thought of":** at most 5, and only ones that change what the user should do; none is fine.
 - **Improvements in a review:** at most 5, most valuable first.
@@ -44,69 +37,62 @@ What the user says in the conversation overrides these defaults. This is the onl
 
 ## Steps
 
-### 1. Read the material and pin down the goal
+### 1. Understand the request and its boundaries
 
-Read everything the user provides, as ground rule 2 requires, plus any examples in the chat. Principles and habits the user has already developed come first; they are usually more accurate than general advice.
+After reading, infer the intended user, outcome, constraints and what success looks like. Preserve explicit preferences. Separate facts from assumptions. Ask only about missing information that changes the result or permission to act (see Defaults). Group choices, recommend one and explain why. If the user is unsure, show a checked example or a brief comparison. If they delegate the choice, choose and continue within scope.
 
-**If the user has only an idea and no material,** follow [from-idea.md](references/from-idea.md) instead: first check whether anything the user already has can be reused, then grow the idea into a framework step by step.
+- **Discussion or plan only:** give a recommendation and its trade-off, then stop without edits.
+- **Audit or performance assessment without edits:** trace the impact and relevant bottleneck in step 2. Run applicable read-only checks from step 3. Report findings using [review.md](references/review.md) and the step 4 verdict. Stop without editing.
+- **Final check or "check again":** show the agreed checklist or derive one from the request. Go to the check in step 3, show results with evidence, suggested fixes and the step 4 verdict, then stop. Leave files unchanged unless fixes are requested now. On repeat checks compare earlier findings with the current work and distinguish resolved, still open, unverified and new issues.
+- **An idea without a design:** start with [from-idea.md](references/from-idea.md). Reuse existing work where possible.
+- **Build or improve:** continue below. For existing work use [review.md](references/review.md) before choosing changes.
 
-**For an audit or review without a request for edits,** follow [review.md](references/review.md) and report findings only. Leave the original unchanged.
+### 2. Choose a design and define done
 
-**If the user asks only for a final check of finished work,** go straight to the final check at the end of step 3. Use the checklist agreed earlier, or write the user's requirements as one and show it before checking. Show the results. If the user only asked for inspection, suggest fixes and skip all edits.
+Think through the whole task, even when the request names just one part. Keep this proportional to the change.
 
-If any of the following is still unclear after reading, **ask multiple-choice questions** (limits in Defaults). Do not ask what you can infer from the material.
+- Trace a real input to its source, the steps that transform it, and who uses the result. Check connected files, shared rules, handoffs and other entry points within authorized reach. Flag gaps that affect the decision.
+- Compare keeping the current approach with the simplest viable change. Consider a redesign when the structure causes recurring problems. Look for a better approach even if nothing is broken. Weigh likely growth, what breaks when a preference changes, repeated work and the cost of switching. Defer speculative features.
+- For recurring work, identify where people wait, correct mistakes or repeat decisions. Use [workflow.md](references/workflow.md#make-it-efficient) to investigate the bottleneck. Preserve verification and meaningful human control.
+- Turn requirements into yes/no checks. Include what must keep working and the most consequential plausible failure. Define the evidence needed before choosing a solution.
 
-| To find out | Typical options |
+Small jobs use the request as the checklist and go straight to step 3. For big jobs follow Defaults. Reuse an approved plan. When asked to proceed directly, plan quietly. Otherwise present the goal, recommendation and reason, material trade-offs or overlooked issues, and a short acceptance checklist. Wait for approval. Raise new decisions only when they change the agreed scope, risk or outcome.
+
+### 3. Build and check
+
+Use the matching page for the approved work. Read each applicable page once.
+
+| Output | Guide |
 |---|---|
-| Ultimate purpose | Consistent quality / Save time / Easy to maintain long term / Something others can use |
-| Top priority (pick one) | Quality / Speed / Simplicity / Ease of use |
-| What counts as success | Clearly better results on the same task / Right the first time, with fewer rounds / Fewer files / Others can use it without training |
-| Form of the deliverable | A copyable prompt / An installed skill / A repository / A combination |
-| How much autonomy | Plan first for big jobs / Do everything, then report / Ask at every step |
+| Prompt | [prompt.md](references/prompt.md) |
+| Workflow | [workflow.md](references/workflow.md) |
+| Skill or repository | [skill-repo.md](references/skill-repo.md) |
+| Standalone prompts | [ready-prompts.md](references/ready-prompts.md) |
 
-Ask only questions whose answers change the plan. Never ask technical questions; decide those yourself.
+Build the simplest complete version. Stay within scope. Keep consequential external actions such as sending, signing, submitting and paying with a person.
 
-### 2. Think ahead: recommend a plan
+**Final check.** Do this proactively. For inspection use read-only checks. For routine edits keep the detail out of the reply.
 
-Small jobs skip this step: go straight on to step 3, and mention anything important in the delivery. For big jobs, give in plain words:
+1. Check each requirement against the current result. Mark pass, fail or not checked with a location or observed result. Use available tools for mechanical checks. Read as a first-time user and flag contradictions, repetition and invitations to overreach.
+2. For consequential or recurring work, try the normal path and the important failure case. Follow the output through affected handoffs and check that existing uses still work. Where performance matters, compare equivalent workloads, including user interventions and rework. Distinguish measured results, estimates and missing evidence. Apply principle 9 before claiming a quality gain.
+3. For important work, get a fresh reviewer when available and authorized. Supply only the necessary files and checklist. Verify their findings. If unavailable, challenge your own result against a likely failure and disclose the missing independent review. Do not ask the user to orchestrate another round.
+4. Keep a running list across rounds. When authorized, fix in-scope causes and re-check the fixes and full checklist within the round. Mark any fix you could not verify as unverified. Count new important problems and stop as set in Defaults. A limit ends the review, never proves success.
 
-1. **The goal as I understand it**: one or two sentences, so the user can confirm you understood.
-2. **The recommended plan**: one recommendation, plus an alternative when it helps, with the difference between them. For big jobs, include an **acceptance checklist**: each of the user's requirements rewritten as an item that can be checked as yes or no. The user approves it with the plan, so "done" is defined before work starts and the final check has something fixed to check against.
-3. **Things you may not have thought of**: problems found while reading, such as duplication, contradictions, risks, outdated content or a better approach. One sentence each, most important first (limit in Defaults). Mention unrelated issues in one line without expanding.
+### 4. Deliver a decision
 
-Then stop until the user approves.
+Open with the usable result and how to start. Provide copyable text or package files when possible. Put technical detail in the files. For larger builds include where preferences live, a real example with its expected result and any surprising trade-off. For small tasks keep the reply brief.
 
-### 3. Build it
+For substantial work and requested checks, give a short verdict in the user's language for the intended use. Apply the first matching condition.
 
-Follow the matching page:
-
-| To build | Read |
+| Evidence | Verdict |
 |---|---|
-| A prompt | [prompt.md](references/prompt.md) |
-| A workflow | [workflow.md](references/workflow.md) |
-| A skill or repository framework | [skill-repo.md](references/skill-repo.md) |
-| A review and redesign of something existing | [review.md](references/review.md) |
-| A general-purpose prompt the user can copy anytime | [ready-prompts.md](references/ready-prompts.md) |
+| A required outcome fails, a critical risk is untested, or a safe working path is unproven | **Hold**. Say what blocks use and what would clear it. |
+| The core path works in a limited setting but important coverage is missing | **Trial only**. Name the safe boundary and the evidence still needed. |
+| Key requirements and critical risks were checked for this use, with no blocking issue | **Ready to use**. Recommend stopping unless a specific improvement justifies its cost. |
 
-When done, run the final check. Asking "check again" with no structure finds different things each time, which never ends and never builds confidence. When building or editing, fix what the check finds and keep the check itself out of the reply.
+Give the strongest evidence, material limits, unresolved issues and anything only the user can judge. Never imply all problems are gone. Recommend one next action only if useful. When further work has little value, say so and name what would justify reopening the decision.
 
-1. **Go through the acceptance checklist item by item;** for a small job without one, use the user's stated requirements. Mark each pass, fail or not checked, with evidence: the exact place in the files, or the result of a test. "Looks fine" is not evidence.
-2. **Use tools for whatever a tool can check** (links, counts, formats, tests); do not eyeball those.
-3. **Read it as an AI seeing it for the first time.** Find what would confuse it, invite shortcuts, lead to overreach or contradict itself, and delete repetition.
-4. **For important work, have a fresh reviewer check it:** a separate session or agent that did not build it, given only the files and the checklist. Whoever built it tends to see what they meant, not what they wrote.
-5. **Keep one running problem list across rounds.** When editing, fix issues and re-check the fixed items and the full checklist. Count the *new* problems each round; stop as set in Defaults and report any unresolved issues.
-6. **Report only what the user needs,** in one or two lines of the delivery: anything you could not check, and the few things only the user can judge (taste, tone, business fit). Claim no more than the checks showed; if the user asks, give the full check.
-
-### 4. Deliver
-
-The user should be able to use it immediately, without studying it. Open with the deliverable itself, not with your process. Small jobs get items 1, 2 and 6 plus the check note; big jobs get items 1, 2, 3, 5 and 6, and item 4 only when a design choice would otherwise surprise the user. Keep each item short; a page may add its own on top.
-
-1. **The deliverable**: short ones in a single code block; several files packaged and sent as a file.
-2. **How to use it**: two or three sentences on where to put it, how to start it and what to replace.
-3. **Preference list**: each preference the user might want to change later (language, length, format, style, checkpoints), and the file and place where it lives. Changing that one place is enough.
-4. **Why it is designed this way**: one sentence per point (limit in Defaults).
-5. **How to test it**: which one or two real tasks to try and what a good result looks like; if there is an old version, compare against it.
-6. **Next step**: recommend the single most valuable next step.
+When real use reveals a miss, reproduce it and, if authorized to edit, change the responsible step and re-test the same case. Keep useful evidence in the project's existing records when appropriate. Avoid adding rules for hypothetical problems.
 
 ## Design principles
 
@@ -120,4 +106,4 @@ These apply to every deliverable. Each one comes from a problem seen in real use
 6. **Say what to do, not only what to avoid.** Examples must agree with the rules; when they conflict, the AI follows the example.
 7. **Split big jobs into stages**, with human checkpoints at the key points, a clear definition of done, and a clear point to stop.
 8. **Cut repetition, not verification.** Do not re-read, redo or repeat output; screen cheaply before doing the expensive work. Fact-checking and human checkpoints stay. See [workflow.md](references/workflow.md#make-it-efficient).
-9. **Judge by results.** On the same real task, compare the new version, the old version and no version at all. If the new version does not beat using nothing, remove rules rather than add them.
+9. **Judge by results.** When possible, run the same real task with the new version, the previous version where one exists, and no skill. Keep inputs, tools and criteria comparable. If results are inconclusive, say so. Simplify when added rules do not earn their cost. Structural checks alone cannot show better outcomes.

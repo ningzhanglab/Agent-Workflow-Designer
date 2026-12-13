@@ -27,6 +27,10 @@ You already know how to write a prompt. These are the parts most often left out:
 | Applies a rule where it does not fit | All caps, "MUST", "always", "if in doubt, do X" | Plain wording plus the specific situations where it applies |
 | Requirements conflict | "Keep it short" and "the more detail the better" | Remove one, or say when each applies |
 
+## Try the prompt
+
+Use the intended setting when available. For example, try the guide below with a missing button name. A useful draft flags the gap and still explains the verified steps. If you only reviewed the wording, say so when it affects use.
+
 ## Before and after
 
 **Before**
