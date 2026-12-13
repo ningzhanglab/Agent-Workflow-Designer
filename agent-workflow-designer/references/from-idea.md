@@ -6,7 +6,7 @@ The user has a one-sentence idea, such as "I want AI to help my team write weekl
 
 Before designing anything new, read what the user already has (existing skills, repositories, files, similar past work) as thoroughly as ground rule 2 in SKILL.md requires.
 
-- If something already covers part of the idea, extend it rather than building a duplicate.
+- If something already covers part of the idea, consider extending it. For work spanning projects, use [continuity.md](continuity.md) to identify the right owner before proposing a new skill.
 - Reuse existing rules, style and folder conventions so the new piece fits with the old.
 - Tell the user in one sentence what can be reused and why.
 

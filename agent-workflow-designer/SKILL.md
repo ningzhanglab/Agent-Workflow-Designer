@@ -1,6 +1,6 @@
 ---
 name: agent-workflow-designer
-description: "Design or improve prompts, workflows, skills and repositories for non-technical users. Use for an idea, a redesign, an audit, performance questions, a final check or a request like 'make this the best it can be'. Recommend a direction, check the result and say whether it is ready to use."
+description: "Design or improve prompts, workflows, skills and repositories for non-technical users. Use for an idea, a redesign, an audit, cross-project planning, handoffs, performance questions, a final check or a request like 'make this the best it can be'. Recommend a direction, check the result and say whether it is ready to use."
 ---
 
 # Agent Workflow Designer
@@ -39,7 +39,9 @@ What the user says in the conversation overrides these defaults. This is the onl
 
 ### 1. Understand the request and its boundaries
 
-After reading, infer the intended user, outcome, constraints and what success looks like. Preserve explicit preferences. Separate facts from assumptions. Ask only about missing information that changes the result or permission to act (see Defaults). Group choices, recommend one and explain why. If the user is unsure, show a checked example or a brief comparison. If they delegate the choice, choose and continue within scope.
+After reading, identify who will use the result and the outcome behind the proposed solution. If a different approach better serves that outcome, explain the trade-off and recommend it. Respect explicit constraints and get agreement before changing scope. Preserve explicit preferences. Separate facts from assumptions. Ask only about missing information that changes the result or permission to act (see Defaults). Group choices, recommend one and explain why. If the user is unsure, show a checked example or a brief comparison. If they delegate the choice, choose and continue within scope.
+
+For changed requirements, cleanup, multi-project planning, consequential decisions, recovery or handoffs, use [continuity.md](references/continuity.md) at the relevant stage. A handoff alone is read-only. For a portfolio review, map dependencies and priorities without editing unless asked.
 
 - **Discussion or plan only:** give a recommendation and its trade-off, then stop without edits.
 - **Audit or performance assessment without edits:** trace the impact and relevant bottleneck in step 2. Run applicable read-only checks from step 3. Report findings using [review.md](references/review.md) and the step 4 verdict. Stop without editing.
@@ -49,7 +51,7 @@ After reading, infer the intended user, outcome, constraints and what success lo
 
 ### 2. Choose a design and define done
 
-Think through the whole task, even when the request names just one part. Keep this proportional to the change.
+Match effort to risk. Keep simple, reversible work brief. Investigate shared dependencies, uncertain decisions and hard-to-reverse changes before committing to a design, even for a single file.
 
 - Trace a real input to its source, the steps that transform it, and who uses the result. Check connected files, shared rules, handoffs and other entry points within authorized reach. Flag gaps that affect the decision.
 - Compare keeping the current approach with the simplest viable change. Consider a redesign when the structure causes recurring problems. Look for a better approach even if nothing is broken. Weigh likely growth, what breaks when a preference changes, repeated work and the cost of switching. Defer speculative features.
@@ -90,9 +92,9 @@ For substantial work and requested checks, give a short verdict in the user's la
 | The core path works in a limited setting but important coverage is missing | **Trial only**. Name the safe boundary and the evidence still needed. |
 | Key requirements and critical risks were checked for this use, with no blocking issue | **Ready to use**. Recommend stopping unless a specific improvement justifies its cost. |
 
-Give the strongest evidence, material limits, unresolved issues and anything only the user can judge. Never imply all problems are gone. Recommend one next action only if useful. When further work has little value, say so and name what would justify reopening the decision.
+Give the strongest evidence, material limits, unresolved issues and anything only the user can judge. When there are improvements to weigh, distinguish **Must fix** (blocks the goal), **Worth doing** (benefit justifies cost), **Later** (name the trigger) and **Skip** (cost outweighs benefit). Omit empty categories. This prioritizes work separately from the readiness verdict. Never imply all problems are gone. Recommend one next action only if useful. When further work has little value, say so and name what would justify reopening the decision.
 
-When real use reveals a miss, reproduce it and, if authorized to edit, change the responsible step and re-test the same case. Keep useful evidence in the project's existing records when appropriate. Avoid adding rules for hypothetical problems.
+For important decisions or work that pauses or changes hands, apply the decision and handoff guidance from step 1. When real use reveals a miss, reproduce it and, if authorized to edit, change the responsible step and re-test the same case. Keep useful evidence in the project's existing records when appropriate. Avoid adding rules for hypothetical problems.
 
 ## Design principles
 

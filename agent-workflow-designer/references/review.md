@@ -6,6 +6,8 @@ Goal: find what makes results worse or work slower, find what would make them be
 
 Read all of it first, as ground rule 2 in SKILL.md requires. In a review, two parts matter most because rules alone do not show them: the change history, which says what went wrong before and why each rule was added, and real outputs, where most problems actually appear. Every finding in the problem table must quote the place it comes from; a finding you cannot point to in the material does not go in.
 
+For shared changes, check protected behavior and affected projects using [continuity.md](continuity.md). Apply the priorities in SKILL.md step 4 to findings and optional improvements. A recommendation to remove something is separate from permission to remove it.
+
 ## Review checklist
 
 | Problem | How to spot it |

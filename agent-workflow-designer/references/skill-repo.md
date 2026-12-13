@@ -90,6 +90,8 @@ Trace the most common request from the README through the files it loads to the 
 
 ## Across repositories
 
+For a shared change or a portfolio review, follow [continuity.md](continuity.md) for ownership, change order, compatibility and recovery.
+
 - Each kind of information is owned by one repository. For example, product data is maintained only in the data repository; the website repository reads its exported version and never edits it, and reports problems back in an agreed format.
 - Each skill lives in one repository only. Where it is needed elsewhere, install or reference it; do not copy it and edit the copies separately, or they drift apart.
 - When an old version is retired, say at the top of its README where it moved, then archive it, so no one keeps editing two versions.
