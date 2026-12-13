@@ -27,7 +27,7 @@ Develop the idea into clearly different directions (how many: see Defaults), for
 
 ## Step 4: A short plan, then the framework behind it
 
-Once the user picks a direction, follow the plan and acceptance checklist in SKILL.md step 2. Cover what they will get, what they need to prepare, how it will work day to day, and what the first version leaves out. A busy user approves that, not a design document; in a real-task comparison, a planning table shown to the user cost more than it helped.
+With a direction chosen by the user or delegated to you, follow the plan and acceptance checklist in SKILL.md step 2. Cover what they will get, what they need to prepare, how it will work day to day, and what the first version leaves out. A busy user approves that, not a design document; in a real-task comparison, a planning table shown to the user cost more than it helped.
 
 Work out the full framework yourself and build it into the files; show it only if the user asks:
 
@@ -35,9 +35,9 @@ Work out the full framework yourself and build it into the files; show it only i
 |---|---|
 | One-sentence goal | Who it is for and what problem it solves |
 | Input and output | What material the user provides; what it produces and in what format |
-| Workflow | A 3 to 6 step table: what each step does, what it hands over, who approves; see [workflow.md](workflow.md) |
+| Workflow | A step table: what each step does, what it hands over, who approves; see [workflow.md](workflow.md) |
 | Structure | Which files and folders are needed, as a simple tree; see [skill-repo.md](skill-repo.md) |
-| Ground rules | Things it must never do, such as inventing facts or leaking private data; at most 5 |
+| Ground rules | Things it must never do, such as inventing facts or leaking private data |
 | Defaults | Choices the user may want to adjust later, such as language, length and style, and where each lives |
 | First version: in and out | The first version does only the core workflow; everything else goes on a "later" list |
 | What the user should prepare | For example 2 or 3 examples of good results, house rules, common reference material |
@@ -46,11 +46,11 @@ Work out the full framework yourself and build it into the files; show it only i
 
 ## Step 5: Build the first version
 
-After approval, build the chosen form using SKILL.md step 3. For a prompt alone, use [prompt.md](prompt.md).
+Build the chosen form using SKILL.md step 3 once step 2 permits it. For a prompt alone, use [prompt.md](prompt.md).
 
 - Build only the minimum usable version: one complete workflow that runs from start to finish.
 - Write only the rules that are clearly needed; add others when real use shows a problem. Rules written up front for imagined problems are what make projects messy later.
-- Include a ready-to-use prompt (see [ready-prompts.md](ready-prompts.md)) and a suggested first real task, plus a few practice examples with what a good result does, so the user can test it without knowing how to test.
+- Include a task-specific starter prompt and practice examples from the checks in SKILL.md step 3. For the report below, try complete notes and notes with an unresolved decision. A good draft keeps the decision open.
 
 Run the final check and deliver as described in SKILL.md steps 3 and 4.
 
@@ -58,7 +58,7 @@ Run the final check and deliver as described in SKILL.md steps 3 and 4.
 
 After the user tries it, improve it based on real results:
 
-- Where a result falls short, add a rule or change a step for exactly that problem, and note which problem each change answers.
+- Use the real-use feedback process in SKILL.md step 4.
 - Add items from the "later" list one at a time once the first version is stable.
 - From here on, this is improving something that exists; follow [review.md](review.md).
 

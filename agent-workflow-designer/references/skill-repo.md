@@ -84,6 +84,10 @@ records/         Detailed records of major decisions and evaluations (big events
 - The bar for a new rule: a real observed problem or a new requirement from the user
 - Ground rules that must not be weakened
 
+## Check the entry points people use
+
+Trace the most common request from the README through the files it loads to the delivered result. Try it with only what that entry point can access. For example, a copied link may open the main file but fail to load a reference. Check the linked path separately from an installed copy. Report inaccessible pages and the usable fallback. A local pass alone says nothing about a published version.
+
 ## Across repositories
 
 - Each kind of information is owned by one repository. For example, product data is maintained only in the data repository; the website repository reads its exported version and never edits it, and reports problems back in an agreed format.

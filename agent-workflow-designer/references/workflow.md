@@ -4,7 +4,7 @@ A workflow breaks a recurring job into fixed steps: what each step does, what it
 
 ## How to design one
 
-1. **Write down how it is done today.** Have the user describe it, or reconstruct it from existing files and chats. Do not invent a brand-new process from nothing.
+1. **Write down how it is done today.** Have the user describe it, or reconstruct it from existing files and chats. For a new idea, label the proposed steps as a first draft and test them against an example.
 2. **Find the pain points.** Which step takes longest? Where do errors and rework happen? Which steps are done twice? Where does work wait for a person?
 3. **Rearrange the steps** using the checklist below.
 4. **For each step, state:**
@@ -12,7 +12,7 @@ A workflow breaks a recurring job into fixed steps: what each step does, what it
 | Step | What it does | What it needs | What it hands over | Done when | Who approves |
 |---|---|---|---|---|---|
 
-5. **Mark what the AI does and what people do.** Signing, paying, submitting and sending anything outside go to people; the AI prepares and checks.
+5. **Mark what the AI does and what people do.** Apply the human handoffs in SKILL.md step 3.
 
 ## Checklist
 
@@ -27,7 +27,9 @@ A workflow breaks a recurring job into fixed steps: what each step does, what it
 
 ## Make it efficient
 
-Find where the waste really is before changing anything. If there are run logs or records, read them first: which step is slowest, what gets re-read, what gets redone. If there are none, add a simple record to the new workflow (time per step, number of errors) so the next round has numbers to compare.
+Find where the waste really is before changing anything. If there are run logs or records, read them first: which step is slowest, what gets re-read, what gets redone. If there are none, observe a representative run when possible. Compare the same workload before and after. Track the suspected bottleneck alongside output errors and human effort. Use elapsed time, repeated reads or token counts only when observable.
+
+For example, a weekly report may finish sooner because a reviewer now has to reconcile two totals manually. Count that extra handoff and check the final totals before recommending the change. Keep the simpler process if the change just moves work to the user.
 
 Common savings:
 
