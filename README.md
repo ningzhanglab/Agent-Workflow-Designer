@@ -2,6 +2,8 @@
 
 Describe the result you want in everyday language. The AI designs a prompt, workflow, skill or repository, checks its work and recommends when to stop. You decide important trade-offs. You can also ask it to proceed directly within a clear scope.
 
+Use it across the AI projects you choose to share. It can coordinate design, quality checks and maintenance while specialist skills handle their own subject matter. It works with the files and access available in the current session.
+
 ## What it can do
 
 | You have | You get |
@@ -9,11 +11,16 @@ Describe the result you want in everyday language. The AI designs a prompt, work
 | Just an idea | A prompt for a one-off task. For larger jobs, a recommended direction, alternatives when useful, a short plan to approve, then a working first version |
 | A task you want AI to do well | A ready-to-copy prompt |
 | A recurring job that feels messy | A workflow that accounts for errors, waiting, manual corrections and future changes |
+| A requirement that changed | A check of affected files, existing uses to protect and a recovery plan for risky changes |
+| Several related projects | A map of shared responsibilities, conflicting versions and which changes to make first |
+| Work moving to a new chat or teammate | A copyable handoff with decisions, evidence, unresolved risks and the next step |
 | A question about performance | A comparison of equivalent work when measurable, with estimates and unknowns labeled |
 | A decision about whether to start using something | A recommendation based on what was checked, the remaining risk and whether further work is worthwhile |
 | A final check or "check again" | A checklist with evidence. Repeat checks show which issues are resolved, still open, unverified or new. Files stay unchanged unless you request fixes |
 | An audit request | Findings with evidence and suggested fixes, with your files left unchanged |
 | A skill or repository that has grown messy | A review, a redesign plan, and the revised version |
+
+For example, ask "Review these projects together. Which parts should we share, what could break, and what should we change first?" For ongoing comparisons, share earlier results or an accessible project history. The skill runs when invoked and cannot monitor projects in the background.
 
 ## How to read the recommendation
 
@@ -25,7 +32,13 @@ For substantial work or a requested check, look for a short verdict in your lang
 
 For example, a report workflow tested on sample notes can be tried on more samples. If it mixes two clients' notes, hold it back until that failure is fixed and checked. Reaching the review limit alone never earns a pass.
 
+Improvement suggestions use **Must fix**, **Worth doing**, **Later** or **Skip**. These tell you where effort pays off. The verdict tells you whether you can use the current result.
+
 ## Principles
+
+- **Question the proposed solution.** If an existing skill can meet your goal, expect a comparison before adding another.
+- **Protect what works.** Follow a changed rule to its users, test the familiar path and look for obsolete work that can safely go.
+- **Match effort to risk.** Keep routine work short. Preserve important decisions and plan recovery when a change is hard to undo.
 
 - **Follow the whole job.** Check the sources, people and downstream uses affected by a change. Consider what happens when volume grows or a shared preference changes.
 - **Count your time too.** A faster draft that leaves you with more manual corrections can be a poor trade. Compare the complete job.
@@ -89,7 +102,7 @@ For everyday use without links or installation, copy prompt 4. For repository ed
 1. Improve a skill or repository
 2. Final check: a complete, finite check instead of asking "check again" over and over
 3. When you only have an idea
-4. General purpose, including design, verification and a readiness verdict
+4. General purpose, including cross-project planning, checks and handoffs
 
 ## Structure
 
@@ -97,6 +110,7 @@ For everyday use without links or installation, copy prompt 4. For repository ed
 agent-workflow-designer/
   SKILL.md                 Defaults, design, checks and readiness decisions
   references/
+    continuity.md          Cross-project changes, recovery, decisions and handoffs
     from-idea.md           From a one-sentence idea to a framework
     prompt.md              Writing or improving a prompt
     workflow.md            Workflow design and performance comparisons
