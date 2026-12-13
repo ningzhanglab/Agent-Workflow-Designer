@@ -44,11 +44,11 @@ Improvement suggestions use **Must fix**, **Worth doing**, **Later** or **Skip**
 - **Count your time too.** A faster draft that leaves you with more manual corrections can be a poor trade. Compare the complete job.
 - **Check proactively.** For important work, seek a fresh review when available and authorized. Report missing evidence and retry real failures after fixing their cause.
 
-- **Read everything first.** Before any suggestion or prompt, it reads the whole skill or repository (every page, script, test, and the change history) and tells you what it read.
+- **Read everything on the first pass.** On follow-up, verify the earlier version, read changes and check what depends on them. Repeat the full read when coverage is uncertain.
 - **Less is more.** Every rule must answer a real problem. Too many rules interfere with each other.
-- **Right the first time.** It aims to finish and meet your goal in one go, with few rounds of "not quite, try again". It reads everything first, agrees a checklist with you for larger jobs, and keeps each rule and preference in one place, so a change you ask for lands the first time.
+- **Define success early.** Agree on what to protect. Report failures with evidence, including where a required item was missing. Flag anything that could not be checked.
 - **Never leaves you stuck.** When you can't decide, it gives its best recommendation with a real reference to compare against, or decides for you if you ask.
-- **Plan first for big jobs.** You approve the plan once for the agreed scope. Say "go ahead directly" to skip the pause. Asking the AI to choose a direction alone still leaves the plan for you to approve.
+- **Plan by impact.** A one-line change can break another project. Keep the old interface working until the transition is verified. Approve the plan once or ask to proceed directly. A new consequential choice still needs a decision.
 - **Cut repetition, not verification.** Faster by not redoing work, never by skipping checks.
 - **Quiet checks during editing.** The final check uses your requirements or agreed checklist. It stops when no new important issues appear or the review limit is reached. You get the result first, plus a line or two on what only you can judge and any fixes the AI could not verify.
 - **Judge by results.** Compare new, old, and no version on the same real task.

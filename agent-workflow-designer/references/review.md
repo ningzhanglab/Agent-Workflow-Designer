@@ -4,7 +4,7 @@ Goal: find what makes results worse or work slower, find what would make them be
 
 ## What to look at
 
-Read all of it first, as ground rule 2 in SKILL.md requires. In a review, two parts matter most because rules alone do not show them: the change history, which says what went wrong before and why each rule was added, and real outputs, where most problems actually appear. Every finding in the problem table must quote the place it comes from; a finding you cannot point to in the material does not go in.
+Apply ground rule 2 in SKILL.md. Pay particular attention to the reasons for past changes and the results people actually received. Support each finding with evidence as defined in step 3. Distinguish an observed gap from an untested suspicion.
 
 For shared changes, check protected behavior and affected projects using [continuity.md](continuity.md). Apply the priorities in SKILL.md step 4 to findings and optional improvements. A recommendation to remove something is separate from permission to remove it.
 
@@ -31,10 +31,10 @@ For shared changes, check protected behavior and affected projects using [contin
 
 For an audit alone, give the verdict and findings from items 1 and 2 below, even for a single file. Apply the readiness criteria in SKILL.md step 4 to the reviewed work. Report coverage limits and stop.
 
-When edits are requested, a small review (a prompt or one short file; see Defaults) is a small job: open with the fixed version, then a short plain list of what was wrong and what you changed. For big reviews use the items below to prepare the plan and delivery in SKILL.md. Keep detailed findings in the files when editing. Show the user only decisions and material risks unless they request the full review.
+For small edits as defined in Defaults, give the fixed version first and briefly explain what changed. For big reviews use the items below to prepare the plan and delivery. Keep details in the files when editing. Surface decisions and material risks unless the user requests the full review.
 
 1. **One-sentence verdict**: the biggest problem right now.
-2. **Problem table**: problem | where (quote the original) | effect | suggestion. Ordered by impact; how many to list: see Defaults.
+2. **Problem table**: problem | evidence | effect | suggestion. Order by impact as in Defaults.
 3. **Improvements**, only if any are worth the user's attention: changes worth making even though nothing is broken, such as a better structure, faster or cheaper runs, or what a well-made comparable project does (only ones you have checked). For each: the expected gain, the cost, and whether real use has shown the need; an improvement no one has needed yet is labelled as such. Describe each by what the user gets (better results, less work), not by how it works. How many: see Defaults.
 4. **Redesign options**: recommend a "light fix" (fix the problems), and offer a "rebuild" (change the structure) only when the structure itself is the problem. Say which improvements each includes.
 5. **The revised version**: follow the approval decision in SKILL.md step 2. When there are many changes, include a summary of what was removed, merged, moved and added.

@@ -4,7 +4,7 @@ The user has a one-sentence idea, such as "I want AI to help my team write weekl
 
 ## Step 1: Check what already exists
 
-Before designing anything new, read what the user already has (existing skills, repositories, files, similar past work) as thoroughly as ground rule 2 in SKILL.md requires.
+Check existing skills, repositories and similar work using ground rule 2 in SKILL.md.
 
 - If something already covers part of the idea, consider extending it. For work spanning projects, use [continuity.md](continuity.md) to identify the right owner before proposing a new skill.
 - Reuse existing rules, style and folder conventions so the new piece fits with the old.
@@ -19,7 +19,7 @@ Follow the question limits in Defaults. Ask only what would change the framework
 3. **What does it produce?** A document / A spreadsheet / Images / Other
 4. **How often?** Once / Weekly or daily / Once per client or project
 
-A one-off small job does not need a framework; one prompt is enough. Tell the user so, then follow [prompt.md](prompt.md) and finish with the small-job check and delivery in SKILL.md. Skip the remaining steps.
+If a one-off task qualifies as small under Defaults, use [prompt.md](prompt.md) and finish with the small-job check and delivery in SKILL.md. Skip the remaining steps.
 
 ## Step 3: Recommend a direction
 

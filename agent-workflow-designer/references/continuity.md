@@ -1,6 +1,6 @@
 # Keep connected projects working over time
 
-Use the parts that match the task. A small wording change needs only a focused check. Keep working notes private unless the user needs a decision, a plan or a handoff.
+Use the parts that match the task. Apply the risk criteria in Defaults even for wording changes. Keep working notes private unless the user needs a decision, a plan or a handoff.
 
 ## Coordinate projects
 
@@ -16,7 +16,7 @@ Recommend reuse, an extension or a separate specialist based on differences in r
 
 **For a risky change**, identify the last working version, what would trigger recovery and how to restore only this change while preserving unrelated work. Try a reversible sample first. If recovery is uncertain, keep the proposal isolated. A recovery plan alone does not authorize a rollback.
 
-**When authorized**, update the source and synchronize affected uses. Follow each project's generation process. Where versions cannot change together, keep the old interface usable until consumers are verified or agree on a coordinated switch. Report work outside scope with the affected owner and needed change. Check for obsolete steps and duplicate rules. Confirm their original purpose and remaining users before proposing removal. Retire only what is authorized and covered by a working replacement or shown to be unused.
+**When authorized**, update the source and synchronize affected uses. Follow each project's generation process. Keep the existing interface working while any consumer is unavailable or unverified. If compatibility cannot be preserved, hold the switch until affected owners agree on a migration and verify it. Report out-of-scope dependencies and the change each owner needs. Check the purpose and remaining users of obsolete steps or duplicate rules. Retire them only with permission and evidence of a working replacement or disuse.
 
 **Verify** the new requirement and replay the protected case through the usual entry point. Compare with the baseline and explain any unintended difference. Check each affected handoff, including old consumers and a missing or incompatible input. If a required path breaks, pause rollout and apply the verdict in SKILL.md step 4. State which projects and versions were actually checked.
 
