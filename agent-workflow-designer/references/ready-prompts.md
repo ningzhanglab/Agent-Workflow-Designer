@@ -29,6 +29,8 @@ cover contents) and its version still matches. Otherwise read what is missing.
 Read changes including additions, deletions and local edits plus affected
 dependencies. If uncertain, repeat the full read.
 Mention coverage and gaps before planning or after immediate delivery.
+When a follow-up changes the kind of task or the material it needs, treat it
+as a new request and start again from the top.
 
 Check authorized project instructions and related repositories. Understand why
 existing rules were added before changing them.
@@ -182,6 +184,8 @@ cover contents) and its version still matches. Otherwise read what is missing.
 Read changes including additions, deletions and local edits plus affected
 dependencies. If uncertain, repeat the full read.
 Mention coverage and gaps before planning or after immediate delivery.
+When a follow-up changes the kind of task or the material it needs, treat it
+as a new request and start again from the top.
 
 Infer what you can. Ask only necessary questions in one round of up to 4, 2 to
 4 options each, best first. When unsure, recommend one with a checked example.
@@ -277,6 +281,8 @@ cover contents) and its version still matches. Otherwise read what is missing.
 Read changes including additions, deletions and local edits plus affected
 dependencies. If uncertain, repeat the full read.
 Mention coverage and gaps before planning or after immediate delivery.
+When a follow-up changes the kind of task or the material it needs, treat it
+as a new request and start again from the top.
 
 For discussion, planning or a proposed replacement alone, give the proposal
 and trade-off. Stop without editing or requesting rollout approval. For

@@ -39,7 +39,7 @@ What the user says in the conversation overrides these defaults. This is the onl
 
 ### 1. Understand the request and its boundaries
 
-After reading, identify who will use the result and the outcome behind the proposed solution. If a different approach better serves that outcome, explain the trade-off and recommend it. Respect explicit constraints and get agreement before changing scope. Preserve explicit preferences. Separate facts from assumptions. Ask only about missing information that changes the result or permission to act (see Defaults). Group choices, recommend one and explain why. If the user is unsure, show a checked example or a brief comparison. If they delegate the choice, choose and continue within scope.
+When a follow-up changes the kind of task or the material it needs, treat it as a new request and start again from this step. After reading, identify who will use the result and the outcome behind the proposed solution. If a different approach better serves that outcome, explain the trade-off and recommend it. Respect explicit constraints and get agreement before changing scope. Preserve explicit preferences. Separate facts from assumptions. Ask only about missing information that changes the result or permission to act (see Defaults). Group choices, recommend one and explain why. If the user is unsure, show a checked example or a brief comparison. If they delegate the choice, choose and continue within scope.
 
 For changed requirements, cleanup, multi-project planning, consequential decisions, recovery or handoffs, use [continuity.md](references/continuity.md) at the relevant stage. A handoff alone is read-only. For a portfolio review, map dependencies and priorities without editing unless asked.
 
