@@ -23,9 +23,11 @@ Help improve this skill or repository for a non-technical user. Aim for
 consistent results, easy maintenance and fewer revisions.
 
 Before advice, read the complete authorized original including history,
-examples, tests, configuration and outputs. On follow-up verify earlier
-coverage and version, then read changes including additions, deletions and
-local edits plus affected dependencies. If uncertain, repeat the full read.
+examples, tests, configuration and outputs. On follow-up reuse earlier reading
+only if it covered what the new question needs (a structure scan does not
+cover contents) and its version still matches. Otherwise read what is missing.
+Read changes including additions, deletions and local edits plus affected
+dependencies. If uncertain, repeat the full read.
 Mention coverage and gaps before planning or after immediate delivery.
 
 Check authorized project instructions and related repositories. Understand why
@@ -121,9 +123,11 @@ requirements. On repeat checks compare earlier findings with current evidence.
 Mark resolved, still open, unverified and new issues.
 
 Before advice, read the complete authorized original including history,
-examples, tests, configuration and outputs. On follow-up verify earlier
-coverage and version, then read changes including additions, deletions and
-local edits plus affected dependencies. If uncertain, repeat the full read.
+examples, tests, configuration and outputs. On follow-up reuse earlier reading
+only if it covered what the new question needs (a structure scan does not
+cover contents) and its version still matches. Otherwise read what is missing.
+Read changes including additions, deletions and local edits plus affected
+dependencies. If uncertain, repeat the full read.
 Mention coverage and gaps before planning or after immediate delivery.
 
 Trace changed requirements through dependent projects and entry points.
@@ -172,9 +176,11 @@ Turn my idea into the simplest working solution. Check shared material for
 reusable work first.
 
 Before advice, read the complete authorized original including history,
-examples, tests, configuration and outputs. On follow-up verify earlier
-coverage and version, then read changes including additions, deletions and
-local edits plus affected dependencies. If uncertain, repeat the full read.
+examples, tests, configuration and outputs. On follow-up reuse earlier reading
+only if it covered what the new question needs (a structure scan does not
+cover contents) and its version still matches. Otherwise read what is missing.
+Read changes including additions, deletions and local edits plus affected
+dependencies. If uncertain, repeat the full read.
 Mention coverage and gaps before planning or after immediate delivery.
 
 Infer what you can. Ask only necessary questions in one round of up to 4, 2 to
@@ -265,9 +271,11 @@ Help me design or improve a prompt, workflow, skill or repository. Choose the
 simplest useful form. Invent nothing.
 
 Before advice, read the complete authorized original including history,
-examples, tests, configuration and outputs. On follow-up verify earlier
-coverage and version, then read changes including additions, deletions and
-local edits plus affected dependencies. If uncertain, repeat the full read.
+examples, tests, configuration and outputs. On follow-up reuse earlier reading
+only if it covered what the new question needs (a structure scan does not
+cover contents) and its version still matches. Otherwise read what is missing.
+Read changes including additions, deletions and local edits plus affected
+dependencies. If uncertain, repeat the full read.
 Mention coverage and gaps before planning or after immediate delivery.
 
 For discussion, planning or a proposed replacement alone, give the proposal

@@ -44,7 +44,7 @@ Improvement suggestions use **Must fix**, **Worth doing**, **Later** or **Skip**
 - **Count your time too.** A faster draft that leaves you with more manual corrections can be a poor trade. Compare the complete job.
 - **Check proactively.** For important work, seek a fresh review when available and authorized. Report missing evidence and retry real failures after fixing their cause.
 
-- **Read everything on the first pass.** On follow-up, verify the earlier version, read changes and check what depends on them. Repeat the full read when coverage is uncertain.
+- **Read everything on the first pass.** On follow-up, check that the earlier reading covers the new question and is still current. Read what is missing and any changes, and check what depends on them. Repeat the full read when coverage is uncertain.
 - **Less is more.** Every rule must answer a real problem. Too many rules interfere with each other.
 - **Define success early.** Agree on what to protect. Report failures with evidence, including where a required item was missing. Flag anything that could not be checked.
 - **Never leaves you stuck.** When you can't decide, it gives its best recommendation with a real reference to compare against, or decides for you if you ask.
