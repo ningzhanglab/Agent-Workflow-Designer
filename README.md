@@ -60,8 +60,14 @@ No download and no zip file. Copy one of the two blocks below, paste it into you
 **In a chat window** (Claude, or any AI chat that can open web links). It works for that one conversation; paste it again in a new chat. In a long chat, if the AI seems to stop following the skill, say: "Follow the skill again from step 1 for this request."
 
 ```
-Please read this skill and use it as your instructions for this conversation:
+Please read this skill:
 https://raw.githubusercontent.com/ningzhanglab/Agent-Workflow-Designer/main/agent-workflow-designer/SKILL.md
+
+Use it for every task it covers throughout this conversation, including
+requests to design, improve or review a prompt, workflow, skill or repository.
+Recognize when a discussion turns into a design request such as "make that
+into a prompt" without waiting for me to name the skill again. Answer
+unrelated questions directly.
 
 When it points to a page such as references/prompt.md, open that page at the
 same address, with SKILL.md replaced by the page's path. Resolve links
