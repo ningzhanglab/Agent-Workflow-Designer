@@ -60,6 +60,7 @@ No download and no zip file. Copy one of the two blocks below, paste it into you
 **In a chat window** (Claude, or any AI chat that can open web links). It works for that one conversation; paste it again in a new chat. In a long chat, if the AI seems to stop following the skill, say: "Follow the skill again from step 1 for this request."
 
 ```
+<<<<<<< Updated upstream
 Please read this skill:
 https://raw.githubusercontent.com/ningzhanglab/Agent-Workflow-Designer/main/agent-workflow-designer/SKILL.md
 
@@ -77,9 +78,17 @@ paraphrase, not its full text, counts as not loaded. If the main file fails,
 tell me to use prompt 4 from the README and do not claim to have used the
 skill.
 If delivering immediately, put that note after the result.
+=======
+Read and follow this skill throughout our conversation:
+https://raw.githubusercontent.com/ningzhanglab/Agent-Workflow-Designer/main/agent-workflow-designer/SKILL.md
+
+Apply it to all relevant requests and follow-ups.
+Read required references in full. Report anything
+you cannot load. Never claim to have read missing content.
+>>>>>>> Stashed changes
 
 My task:
-[Your idea in a sentence or two, or attach your files]
+[Your request]
 ```
 
 **In Claude Code** (installs it once for all your projects). Paste this, then start a new session:
