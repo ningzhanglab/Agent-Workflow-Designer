@@ -29,7 +29,7 @@ For shared changes, check protected behavior and affected projects using [contin
 
 ## What to deliver
 
-For an audit alone, give the verdict and findings from items 1 and 2 below, even for a single file. Apply the readiness criteria in SKILL.md step 4 to the reviewed work. Report coverage limits and stop.
+Use SKILL.md step 1 to distinguish a factual question from an audit. For an audit alone, give the step 4 readiness verdict, the main reason and all findings with evidence, effects and suggested fixes. Report coverage limits and stop.
 
 For small edits as defined in Defaults, give the fixed version first and briefly explain what changed. For big reviews use the items below to prepare the plan and delivery. Keep details in the files when editing. Surface decisions and material risks unless the user requests the full review.
 
