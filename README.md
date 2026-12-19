@@ -8,7 +8,7 @@ Use it across the AI projects you choose to share. It can coordinate design, qua
 
 | You have | You get |
 |---|---|
-| A layout that feels generic or cluttered | Visual design guidance built into the skill, including checks for slides, reports, websites, posters and charts |
+| A layout that feels generic or cluttered | A simple design without the AI-generated feel |
 | Just an idea | A prompt for a one-off task. For larger jobs, a recommended direction, alternatives when useful, a short plan to approve, then a working first version |
 | A task you want AI to do well | A ready-to-copy prompt |
 | A recurring job that feels messy | A workflow that accounts for errors, waiting, manual corrections and future changes |
@@ -46,7 +46,7 @@ Improvement suggestions use **Must fix**, **Worth doing**, **Later** or **Skip**
 - **Check proactively.** For important work, seek a fresh review when available and authorized. Report missing evidence and retry real failures after fixing their cause.
 - **Read the full original.** A file list or summary leaves gaps. Reuse earlier reading only when it covers the current question and is still current. Check changes and dependencies. Repeat the full read when uncertain.
 - **Follow the current request.** A switch from discussion to "turn that into a prompt" calls for a fresh look at the goal and audience. A later "check again" leaves files unchanged unless you ask for repairs.
-- **Design around the content.** Try "Make this event schedule easier to scan on a phone. Keep the wording." The skill can also put layout checks into a workflow that produces the schedule.
+- **Keep design plain.** Visual work is simple and built from your content, without the AI-generated feel. Everything else is up to you.
 - **Less is more.** Every rule must answer a real problem. Too many rules interfere with each other.
 - **Define success early.** Agree on what to protect. Report failures with evidence, including where a required item was missing. An untested connection remains unverified even if the draft looks correct.
 - **Help with decisions.** Expect a recommendation with a checked example or comparison when you are unsure. You can delegate a choice without authorizing edits.
@@ -112,7 +112,6 @@ agent-workflow-designer/
     continuity.md          Cross-project changes, recovery, decisions and handoffs
     from-idea.md           From a one-sentence idea to a framework
     prompt.md              Writing or improving a prompt
-    visual-design.md       Layout choices and checks for rendered output
     workflow.md            Workflow design and performance comparisons
     skill-repo.md          Skill and repository structure
     review.md              Reviewing and redesigning something existing
