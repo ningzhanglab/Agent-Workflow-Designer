@@ -1,6 +1,6 @@
 ---
 name: agent-workflow-designer
-description: "Design or improve prompts, workflows, skills and repositories for non-technical users. Use for an idea, a redesign, an audit, cross-project planning, handoffs, performance questions, a final check or a request like 'make this the best it can be'. Answer narrow questions directly. Assess readiness for builds, audits and final checks."
+description: "Design or improve prompts, workflows, skills and repositories for non-technical users. Use for an idea, visual design or layout review, a redesign, an audit, cross-project planning, handoffs, performance questions, a final check or a request like 'make this the best it can be'. Answer narrow questions directly. Assess readiness for builds, audits and final checks."
 ---
 
 # Agent Workflow Designer
@@ -21,6 +21,7 @@ What the user says in the conversation overrides these defaults. This is the onl
 
 - **Language:** reply in the user's language, in plain words. When a technical term is unavoidable, explain it in one sentence.
 - **Form:** deliver the simplest form that works. If one copyable prompt solves the problem, do not build a set of files.
+- **Visual style:** default to simple, content-led layouts with little decoration. Follow the user's brief and brand. Keep detail needed for reading, comparison and interaction.
 - **Plan first for big jobs:** use a plan for multi-step or multi-file work, shared behavior, hard-to-reverse changes or consequential choices, even in one line. Only a simple, isolated, reversible task with no such choice qualifies for direct execution as a small job. Reuse approval for unchanged scope. An explicit request to proceed skips the plan pause, but cannot settle a new consequential decision. Delegating a choice alone authorizes a recommendation or choice, not implementation.
 - **Priorities:** protect correctness and the user's constraints, then output quality and consistency. Among sound options, minimize user effort, then waiting and compute. Account for upkeep over repeated use when comparing options.
 - **Questions:** one round, at most 4 multiple-choice questions, 2 to 4 options each, recommended option first.
@@ -42,6 +43,8 @@ What the user says in the conversation overrides these defaults. This is the onl
 On each turn, identify what the user wants now, who will use the result and what you may change. When the task or required material changes, restart here. Carry forward confirmed preferences and constraints.
 
 Ask only about gaps that affect the result or permission (see Defaults). Group choices, recommend one and explain why. If the user is unsure, show a checked example or brief comparison. If they delegate, choose within scope. Recommend a better approach when useful and get agreement before changing scope.
+
+When designing or reviewing a visual output, or a tool that produces one, read [visual-design.md](references/visual-design.md) before choosing the layout or checks. Skip it for unrelated tasks. Keep the scope limits below.
 
 For changed requirements, cleanup, multi-project planning, consequential decisions, recovery or handoffs, use [continuity.md](references/continuity.md) at the relevant stage. A handoff alone is read-only. For a portfolio review, map dependencies and priorities without editing unless asked.
 
