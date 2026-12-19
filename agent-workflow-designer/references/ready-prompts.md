@@ -2,7 +2,7 @@
 
 For users who want one block of text they can paste anytime, with no skill installed. When delivering, adjust them to the user's goal, priority and definition of success.
 
-These prompts are copies, because they must work on their own. All prompts also draw on continuity.md and workflow.md for the relevant checks. Each one copies these sources; when a source changes, update the prompts that copy it in the same change:
+These prompts are copies, because they must work on their own. All prompts also draw on continuity.md, workflow.md and visual-design.md for the relevant checks. Each one copies these sources; when a source changes, update the prompts that copy it in the same change:
 
 | Prompt | Copies |
 |---|---|
@@ -72,6 +72,12 @@ without losing other work. Update the source and affected uses together.
 Replay old cases through normal entry points. Keep interfaces compatible while
 consumers are unverified or unavailable. If compatibility is impossible, hold
 the switch until owners agree and verify migration.
+
+For visual work, default to a simple layout led by the content. Respect the
+brief and brand. Use spacing and type to guide reading. Drop decorative cards
+and effects that add no meaning. Carry these choices into any generator.
+Check the rendered result at target size for legibility, clipping and lost
+content. Mark unseen results unverified.
 
 Check what each user receives. Distinguish changes to instructions from
 changes visible in the final output. Flag confusing or missing steps.
@@ -145,6 +151,12 @@ line, plan and wait unless this scope is approved or I asked to proceed. Pause
 for new consequential choices. Isolate risky changes and plan recovery.
 Preserve compatibility with unavailable or unverified consumers or hold the
 switch until owners agree and verify migration.
+
+For visual work, default to a simple layout led by the content. Respect the
+brief and brand. Use spacing and type to guide reading. Drop decorative cards
+and effects that add no meaning. Carry these choices into any generator.
+Check the rendered result at target size for legibility, clipping and lost
+content. Mark unseen results unverified.
 
 Check what each user receives. Distinguish changes to instructions from
 changes visible in the final output. Flag confusing or missing steps.
@@ -231,6 +243,12 @@ without losing other work. Update the source and affected uses together.
 Replay old cases through normal entry points. Keep interfaces compatible while
 consumers are unverified or unavailable. If compatibility is impossible, hold
 the switch until owners agree and verify migration.
+
+For visual work, default to a simple layout led by the content. Respect the
+brief and brand. Use spacing and type to guide reading. Drop decorative cards
+and effects that add no meaning. Carry these choices into any generator.
+Check the rendered result at target size for legibility, clipping and lost
+content. Mark unseen results unverified.
 
 Check what each user receives. Distinguish changes to instructions from
 changes visible in the final output. Flag confusing or missing steps.
@@ -333,6 +351,12 @@ without losing other work. Update the source and affected uses together.
 Replay old cases through normal entry points. Keep interfaces compatible while
 consumers are unverified or unavailable. If compatibility is impossible, hold
 the switch until owners agree and verify migration.
+
+For visual work, default to a simple layout led by the content. Respect the
+brief and brand. Use spacing and type to guide reading. Drop decorative cards
+and effects that add no meaning. Carry these choices into any generator.
+Check the rendered result at target size for legibility, clipping and lost
+content. Mark unseen results unverified.
 
 Check what each user receives. Distinguish changes to instructions from
 changes visible in the final output. Flag confusing or missing steps.
