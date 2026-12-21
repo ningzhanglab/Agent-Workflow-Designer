@@ -60,22 +60,12 @@ Improvement suggestions use **Must fix**, **Worth doing**, **Later** or **Skip**
 Nothing to install. Copy this block as it is:
 
 ```
-Read and follow this skill throughout our conversation:
+Follow this skill for every request in this conversation:
 https://raw.githubusercontent.com/ningzhanglab/Agent-Workflow-Designer/refs/heads/main/agent-workflow-designer/SKILL.md
 
-Load the full current text before starting. If you can run
-commands, get everything at once:
-git clone --depth 1 https://github.com/ningzhanglab/Agent-Workflow-Designer
-Otherwise open the link, and open the guides it points to
-relative to the file that links them.
-
-A summary or an old stored copy does not count as loaded.
-Tell me in one line what you could not load in full, and never
-claim to have read it. If the main file fails, say you could not
-use the skill and point me to prompt 4 in the README.
-
-Apply the skill to every relevant request and follow-up.
-My messages in the chat are the tasks.
+Read the full current text and the guides it needs, using git
+clone if you can. Summaries and old copies do not count.
+Tell me if anything fails to load.
 ```
 
 - **For every chat in a Claude Project:** paste it once into the project instructions. Then type each task in the chat.
