@@ -57,48 +57,48 @@ Improvement suggestions use **Must fix**, **Worth doing**, **Later** or **Skip**
 
 ## Quick start: copy a link
 
-Choose the chat prompt for one conversation or the Claude Code prompt for installation. In the chat prompt, replace the last line with your task.
-
-**In a chat that can open links**, paste this once per conversation. If the AI loses track in a long chat, say "Follow the skill again from step 1 for this request."
+Nothing to install. Copy this block as it is:
 
 ```
 Read and follow this skill throughout our conversation:
-https://raw.githubusercontent.com/ningzhanglab/Agent-Workflow-Designer/main/agent-workflow-designer/SKILL.md
+https://raw.githubusercontent.com/ningzhanglab/Agent-Workflow-Designer/refs/heads/main/agent-workflow-designer/SKILL.md
 
-Load the full current text. If your link tool returns a summary
-or an old copy, download the file instead, for example with curl.
-Open the guides it points to the same way, relative to the file
-that links them. Report anything you cannot load in full and
-never claim to have read it.
-If the main file fails, say you could not use the skill and
-point me to prompt 4 in the README.
+Load the full current text before starting. If you can run
+commands, get everything at once:
+git clone --depth 1 https://github.com/ningzhanglab/Agent-Workflow-Designer
+Otherwise open the link, and open the guides it points to
+relative to the file that links them.
 
-Apply it to all relevant requests and follow-ups.
+A summary or an old stored copy does not count as loaded.
+Tell me in one line what you could not load in full, and never
+claim to have read it. If the main file fails, say you could not
+use the skill and point me to prompt 4 in the README.
 
-My task:
-[Your request]
+Apply the skill to every relevant request and follow-up.
+My messages in the chat are the tasks.
 ```
 
-**In Claude Code** (installs it once for all your projects). Paste this, then start a new session:
+- **For every chat in a Claude Project:** paste it once into the project instructions. Then type each task in the chat.
+- **For a single chat:** paste it as your first message and add your task below it.
+
+Each new chat loads the current version, so there is nothing to update by hand. If the AI loses track in a long chat, say "Follow the skill again from step 1 for this request."
+
+If you pasted an earlier version of this block, replace it. The older link (`/main/` without `refs/heads`) could return an outdated stored copy in some tools.
+
+If your chat cannot open links, paste [prompt 4](agent-workflow-designer/references/ready-prompts.md#4-general-purpose).
+
+## Install instead (optional)
+
+Install the skill if you want to use it without a link. You then need to reinstall it to get updates. The skill lives in [`agent-workflow-designer/`](agent-workflow-designer/SKILL.md).
+
+- **Claude apps:** zip the `agent-workflow-designer` folder and upload it as a custom skill, if your plan allows custom skills. See Anthropic's help center for the current steps.
+- **Claude Code:** paste the prompt below, then start a new session. It installs the skill for all your projects. For one project only, use that project's `.claude/skills/` folder.
 
 ```
 Install the Claude skill from https://github.com/ningzhanglab/Agent-Workflow-Designer :
 copy its agent-workflow-designer folder into my personal skills folder,
 ~/.claude/skills/, then tell me when it is ready.
 ```
-
-After that, just say something like "I have an idea…" or "help me improve this skill".
-
-**In a Claude Project**, paste the chat prompt into the project instructions without its last two lines (`My task:` and `[Your request]`). Then type each task in the chat. Installing the skill is more reliable, because nothing has to be loaded from a link.
-
-If your chat cannot open links, paste [prompt 4](agent-workflow-designer/references/ready-prompts.md#4-general-purpose) or use the zip install below.
-
-## Install
-
-The skill lives in [`agent-workflow-designer/`](agent-workflow-designer/SKILL.md).
-
-- **Claude apps:** zip the `agent-workflow-designer` folder and upload it as a custom skill, if your plan allows custom skills. See Anthropic's help center for the current steps.
-- **Claude Code:** copy the folder into `~/.claude/skills/` for all your projects, or into a project's `.claude/skills/` for that project only. See the Claude Code documentation on skills for details.
 
 Then just say something like "I have an idea…" or "help me improve this skill".
 
