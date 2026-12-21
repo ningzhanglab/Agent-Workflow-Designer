@@ -86,7 +86,7 @@ records/         Detailed records of major decisions and evaluations (big events
 
 ## Check the entry points people use
 
-Trace the most common request from the README through the files it loads to the delivered result. Try it with only what that entry point can access. For example, a copied link may open the main file but fail to load a reference. Check the linked path separately from an installed copy. Report inaccessible pages and the usable fallback. A local pass alone says nothing about a published version.
+Trace the most common request from the README through the files it loads to the delivered result. Try it with only what that entry point can access. For example, a copied link may open the main file but fail to load a reference, or a link tool may return a summary or an old stored copy. Compare what loaded with the current source. Check the linked path separately from an installed copy. Report inaccessible pages and the usable fallback. A local pass alone says nothing about a published version.
 
 ## Across repositories
 

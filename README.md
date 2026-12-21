@@ -65,9 +65,15 @@ Choose the chat prompt for one conversation or the Claude Code prompt for instal
 Read and follow this skill throughout our conversation:
 https://raw.githubusercontent.com/ningzhanglab/Agent-Workflow-Designer/main/agent-workflow-designer/SKILL.md
 
+Load the full current text. If your link tool returns a summary
+or an old copy, download the file instead, for example with curl.
+Open the guides it points to the same way, relative to the file
+that links them. Report anything you cannot load in full and
+never claim to have read it.
+If the main file fails, say you could not use the skill and
+point me to prompt 4 in the README.
+
 Apply it to all relevant requests and follow-ups.
-Read required references in full. Report anything
-you cannot load. Never claim to have read missing content.
 
 My task:
 [Your request]
@@ -82,6 +88,8 @@ copy its agent-workflow-designer folder into my personal skills folder,
 ```
 
 After that, just say something like "I have an idea…" or "help me improve this skill".
+
+**In a Claude Project**, paste the chat prompt into the project instructions without its last two lines (`My task:` and `[Your request]`). Then type each task in the chat. Installing the skill is more reliable, because nothing has to be loaded from a link.
 
 If your chat cannot open links, paste [prompt 4](agent-workflow-designer/references/ready-prompts.md#4-general-purpose) or use the zip install below.
 

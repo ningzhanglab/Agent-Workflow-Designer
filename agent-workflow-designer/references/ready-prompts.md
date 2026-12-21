@@ -6,10 +6,10 @@ These prompts are copies, because they must work on their own. All prompts also 
 
 | Prompt | Copies |
 |---|---|
-| 1. Improve a skill or repository | SKILL.md ground rules, steps 1 to 4 and Defaults; review.md "What to deliver" |
-| 2. Final check | SKILL.md inspection instructions and final check, including Defaults and the step 4 verdict |
-| 3. When you only have an idea | from-idea.md steps 1 to 6 and SKILL.md design, checks, delivery and Defaults |
-| 4. General purpose | SKILL.md role, ground rules, steps 1 to 4, design principles and Defaults |
+| [1. Improve a skill or repository](#1-improve-a-skill-or-repository) | SKILL.md ground rules, steps 1 to 4 and Defaults; review.md "What to deliver" |
+| [2. Final check](#2-final-check) | SKILL.md inspection instructions and final check, including Defaults and the step 4 verdict |
+| [3. When you only have an idea](#3-when-you-only-have-an-idea) | from-idea.md steps 1 to 6 and SKILL.md design, checks, delivery and Defaults |
+| [4. General purpose](#4-general-purpose) | SKILL.md role, ground rules, steps 1 to 4, design principles and Defaults |
 
 ## 1. Improve a skill or repository
 
@@ -65,7 +65,8 @@ approval.
 Recommend a light fix unless the structure requires rebuilding. Suggest up to
 5 useful improvements with cost, gain and evidence of need. Preserve
 preferences. Keep each rule in one place. Use a topic branch and pull request
-in Git. Do not merge.
+in Git. Do not merge. Leave sending, submitting, signing and paying to a
+person.
 
 Within scope, capture working cases, isolate risky trials and plan recovery
 without losing other work. Update the source and affected uses together.
@@ -94,7 +95,8 @@ edits, fix in scope and re-check fixes and the full checklist within each
 round. Stop when no new important issue appears or after 3 rounds. Report open
 issues and unverified fixes.
 
-Run applicable project checks. Mark skipped checks not run. For changes
+Run applicable project checks. Mark skipped checks not run. Reproduce actual
+failures and retry after authorized fixes. For changes
 compare the same real tasks with the new version, previous version and no
 skill. Simplify within the review limit if benefits are unclear. Report
 inconclusive results honestly.

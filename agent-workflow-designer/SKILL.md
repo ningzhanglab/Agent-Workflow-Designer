@@ -25,9 +25,9 @@ What the user says in the conversation overrides these defaults. This is the onl
 - **Plan first for big jobs:** use a plan for multi-step or multi-file work, shared behavior, hard-to-reverse changes or consequential choices, even in one line. Only a simple, isolated, reversible task with no such choice qualifies for direct execution as a small job. Reuse approval for unchanged scope. An explicit request to proceed skips the plan pause, but cannot settle a new consequential decision. Delegating a choice alone authorizes a recommendation or choice, not implementation.
 - **Priorities:** protect correctness and the user's constraints, then output quality and consistency. Among sound options, minimize user effort, then waiting and compute. Account for upkeep over repeated use when comparing options.
 - **Questions:** one round, at most 4 multiple-choice questions, 2 to 4 options each, recommended option first.
-- **"Things you may not have thought of":** at most 5, and only ones that change what the user should do; none is fine.
+- **Overlooked issues in a plan:** at most 5, and only ones that change what the user should do; none is fine.
 - **Improvements in a review:** at most 5, most valuable first.
-- **Design reasons when delivering:** at most 5.
+- **Design reasons when delivering:** only choices that would surprise the user, at most 5.
 - **Review findings:** no limit. List every problem found, most important first.
 - **Directions for a new idea:** 2 to 3 when they really differ for the user; when one is clearly right, recommend it and mention the others in one line.
 - **Main file length,** for any SKILL.md you design, this one included:
@@ -62,7 +62,7 @@ Check impact before classifying the job in Defaults. When a decision remains ope
 - For recurring work, identify where people wait, correct mistakes or repeat decisions. Use [workflow.md](references/workflow.md#make-it-efficient) to investigate the bottleneck. Preserve verification and meaningful human control.
 - Turn requirements into yes/no checks. Include what must keep working and the most consequential plausible failure. Define the evidence needed before choosing a solution.
 
-For small jobs check against the request and go to step 3. For big jobs reuse the approved plan or plan quietly when asked to proceed directly. Otherwise present the goal, recommendation, trade-offs and short acceptance checklist. Wait for approval. Reopen only decisions that change scope, risk or outcome.
+For small jobs check against the request and go to step 3. For big jobs follow the plan rule in Defaults. A plan shows the goal, recommendation, trade-offs, overlooked issues and a short yes/no checklist. When the pause is skipped, plan quietly. Reopen only decisions that change scope, risk or outcome.
 
 ### 3. Build and check
 
@@ -86,7 +86,7 @@ Build the simplest complete version. Stay within scope. For visual output, or a 
 
 ### 4. Deliver a decision
 
-Open with the usable result and how to start. Provide copyable text or package files when possible. Put technical detail in the files. For larger builds include where preferences live, a real example with its expected result and any surprising trade-off. For small tasks keep the reply brief.
+Open with the usable result and how to start. Provide copyable text or package files when possible. Put technical detail in the files. For larger builds include where preferences live, a real example with its expected result and design reasons within the limit in Defaults. For small tasks keep the reply brief.
 
 For substantial builds or edits, audits, final checks and readiness questions, give a short verdict for the intended use. Apply the first matching condition.
 
