@@ -81,7 +81,7 @@ My messages in the chat are the tasks.
 - **For every chat in a Claude Project:** paste it once into the project instructions. Then type each task in the chat.
 - **For a single chat:** paste it as your first message and add your task below it.
 
-Each new chat loads the current version, so there is nothing to update by hand. If the AI loses track in a long chat, say "Follow the skill again from step 1 for this request."
+Each new chat fetches the skill again, so you do not update it by hand. Some link tools may still return an old copy; the block asks the AI to tell you when that happens. If the AI loses track in a long chat, say "Follow the skill again from step 1 for this request."
 
 If you pasted an earlier version of this block, replace it. The older link (`/main/` without `refs/heads`) could return an outdated stored copy in some tools.
 
