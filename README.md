@@ -4,10 +4,15 @@ Describe the result you want in everyday language. The AI designs a prompt, work
 
 Use it across the AI projects you choose to share. It can coordinate design, quality checks and maintenance while specialist skills handle their own subject matter. It works with the files and access available in the current session.
 
+**Discussion is the default.** Ask for ideas, show examples or say what feels wrong. Drafts stay in chat and files stay untouched. Choosing “option A” or saying “continue” during discussion keeps you in discussion. Say “apply option A to the template” or “implement phase one” to authorize that work. You can narrow or stop it at any time.
+
 ## What it can do
 
 | You have | You get |
 |---|---|
+| Examples you like | A pattern tested on fresh content, with incidental details left out |
+| Feedback like “it feels generic” | A concrete explanation and a small sample revision that keeps what works |
+| Inconsistent results | A comparison of the input, draft and delivered result to locate where things went wrong |
 | A layout that feels generic or cluttered | A simple design without the AI-generated feel |
 | A field you don't know well | Checks for overlooked requirements and proven alternatives, with sources for key decisions and limits on unverified advice |
 | Just an idea | A prompt for a one-off task. For larger jobs, a recommended direction, alternatives when useful, a short plan to approve, then a working first version |
@@ -65,8 +70,9 @@ Nothing to install. Copy this block as it is:
 Follow this skill for every request in this conversation:
 https://raw.githubusercontent.com/ningzhanglab/Agent-Workflow-Designer/refs/heads/main/agent-workflow-designer/SKILL.md
 
-Read the full current text and the guides it needs, using git
-clone if you can. Summaries and old copies do not count.
+Read the full current text and the guides it needs using read-only
+access. Summaries and old copies do not count. Keep discussion in chat
+unless I explicitly request file changes or a defined implementation.
 Tell me if anything fails to load.
 ```
 
@@ -115,7 +121,7 @@ agent-workflow-designer/
     workflow.md            Workflow design and performance comparisons
     skill-repo.md          Skill and repository structure
     research.md            Finding evidence and deciding what to check again
-    review.md              Reviewing and redesigning something existing
+    review.md              Examples, feedback, diagnosis and redesign
     ready-prompts.md       Prompts to copy and paste
 ```
 

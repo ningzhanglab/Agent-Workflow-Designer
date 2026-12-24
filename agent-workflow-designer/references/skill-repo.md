@@ -44,7 +44,7 @@ description: "Turn transcripts into meeting notes. Use when asked: Summarize thi
 <two or three sentences: who it is for, what problem it solves, what good looks like>
 
 ## Ground rules
-<3 to 5 things that never change, each with a one-sentence reason>
+<Core limits and reasons. For file-capable agents, include the discussion boundary from SKILL.md ground rule 4 in full.>
 
 ## Defaults
 <adjustable preferences: language, length, format, where files go. What the user says wins>

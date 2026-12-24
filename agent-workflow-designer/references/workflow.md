@@ -39,7 +39,7 @@ Common savings:
 - **Reuse before redoing.** Use earlier results, but first check they are about the same thing, the same time period and the same conditions. Reuse only on a match; otherwise redo.
 - **Screen cheaply, then go deep.** Round one uses cheap means (existing material, local data, no web) to build a shortlist for a person to choose from; round two does the expensive checking only for the chosen items.
 - **Finish a source in one visit.** When opening a source, record everything needed from it at once instead of coming back to it.
-- **Short output, complete records.** Put summaries in the chat; save full content to files to open when needed.
+- **Short output, complete records.** Summarize in chat. Save details to files only when the user has authorized that work.
 - **Compile at the end.** Exports and summary tables happen once after the whole batch, not after every item.
 - **Match effort to difficulty.** Steps that need judgment (research, review) go to a stronger model or higher reasoning effort; steps that follow an approved plan (filling in, executing) can use a lighter one; only real problems get escalated.
 - **Chase only what matters.** Note small differences that do not change the conclusion, then move on.

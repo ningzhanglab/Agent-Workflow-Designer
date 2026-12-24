@@ -6,7 +6,7 @@ These instructions apply to AI agents maintaining **Agent Workflow Designer**, a
 
 When the user asks to design, improve or review a prompt, workflow, skill or repository, read and apply [Agent Workflow Designer](agent-workflow-designer/SKILL.md) and the guides it selects, even if the user never names the skill. Use the conversation to interpret follow-ups. For example, "turn option C into a prompt" starts a design task even if the discussion began with a language question.
 
-Answer ordinary subject questions and handle routine edits such as typo fixes directly. A request to discuss or review alone leaves files unchanged.
+Apply [the skill's file permission rule](agent-workflow-designer/SKILL.md#ground-rules) to all repository work, including maintenance. Discuss by default. Answer ordinary questions directly and make routine edits such as typo fixes only within an explicit request to change files or implement a defined task.
 
 ## Priorities
 
