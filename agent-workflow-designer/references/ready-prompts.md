@@ -2,7 +2,7 @@
 
 For users who want one block of text they can paste anytime, with no skill installed. When delivering, adjust them to the user's goal, priority and definition of success.
 
-These prompts are copies, because they must work on their own. All prompts also draw on continuity.md and workflow.md for the relevant checks. Each one copies these sources; when a source changes, update the prompts that copy it in the same change:
+These prompts are copies, because they must work on their own. All prompts also draw on continuity.md, workflow.md and research.md for the relevant checks. Each one copies these sources; when a source changes, update the prompts that copy it in the same change:
 
 | Prompt | Copies |
 |---|---|
@@ -30,8 +30,20 @@ this question. Read missing material, changes and affected dependencies.
 Check additions, removals and local edits. Reread fully if unsure. If given
 material, note coverage and gaps before planning or after delivery.
 Reassess goal, audience and permissions when tasks or inputs change. Keep
-confirmed constraints. For a factual question alone, answer with evidence
-and caveats. Stop without edits or a broader verdict.
+confirmed constraints.
+
+Look for a missing requirement, changed fact or proven alternative that
+could affect the decision. Use supplied evidence first. If needed and
+allowed, search without private details. Check original sources for the
+right version and context. Verify disputed or consequential claims
+independently. Cite decisive evidence. Stop when more would change little.
+Flag gaps, limit affected use and seek qualified review for serious risks.
+Set observable checks before choosing a design. For skills you create
+or revise, repeat lookups only when inputs or facts need fresh evidence.
+Specify when and where to check and what to do if verification fails.
+
+For a factual question alone, answer with evidence and caveats. Stop
+without edits or a broader verdict.
 
 Check authorized project instructions and related repositories. Understand why
 existing rules were added before changing them.
@@ -139,8 +151,20 @@ this question. Read missing material, changes and affected dependencies.
 Check additions, removals and local edits. Reread fully if unsure. If given
 material, note coverage and gaps before planning or after delivery.
 Reassess goal, audience and permissions when tasks or inputs change. Keep
-confirmed constraints. For a factual question alone, answer with evidence
-and caveats. Stop without edits or a broader verdict.
+confirmed constraints.
+
+Look for a missing requirement, changed fact or proven alternative that
+could affect the decision. Use supplied evidence first. If needed and
+allowed, search without private details. Check original sources for the
+right version and context. Verify disputed or consequential claims
+independently. Cite decisive evidence. Stop when more would change little.
+Flag gaps, limit affected use and seek qualified review for serious risks.
+Check the result against supported criteria and a likely failure. When a
+skill needs fresh evidence, check that it says when and where to verify
+it and what to do if verification fails.
+
+For a factual question alone, answer with evidence and caveats. Stop
+without edits or a broader verdict.
 
 Show the agreed yes/no checklist first or derive it from my requirements.
 On repeat checks compare earlier findings with current evidence. Mark
@@ -204,8 +228,20 @@ this question. Read missing material, changes and affected dependencies.
 Check additions, removals and local edits. Reread fully if unsure. If given
 material, note coverage and gaps before planning or after delivery.
 Reassess goal, audience and permissions when tasks or inputs change. Keep
-confirmed constraints. For a factual question alone, answer with evidence
-and caveats. Stop without edits or a broader verdict.
+confirmed constraints.
+
+Look for a missing requirement, changed fact or proven alternative that
+could affect the decision. Use supplied evidence first. If needed and
+allowed, search without private details. Check original sources for the
+right version and context. Verify disputed or consequential claims
+independently. Cite decisive evidence. Stop when more would change little.
+Flag gaps, limit affected use and seek qualified review for serious risks.
+Set observable checks before choosing a design. For skills you create
+or revise, repeat lookups only when inputs or facts need fresh evidence.
+Specify when and where to check and what to do if verification fails.
+
+For a factual question alone, answer with evidence and caveats. Stop
+without edits or a broader verdict.
 
 Infer what you can. Ask only necessary questions in one round of up to 4, 2 to
 4 options each, best first. When unsure, recommend one with a checked example.
@@ -308,8 +344,20 @@ this question. Read missing material, changes and affected dependencies.
 Check additions, removals and local edits. Reread fully if unsure. If given
 material, note coverage and gaps before planning or after delivery.
 Reassess goal, audience and permissions when tasks or inputs change. Keep
-confirmed constraints. For a factual question alone, answer with evidence
-and caveats. Stop without edits or a broader verdict.
+confirmed constraints.
+
+Look for a missing requirement, changed fact or proven alternative that
+could affect the decision. Use supplied evidence first. If needed and
+allowed, search without private details. Check original sources for the
+right version and context. Verify disputed or consequential claims
+independently. Cite decisive evidence. Stop when more would change little.
+Flag gaps, limit affected use and seek qualified review for serious risks.
+Set observable checks before choosing a design. For skills you create
+or revise, repeat lookups only when inputs or facts need fresh evidence.
+Specify when and where to check and what to do if verification fails.
+
+For a factual question alone, answer with evidence and caveats. Stop
+without edits or a broader verdict.
 
 For discussion, planning or a proposed replacement alone, give the proposal
 and trade-off. Stop without editing or requesting rollout approval. For

@@ -8,6 +8,8 @@ Apply ground rule 2 in SKILL.md. Pay particular attention to the reasons for pas
 
 For shared changes, check protected behavior and affected projects using [continuity.md](continuity.md). Apply the priorities in SKILL.md step 4 to findings and optional improvements. A recommendation to remove something is separate from permission to remove it.
 
+If the existing checklist could miss a domain requirement or a simpler proven alternative, use [research.md](research.md). Test the current output against the evidence before proposing changes.
+
 ## Review checklist
 
 | Problem | How to spot it |

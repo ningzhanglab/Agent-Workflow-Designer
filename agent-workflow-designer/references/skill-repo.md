@@ -15,6 +15,8 @@ What follows fills the gaps in whatever structure the user already has.
 
 A small skill needs only `SKILL.md`. Add pages under `references/` when the main file can no longer hold everything, and link each one from `SKILL.md` so the AI knows when to open it.
 
+For a skill that depends on changing facts, decide [what to check again at runtime](research.md#what-the-resulting-skill-needs). Keep one-time design research out of routine runs.
+
 ## Where a rule goes
 
 Decide by scope; each rule lives in exactly one place:

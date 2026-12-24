@@ -9,6 +9,7 @@ Use it across the AI projects you choose to share. It can coordinate design, qua
 | You have | You get |
 |---|---|
 | A layout that feels generic or cluttered | A simple design without the AI-generated feel |
+| A field you don't know well | Checks for overlooked requirements and proven alternatives, with sources for key decisions and limits on unverified advice |
 | Just an idea | A prompt for a one-off task. For larger jobs, a recommended direction, alternatives when useful, a short plan to approve, then a working first version |
 | A task you want AI to do well | A ready-to-copy prompt |
 | A recurring job that feels messy | A workflow that accounts for errors, waiting, manual corrections and future changes |
@@ -39,6 +40,7 @@ Improvement suggestions use **Must fix**, **Worth doing**, **Later** or **Skip**
 ## Principles
 
 - **Question the proposed solution.** If an existing skill can meet your goal, expect a comparison before adding another.
+- **Research when it matters.** The AI starts with what you have. When a gap could change the decision, it looks for evidence online if allowed and available. It tells you what it could not verify. A new skill only repeats a lookup when its task needs fresh information.
 - **Protect what works.** Follow a changed rule to its users, test the familiar path and look for obsolete work that can safely go.
 - **Match effort to risk.** Keep routine work short. Preserve important decisions and plan recovery when a change is hard to undo.
 - **Follow the whole job.** Check the sources, people and downstream uses affected by a change. A clearer instruction for a writer may disappear from the report readers see. Consider what happens when volume grows or a shared preference changes.
@@ -112,6 +114,7 @@ agent-workflow-designer/
     prompt.md              Writing or improving a prompt
     workflow.md            Workflow design and performance comparisons
     skill-repo.md          Skill and repository structure
+    research.md            Finding evidence and deciding what to check again
     review.md              Reviewing and redesigning something existing
     ready-prompts.md       Prompts to copy and paste
 ```

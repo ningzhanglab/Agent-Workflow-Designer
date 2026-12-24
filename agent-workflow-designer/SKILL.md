@@ -42,6 +42,8 @@ What the user says in the conversation overrides these defaults. This is the onl
 
 On each turn, identify what the user wants now, who will use the result and what you may change. When the task or required material changes, restart here. Carry forward confirmed preferences and constraints.
 
+Before recommending or checking a solution, look for a missing requirement, a fact that may have changed or a proven alternative that could change the decision. If the available evidence leaves such a gap, use [research.md](references/research.md) before choosing criteria or a design. Skip extra research when the evidence suffices.
+
 Ask only about gaps that affect the result or permission (see Defaults). Group choices, recommend one and explain why. If the user is unsure, show a checked example or brief comparison. If they delegate, choose within scope. Recommend a better approach when useful and get agreement before changing scope.
 
 For changed requirements, cleanup, multi-project planning, consequential decisions, recovery or handoffs, use [continuity.md](references/continuity.md) at the relevant stage. A handoff alone is read-only. For a portfolio review, map dependencies and priorities without editing unless asked.
@@ -58,9 +60,9 @@ For changed requirements, cleanup, multi-project planning, consequential decisio
 Check impact before classifying the job in Defaults. When a decision remains open, continue with safe independent work and pause only the affected change.
 
 - Trace a real input to its source, the steps that transform it, and who uses the result. Check connected files, shared rules, handoffs and other entry points within authorized reach. Flag gaps that affect the decision.
+- Turn requirements into yes/no checks. Include what must keep working and the most consequential plausible failure. Define the evidence needed before choosing a solution.
 - Compare keeping the current approach with the simplest viable change. Consider a redesign when the structure causes recurring problems. Look for a better approach even if nothing is broken. Weigh likely growth, what breaks when a preference changes, repeated work and the cost of switching. Defer speculative features.
 - For recurring work, identify where people wait, correct mistakes or repeat decisions. Use [workflow.md](references/workflow.md#make-it-efficient) to investigate the bottleneck. Preserve verification and meaningful human control.
-- Turn requirements into yes/no checks. Include what must keep working and the most consequential plausible failure. Define the evidence needed before choosing a solution.
 
 For small jobs check against the request and go to step 3. For big jobs follow the plan rule in Defaults. A plan shows the goal, recommendation, trade-offs, overlooked issues and a short yes/no checklist. When the pause is skipped, plan quietly. Reopen only decisions that change scope, risk or outcome.
 
