@@ -12,6 +12,8 @@ Check existing skills, repositories and similar work using ground rule 2 in SKIL
 
 ## Step 2: Clarify what matters
 
+When the user supplies examples, [infer and test the pattern](review.md#learn-from-examples-and-feedback) before asking them to describe it.
+
 Follow the question limits in Defaults. Ask only what would change the framework, usually:
 
 1. **Who will use it?** Me / My team / Clients or customers / The public
@@ -23,13 +25,15 @@ If a one-off task qualifies as small under Defaults, use [prompt.md](prompt.md) 
 
 ## Step 3: Recommend a direction
 
+Before offering directions, check what could make the result unusable for this audience. Resolve material gaps with [research.md](research.md) and use the resulting checks to compare options.
+
 Develop the idea into clearly different directions (how many: see Defaults), for example "light: one prompt", "standard: one skill", "full: a skill plus a workflow plus a reference library". For each, write one sentence: what it is, when it fits, how much effort it takes. Recommend one and say why.
 
 ## Step 4: A short plan, then the framework behind it
 
 With a direction chosen by the user or delegated to you, follow the plan and acceptance checklist in SKILL.md step 2. Cover what they will get, what they need to prepare, how it will work day to day, and what the first version leaves out. A busy user approves that, not a design document; in a real-task comparison, a planning table shown to the user cost more than it helped.
 
-Work out the full framework yourself and build it into the files; show it only if the user asks:
+Work out the framework below. Put it in files only within the authorization in SKILL.md ground rule 4.
 
 | Part | What to work out |
 |---|---|
@@ -56,7 +60,7 @@ Run the final check and deliver as described in SKILL.md steps 3 and 4.
 
 ## Step 6: Improve after real use
 
-After the user tries it, improve it based on real results:
+After the user tries it, diagnose the results and propose improvements. Apply only authorized changes.
 
 - Use the real-use feedback process in SKILL.md step 4.
 - Add items from the "later" list one at a time once the first version is stable.

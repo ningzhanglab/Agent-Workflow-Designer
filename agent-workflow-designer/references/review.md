@@ -8,6 +8,28 @@ Apply ground rule 2 in SKILL.md. Pay particular attention to the reasons for pas
 
 For shared changes, check protected behavior and affected projects using [continuity.md](continuity.md). Apply the priorities in SKILL.md step 4 to findings and optional improvements. A recommendation to remove something is separate from permission to remove it.
 
+If the existing checklist could miss a domain requirement or a simpler proven alternative, use [research.md](research.md). Test the current output against the evidence before proposing changes.
+
+## Learn from examples and feedback
+
+Use only the part that fits. Keep discussion in chat under SKILL.md ground rule 4.
+
+### Learn from examples
+
+Compare what the user likes and dislikes for the same purpose. Identify the feature, its effect on the reader and exceptions. Treat a shared detail as a hypothesis until it explains a preference or meets a requirement. With one example, keep the inference tentative. Turn the useful pattern into a check and try it on different content without copying distinctive wording or carrying over incidental facts.
+
+For example, two good updates might both lead with an action and include a date. Try an update with no deadline. Can the reader still see what to do without an invented date?
+
+### Make vague reactions actionable
+
+Inspect the actual result in its intended setting when available. Preserve what works and anything the user wants kept. Point to a specific detail, explain its likely effect and offer a small before-and-after example. If different interpretations would lead to different choices, show a short contrast or ask a focused question. If the result is missing, say what would help distinguish causes. A reaction to one output alone does not establish a lasting preference.
+
+### Trace an inconsistent result
+
+Compare a failure with a working case under comparable conditions. Follow the input through the instructions, intermediate output, tools and final delivery. Find the first observable mismatch. Consider missing input, conflicting rules, skipped steps, model or tool limits and the check itself. Separate evidence from possible causes. If runs vary, repeat safely where possible before drawing a conclusion.
+
+Recommend the smallest change at the responsible step. A single unexplained miss gives little reason to add a permanent rule. After an authorized fix, replay the failure and a case that must keep working through the normal entry point. Inspect what the recipient gets and mark any untested part.
+
 ## Review checklist
 
 | Problem | How to spot it |

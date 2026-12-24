@@ -15,6 +15,8 @@ What follows fills the gaps in whatever structure the user already has.
 
 A small skill needs only `SKILL.md`. Add pages under `references/` when the main file can no longer hold everything, and link each one from `SKILL.md` so the AI knows when to open it.
 
+For a skill that depends on changing facts, decide [what to check again at runtime](research.md#what-the-resulting-skill-needs). Keep one-time design research out of routine runs.
+
 ## Where a rule goes
 
 Decide by scope; each rule lives in exactly one place:
@@ -42,7 +44,7 @@ description: "Turn transcripts into meeting notes. Use when asked: Summarize thi
 <two or three sentences: who it is for, what problem it solves, what good looks like>
 
 ## Ground rules
-<3 to 5 things that never change, each with a one-sentence reason>
+<Core limits and reasons. For file-capable agents, include the discussion boundary from SKILL.md ground rule 4 in full.>
 
 ## Defaults
 <adjustable preferences: language, length, format, where files go. What the user says wins>
