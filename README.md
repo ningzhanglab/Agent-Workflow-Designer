@@ -10,6 +10,7 @@ Use it across the AI projects you choose to share. It can coordinate design, qua
 
 | You have | You get |
 |---|---|
+| A quick opinion or a challenge to earlier advice | A short judgment with the key reason, reconsidered when the evidence changes |
 | Examples you like | A pattern tested on fresh content, with incidental details left out |
 | Feedback like “it feels generic” | A concrete explanation and a small sample revision that keeps what works |
 | Inconsistent results | A comparison of the input, draft and delivered result to locate where things went wrong |
@@ -44,17 +45,17 @@ Improvement suggestions use **Must fix**, **Worth doing**, **Later** or **Skip**
 
 ## Principles
 
-- **Question the proposed solution.** If an existing skill can meet your goal, expect a comparison before adding another.
+- **Question the proposed solution.** Expect a comparison with simpler options, including keeping what works. If you challenge a recommendation, the AI checks the evidence and explains why it stands or changes.
 - **Research when it matters.** The AI starts with what you have. When a gap could change the decision, it looks for evidence online if allowed and available. It tells you what it could not verify. A new skill only repeats a lookup when its task needs fresh information.
 - **Protect what works.** Follow a changed rule to its users, test the familiar path and look for obsolete work that can safely go.
-- **Match effort to risk.** Keep routine work short. Preserve important decisions and plan recovery when a change is hard to undo.
+- **Match effort to risk.** Quick opinions stay brief. Explore relevant alternatives before committing to a design. Keep critical checks even on a short request.
 - **Follow the whole job.** Check the sources, people and downstream uses affected by a change. A clearer instruction for a writer may disappear from the report readers see. Consider what happens when volume grows or a shared preference changes.
 - **Count your time too.** A faster draft that leaves you with more manual corrections can be a poor trade. Compare the complete job.
 - **Check proactively.** For important work, seek a fresh review when available and authorized. Report missing evidence and retry real failures after fixing their cause.
 - **Read the full original.** A file list or summary leaves gaps. Reuse earlier reading only when it covers the current question and is still current. Check changes and dependencies. Repeat the full read when uncertain.
 - **Follow the current request.** A switch from discussion to "turn that into a prompt" calls for a fresh look at the goal and audience. A later "check again" leaves files unchanged unless you ask for repairs.
 - **Keep design plain.** Visual work is simple and built from your content, without the AI-generated feel. Everything else is up to you.
-- **Less is more.** Every rule must answer a real problem. Too many rules interfere with each other.
+- **Less is more.** Combine overlapping guidance before adding a rule for a real need.
 - **Define success early.** Agree on what to protect. Report failures with evidence, including where a required item was missing. An untested connection remains unverified even if the draft looks correct.
 - **Help with decisions.** Expect a recommendation with a checked example or comparison when you are unsure. You can delegate a choice without authorizing edits.
 - **Plan by impact.** A one-line change can break another project. Keep the old interface working until the transition is verified. Approve the plan once or ask to proceed directly. A new consequential choice still needs a decision.

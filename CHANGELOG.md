@@ -11,6 +11,7 @@ Exact file diffs live in Git history. Use [records/](records/README.md) only whe
 ## Unreleased
 
 ### Added
+- Quick opinions stay brief. Challenges prompt a fresh look at the evidence. “Continue” preserves the current scope, including during read-only discussion ([#11](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/11)).
 - Learn from examples, turn vague feedback into a small proposed revision and trace inconsistent results to the step that lost information. Discussion stays read-only until the user explicitly requests file changes or a defined implementation. See [the trials](records/2026-12-24-feedback.md) and [#11](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/11).
 - Check for missing domain requirements before choosing a design. Look up evidence when it could change the decision and specify when a generated skill needs to verify facts again. See the [comparison](records/2026-12-24-research.md) and [#10](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/10).
 - Visual work follows one preference, simple and without an AI-generated feel, in the skill and the four standalone prompts ([#9](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/9); simplified later and pushed directly to `main` at the maintainer's request).
