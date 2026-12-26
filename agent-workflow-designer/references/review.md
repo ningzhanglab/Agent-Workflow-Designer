@@ -73,7 +73,7 @@ For small edits as defined in Defaults, give the fixed version first and briefly
 1. **One-sentence verdict**: the biggest problem right now.
 2. **Problem table**: problem | evidence | effect | suggestion. Order by impact as in Defaults.
 3. **Improvements**, only if any are worth the user's attention: changes worth making even though nothing is broken, such as a better structure, faster or cheaper runs, or what a well-made comparable project does (only ones you have checked). For each: the expected gain, the cost, and whether real use has shown the need; an improvement no one has needed yet is labelled as such. Describe each by what the user gets (better results, less work), not by how it works. How many: see Defaults.
-4. **Redesign options**: recommend a "light fix" (fix the problems), and offer a "rebuild" (change the structure) only when the structure itself is the problem. Say which improvements each includes.
+4. **Redesign options**: recommend whichever serves the goal best, a "light fix" (fix the problems) or a "rebuild" (change the structure). Explain the gain and the cost of switching. Say which improvements each includes.
 5. **The revised version**: follow the approval decision in SKILL.md step 2. When there are many changes, include a summary of what was removed, merged, moved and added.
 6. **Evidence**: report the real-task checks from SKILL.md step 3, any gaps and what would change the verdict.
 

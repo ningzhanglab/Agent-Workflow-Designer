@@ -37,7 +37,7 @@ The capped batch above left no room to improve a first version. The main skill a
 
 One uncapped rehearsal-design task, one fresh session per version, two AI judges with unlabeled answers in opposite orders:
 
-| | Revised | Before the revision |
+| | Revised | #17, not `main` |
 |---|---:|---:|
 | Judge 1, of 50 | 44 | 43 |
 | Judge 2, of 50 | 42 | 41 |
@@ -46,4 +46,6 @@ Both judges preferred the revised answer for matching each repair to its cause. 
 
 A later edit let ideas come from any source while real results decide adoption, and set out how to test quality and compare the two entry points. No behavior test has been run on that edit.
 
-**Not run:** the offline block after this revision, the other shared scenarios, no skill on this task and use by a person.
+A fresh session then reviewed the whole branch with its own skill. It recommended holding the merge and found that the new priority sentence could be read as outranking the human-send and privacy limits, that the user's right to override defaults had been lost and that audits skipped the step that looks for missing needs. Those and four smaller points were corrected. The corrected text has had no behavior test.
+
+**Not run:** a comparison of the final wording with `main`, the offline block after this revision, the other shared scenarios, no skill on this task and use by a person.
