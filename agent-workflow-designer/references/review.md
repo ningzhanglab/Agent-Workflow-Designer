@@ -30,6 +30,15 @@ Compare a failure with a working case under comparable conditions. Follow the in
 
 Recommend the smallest change at the responsible step. A single unexplained miss gives little reason to add a permanent rule. After an authorized fix, replay the failure and a case that must keep working through the normal entry point. Inspect what the recipient gets and mark any untested part.
 
+## Test the criteria
+
+For important or recurring work, try both directions against the intended outcome.
+
+- Could a poor result pass? A notice can include a date and a place but send readers to a canceled event.
+- Could a good alternative fail? Requiring the date in every heading can rule out a clear notice that shows it once, prominently.
+
+Use the evidence to refine proposed checks. Keep agreed requirements visible and report conflicts separately. Never relax a requirement to pass a draft. If a check changes, explain why and apply it to each option, including the original.
+
 ## Review checklist
 
 | Problem | How to spot it |

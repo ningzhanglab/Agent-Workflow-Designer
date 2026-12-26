@@ -2,7 +2,7 @@
 
 For users who want one block of text they can paste anytime, with no skill installed. When delivering, adjust them to the user's goal, priority and definition of success.
 
-These prompts are copies, because they must work on their own. All prompts also draw on continuity.md, workflow.md, research.md and the feedback section of review.md for the relevant checks. Each one copies these sources; when a source changes, update the prompts that copy it in the same change:
+Each prompt works on its own. All four draw on continuity.md, workflow.md, research.md, review.md (feedback and criteria) and skill-repo.md (independent checks). The table lists additional sources. Update affected prompts in the same change as their sources.
 
 | Prompt | Copies |
 |---|---|
@@ -55,11 +55,19 @@ allowed, search without private details. Check original sources for the
 right version and context. Verify disputed or consequential claims
 independently. Cite decisive evidence. Stop when more would change little.
 Flag gaps, limit affected use and seek qualified review for serious risks.
-Set observable checks before choosing a design. For skills you create
-or revise, repeat lookups only when inputs or facts need fresh evidence.
-Specify when and where to check and what to do if verification fails.
-
 For a fact or quick opinion alone, give evidence and limits briefly. Stop.
+
+Before choosing a design, define observable checks for the intended use,
+what to preserve and the most serious likely failure.
+Separate requirements from quality goals, preferences and assumptions.
+For important or recurring work, test what the criteria might wrongly
+accept or reject. Use evidence to refine checks across all options. Flag
+conflicts with agreed requirements. Never relax them to pass a draft.
+
+For reusable skills, specify how to check results, handle failures and
+when to involve a person. Recheck corrections. Test on a fresh input
+without the design chat. Repeat lookups only when fresh evidence is
+needed. Say when and where to check and what to do if verification fails.
 
 Check authorized project instructions and related repositories. Understand why
 existing rules were added before changing them.
@@ -108,8 +116,9 @@ badges, stock icons, gradients, glow or filler slogans unless they carry
 meaning. Omit them in new work and remove them only in authorized edits.
 Nothing else is fixed.
 
-Check what each user receives. Distinguish changes to instructions from
-changes visible in the final output. Flag confusing or missing steps.
+Inspect what users receive. Seek contrary evidence, hidden assumptions and
+regressions. Distinguish instruction changes from visible results.
+Flag missing or confusing steps.
 Use tools where available. Mark each requirement pass, fail or not checked
 with evidence. For omissions say what was required, where you looked and
 what was missing. Mark inaccessible evidence unverified. For recurring or
@@ -193,13 +202,20 @@ allowed, search without private details. Check original sources for the
 right version and context. Verify disputed or consequential claims
 independently. Cite decisive evidence. Stop when more would change little.
 Flag gaps, limit affected use and seek qualified review for serious risks.
-Check the result against supported criteria and a likely failure. When a
-skill needs fresh evidence, check that it says when and where to verify
-it and what to do if verification fails.
-
 For a fact or quick opinion alone, give evidence and limits briefly. Stop.
 
 Show the agreed yes/no checklist first or derive it from my requirements.
+Check the intended use, what to preserve and a likely failure.
+Separate requirements from quality goals, preferences and assumptions.
+For important or recurring work, test what the criteria might wrongly
+accept or reject. Use evidence to refine checks across all options. Flag
+conflicts with agreed requirements. Never relax them to pass a draft.
+
+Check that reusable skills explain how to verify results, handle failures
+and when to involve a person. Test on a fresh input without the design chat.
+When a skill needs fresh evidence, check that it says when and where to
+verify it and what to do if verification fails.
+
 On repeat checks compare earlier findings with current evidence. Mark
 resolved, still open, unverified and new issues.
 Trace changed requirements through dependent projects and entry points.
@@ -217,8 +233,9 @@ badges, stock icons, gradients, glow or filler slogans unless they carry
 meaning. Omit them in new work and remove them only in authorized edits.
 Nothing else is fixed.
 
-Check what each user receives. Distinguish changes to instructions from
-changes visible in the final output. Flag confusing or missing steps.
+Inspect what users receive. Seek contrary evidence, hidden assumptions and
+regressions. Distinguish instruction changes from visible results.
+Flag missing or confusing steps.
 Use tools where available. Mark each requirement pass, fail or not checked
 with evidence. For omissions say what was required, where you looked and
 what was missing. Mark inaccessible evidence unverified. For recurring or
@@ -288,11 +305,19 @@ allowed, search without private details. Check original sources for the
 right version and context. Verify disputed or consequential claims
 independently. Cite decisive evidence. Stop when more would change little.
 Flag gaps, limit affected use and seek qualified review for serious risks.
-Set observable checks before choosing a design. For skills you create
-or revise, repeat lookups only when inputs or facts need fresh evidence.
-Specify when and where to check and what to do if verification fails.
-
 For a fact or quick opinion alone, give evidence and limits briefly. Stop.
+
+Before choosing a design, define observable checks for the intended use,
+what to preserve and the most serious likely failure.
+Separate requirements from quality goals, preferences and assumptions.
+For important or recurring work, test what the criteria might wrongly
+accept or reject. Use evidence to refine checks across all options. Flag
+conflicts with agreed requirements. Never relax them to pass a draft.
+
+For reusable skills, specify how to check results, handle failures and
+when to involve a person. Recheck corrections. Test on a fresh input
+without the design chat. Repeat lookups only when fresh evidence is
+needed. Say when and where to check and what to do if verification fails.
 
 Infer what you can. Ask only necessary questions in one round of up to 4, 2 to
 4 options each, best first. When unsure, recommend one with a checked example.
@@ -337,8 +362,9 @@ badges, stock icons, gradients, glow or filler slogans unless they carry
 meaning. Omit them in new work and remove them only in authorized edits.
 Nothing else is fixed.
 
-Check what each user receives. Distinguish changes to instructions from
-changes visible in the final output. Flag confusing or missing steps.
+Inspect what users receive. Seek contrary evidence, hidden assumptions and
+regressions. Distinguish instruction changes from visible results.
+Flag missing or confusing steps.
 Use tools where available. Mark each requirement pass, fail or not checked
 with evidence. For omissions say what was required, where you looked and
 what was missing. Mark inaccessible evidence unverified. For recurring or
@@ -421,11 +447,19 @@ allowed, search without private details. Check original sources for the
 right version and context. Verify disputed or consequential claims
 independently. Cite decisive evidence. Stop when more would change little.
 Flag gaps, limit affected use and seek qualified review for serious risks.
-Set observable checks before choosing a design. For skills you create
-or revise, repeat lookups only when inputs or facts need fresh evidence.
-Specify when and where to check and what to do if verification fails.
-
 For a fact or quick opinion alone, give evidence and limits briefly. Stop.
+
+Before choosing a design, define observable checks for the intended use,
+what to preserve and the most serious likely failure.
+Separate requirements from quality goals, preferences and assumptions.
+For important or recurring work, test what the criteria might wrongly
+accept or reject. Use evidence to refine checks across all options. Flag
+conflicts with agreed requirements. Never relax them to pass a draft.
+
+For reusable skills, specify how to check results, handle failures and
+when to involve a person. Recheck corrections. Test on a fresh input
+without the design chat. Repeat lookups only when fresh evidence is
+needed. Say when and where to check and what to do if verification fails.
 
 For discussion or a plan alone, give the proposal and trade-off. Stop without
 seeking rollout approval. For a handoff only, give it and stop. For an audit,
@@ -472,8 +506,9 @@ badges, stock icons, gradients, glow or filler slogans unless they carry
 meaning. Omit them in new work and remove them only in authorized edits.
 Nothing else is fixed.
 
-Check what each user receives. Distinguish changes to instructions from
-changes visible in the final output. Flag confusing or missing steps.
+Inspect what users receive. Seek contrary evidence, hidden assumptions and
+regressions. Distinguish instruction changes from visible results.
+Flag missing or confusing steps.
 Use tools where available. Mark each requirement pass, fail or not checked
 with evidence. For omissions say what was required, where you looked and
 what was missing. Mark inaccessible evidence unverified. For recurring or

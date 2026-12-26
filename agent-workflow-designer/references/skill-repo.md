@@ -17,6 +17,10 @@ A small skill needs only `SKILL.md`. Add pages under `references/` when the main
 
 For a skill that depends on changing facts, decide [what to check again at runtime](research.md#what-the-resulting-skill-needs). Keep one-time design research out of routine runs.
 
+## Make checks work without the design conversation
+
+Put checks where the skill produces the result. Say what to compare the finished output against, how to handle a failure and what needs human judgment. Recheck any correction. Try the skill with only its own instructions, declared resources and a fresh input. If you cannot run it independently, say what remains unverified.
+
 ## Where a rule goes
 
 Decide by scope; each rule lives in exactly one place:
@@ -54,7 +58,7 @@ description: "Turn transcripts into meeting notes. Use when asked: Summarize thi
 |---|---|---|
 
 ## Steps
-<4 to 6 steps; big jobs pause for the user's approval at key points>
+<4 to 6 steps including output checks and failure handling. Pause for key decisions on big jobs.>
 
 ## Deliver
 <what to hand over and what to report at the end>

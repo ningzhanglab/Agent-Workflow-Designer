@@ -24,6 +24,7 @@ Use it across the AI projects you choose to share. It can coordinate design, qua
 | Work moving to a new chat or teammate | A copyable handoff with decisions, evidence, unresolved risks and the next step |
 | A question about performance | A comparison of equivalent work when measurable, with estimates and unknowns labeled |
 | A decision about whether to start using something | A recommendation based on what was checked, the remaining risk and whether further work is worthwhile |
+| A checklist that misses the point | Examples of what it could wrongly accept or reject, with a suggested correction |
 | A final check or "check again" | A checklist with evidence. Repeat checks show which issues are resolved, still open, unverified or new. Files stay unchanged unless you request fixes |
 | A specific question like "Does this entry link the pull request?" | A direct answer backed by evidence. A broader review happens only if you ask for one |
 | An audit request | Findings with evidence and suggested fixes, with your files left unchanged |
@@ -56,7 +57,8 @@ Improvement suggestions use **Must fix**, **Worth doing**, **Later** or **Skip**
 - **Follow the current request.** A switch from discussion to "turn that into a prompt" calls for a fresh look at the goal and audience. A later "check again" leaves files unchanged unless you ask for repairs.
 - **Keep design plain.** Visual work is simple and built from your content, without the AI-generated feel. Everything else is up to you.
 - **Less is more.** Combine overlapping guidance before adding a rule for a real need.
-- **Define success early.** Agree on what to protect. Report failures with evidence, including where a required item was missing. An untested connection remains unverified even if the draft looks correct.
+- **Define success early.** Separate requirements from preferences and agree on what to protect. For important or recurring work, check whether a bad result could pass or a good one could fail. Report gaps in the evidence.
+- **Test reusable skills on their own.** Check a new result without the design conversation. Make clear how to handle failures and which decisions need a person.
 - **Help with decisions.** Expect a recommendation with a checked example or comparison when you are unsure. You can delegate a choice without authorizing edits.
 - **Plan by impact.** A one-line change can break another project. Keep the old interface working until the transition is verified. Approve the plan once or ask to proceed directly. A new consequential choice still needs a decision.
 - **Avoid repeated work.** Reuse verified results while keeping fact-checks and human decisions.
@@ -122,7 +124,7 @@ agent-workflow-designer/
     workflow.md            Workflow design and performance comparisons
     skill-repo.md          Skill and repository structure
     research.md            Finding evidence and deciding what to check again
-    review.md              Examples, feedback, diagnosis and redesign
+    review.md              Examples, feedback, acceptance criteria and redesign
     ready-prompts.md       Prompts to copy and paste
 ```
 
