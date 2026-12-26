@@ -1,6 +1,6 @@
 # Agent Workflow Designer
 
-Describe the result you want in everyday language. The AI designs a prompt, workflow, skill or repository, checks its work and recommends when to stop. You decide important trade-offs. You can also ask it to proceed directly within a clear scope.
+Describe the result you want in everyday language. The AI designs a prompt, workflow, skill or repository, anticipates problems you may not know to ask about and checks the result. It handles routine choices within your instructions. You decide important trade-offs. You can also ask it to proceed directly within a clear scope.
 
 Use it across the AI projects you choose to share. It can coordinate design, quality checks and maintenance while specialist skills handle their own subject matter. It works with the files and access available in the current session.
 
@@ -59,7 +59,8 @@ Improvement suggestions use **Must fix**, **Worth doing**, **Later** or **Skip**
 - **Less is more.** Combine overlapping guidance before adding a rule for a real need.
 - **Define success early.** Separate requirements from preferences and agree on what to protect. For important or recurring work, check whether a bad result could pass or a good one could fail. Report gaps in the evidence.
 - **Test reusable skills on their own.** Both new builds and reviews check a fresh input without the design conversation. A walkthrough alone leaves independent use unverified. People handle sending messages, signing, submitting forms and paying.
-- **Help with decisions.** Expect a recommendation with a checked example or comparison when you are unsure. You can delegate a choice without authorizing edits.
+- **Help with decisions.** Expect one recommendation unless there is a real trade-off or you ask for options. Reusable skills take on routine decisions too. Delegating a choice does not authorize edits.
+- **Look for a better result.** Compare promising alternatives against the same goal. Check the insight in a draft, what readers notice first in a design or how a fix handles a similar failure. Stop when extra work adds little.
 - **Plan by impact.** A one-line change can break another project. Keep the old interface working until the transition is verified. A plan alone includes acceptance checks and stops before edits. Approve the plan once or ask to proceed directly. A new consequential choice still needs a decision.
 - **Avoid repeated work.** Reuse verified results while keeping fact-checks and human decisions.
 - **Quiet checks during editing.** The final check uses your requirements or agreed checklist. It stops when no new important issues appear or the review limit is reached. You get the result first, plus a line or two on what only you can judge and any fixes the AI could not verify.

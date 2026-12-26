@@ -19,6 +19,8 @@ For a skill that depends on changing facts, decide [what to check again at runti
 
 ## Make checks work without the design conversation
 
+Give each skill the routine decisions it can safely make. Identify a failure a novice might overlook and how the skill can prevent or resolve it. Keep the designer's planning process out of everyday runs.
+
 Check new and existing skills at the step that produces the result. Specify what to compare it against, how to handle failures and recheck corrections, and when to involve a person. Apply the human handoffs in SKILL.md step 3.
 
 Try a fresh input using only the skill and its declared resources. Withhold the design chat, including examples and formats given only there. Check the actual output. A walkthrough can expose a missing dependency. If an independent run is unavailable, mark it unverified.

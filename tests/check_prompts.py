@@ -20,6 +20,8 @@ def check(main, ready):
         "Discuss by default": range(4),
         "Reject automatic sending": range(4),
         "Read the full authorized original": range(4),
+        "Identify what costs me effort": range(4),
+        "Before delivery, consider": range(4),
         "For reusable skills": range(4),
         "For substantive plans": (0, 2, 3),
     }

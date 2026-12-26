@@ -39,6 +39,12 @@ For important or recurring work, try both directions against the intended outcom
 
 Use the evidence to refine proposed checks. Keep agreed requirements visible and report conflicts separately. Never relax a requirement to pass a draft. If a check changes, explain why and apply it to each option, including the original.
 
+## Look beyond a passing checklist
+
+Choose a check that could change the decision. For writing, identify the specific insight a reader gains and check the evidence and voice. For visuals, inspect what someone notices first at the intended size. For research, try to disprove the decisive claim. For engineering, run the affected path with a nearby failure and a working input.
+
+For example, if a missing field breaks an import, try a field of the wrong type too. Keep valid records working. If the result is already strong, preserve it.
+
 ## Review checklist
 
 | Problem | How to spot it |
