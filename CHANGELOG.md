@@ -10,6 +10,10 @@ Exact file diffs live in Git history. Use [records/](records/README.md) only whe
 
 ## Unreleased
 
+### Redesigned
+- The skill is now built around one goal: reach the best result it can with as little effort from you as possible. It makes a first version and then improves it in rounds before you see it, compares a really different approach, tests on real cases with known answers and tells you in plain words how far to trust the result. One main page and one craft guide replace the earlier main page, seven guides and four separate prompts. See the [evaluation](records/2026-12-26-goal-first-redesign.md). A block you pasted earlier keeps working if its link contains `refs/heads/main`. Entries below describe earlier versions.
+- [DESIGN_VISION.md](DESIGN_VISION.md) states where the project is going, what is open to rethink and what only the maintainer changes.
+
 ### Added
 - Quick opinions stay brief. Challenges prompt a fresh look at the evidence. “Continue” preserves the current scope, including during read-only discussion ([#11](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/11)).
 - Learn from examples, turn vague feedback into a small proposed revision and trace inconsistent results to the step that lost information. Discussion stays read-only until the user explicitly requests file changes or a defined implementation. See [the trials](records/2026-12-24-feedback.md) and [#11](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/11).

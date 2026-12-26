@@ -4,7 +4,7 @@ Thanks for helping improve this project.
 
 ## Suggest a change
 
-For substantial new features or unclear behavior, open an Issue with the problem, expected result, and relevant example. Small typo fixes need not start with an Issue.
+Check that the idea fits the project's [design vision](DESIGN_VISION.md). For substantial new features or unclear behavior, open an Issue with the problem, expected result, and relevant example. Small typo fixes need not start with an Issue.
 
 ## Submit a change
 
@@ -24,4 +24,4 @@ Do not submit passwords, tokens, personal or confidential data, or material you 
 
 ## Project-specific checks
 
-The skill is plain Markdown and needs no build. For shared behavior changes, see the [entry point checks](tests/README.md). Before submitting a change to the skill or README, run the checks listed under "Checks before committing a skill change" in [AGENTS.md](AGENTS.md), and report each as Pass, Fail or Not run.
+The skill is plain Markdown and needs no build. For behavior changes, see the [test cases](tests/README.md). Before submitting a change to the skill or README, run the checks listed under "Checks before committing a skill change" in [AGENTS.md](AGENTS.md), and report each as Pass, Fail or Not run.

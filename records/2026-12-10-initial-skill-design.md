@@ -2,7 +2,8 @@
 
 - **Date:** 2026-12-10
 - **Type:** Decision
-- **Status:** Implemented
+- **Status:** Superseded
+- **Superseded by:** [the goal-first redesign](2026-12-26-goal-first-redesign.md)
 - **Tags:** skill-design, non-technical-users, workflow, prompts
 - **Responsible:** _for the maintainer to confirm_
 - **AI assistance:** Claude (claude.ai session with a cloud workspace), model identifier `claude-opus-5-5` as reported by the tool. The agent drafted the skill, the README and this record through an iterative conversation with the maintainer, and ran the structural checks listed below. The maintainer should verify that the skill behaves as intended on real tasks; that has not been done.
