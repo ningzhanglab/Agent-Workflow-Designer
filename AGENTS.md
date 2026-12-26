@@ -2,6 +2,14 @@
 
 These instructions apply to AI agents maintaining **Agent Workflow Designer**, a public Claude skill that helps non-technical users design prompts, workflows, skills and repositories. Agent tools differ: do not assume this file is automatically loaded. Explicitly read it at the start of work. `CLAUDE.md` and `.github/copilot-instructions.md` only point here; put rules in this file, not in those pointers, so they cannot drift apart.
 
+## Design direction
+
+Help people get a result they can trust even when they do not know the field or what to ask. The agent should spot consequential gaps early, investigate them, challenge weak assumptions and verify the result without making the user manage the work. Keep meaningful decisions with the user.
+
+Preserve that outcome as models and tools change. Before a material change, ask what the recipient gains and who will now decide, check or repair the work. Try a better approach when evidence warrants it, including removing a workaround the model no longer needs. Keep the simpler approach when it protects the outcome and saves effort.
+
+Methods can change within the authorized task. Changing this direction requires explicit owner agreement. This guidance grants no permission to edit or publish.
+
 ## When to use the local skill
 
 When the user asks to design, improve or review a prompt, workflow, skill or repository, read and apply [Agent Workflow Designer](agent-workflow-designer/SKILL.md) and the guides it selects, even if the user never names the skill. Use the conversation to interpret follow-ups. For example, "turn option C into a prompt" starts a design task even if the discussion began with a language question.

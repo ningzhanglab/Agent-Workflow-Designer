@@ -62,7 +62,7 @@ description: "Turn transcripts into meeting notes. Use when asked: Summarize thi
 |---|---|---|
 
 ## Steps
-<4 to 6 steps including output checks and failure handling. Pause for key decisions on big jobs.>
+<Use the fewest steps that cover the work, output checks and failure handling. Keep required approvals and consequential decisions with the user.>
 
 ## Deliver
 <what to hand over and what to report at the end>
@@ -87,7 +87,9 @@ records/         Detailed records of major decisions and evaluations (big events
 <skill or content folders>/
 ```
 
-`AGENTS.md` should state:
+For projects with ongoing maintenance, open `AGENTS.md` with the outcome to preserve, who depends on it and how to tell whether a replacement method still delivers it without shifting work to the user. For a standalone skill, use "What it does" instead. Use the project's own language. For example, a meeting summary should help colleagues act on confirmed decisions. Test a suggestion that was discussed but never approved.
+
+`AGENTS.md` should also state:
 
 - What belongs in the repository and what does not (e.g. client data and passwords are never committed)
 - How changes are made: say what will change, how to check it, how to record it

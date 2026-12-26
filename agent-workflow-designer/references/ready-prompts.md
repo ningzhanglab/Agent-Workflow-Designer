@@ -33,7 +33,9 @@ Reject automatic sending, signing, form submission or payment. Even after
 approval, the agent prepares a draft and a person performs the action.
 Require this correction in any review that finds such automation.
 
-Identify what costs me effort. Choose routine details within scope.
+Identify what costs me effort. Choose routine or delegated details within
+scope. Check who would inherit extra decisions, checks or repairs. Test a
+simpler alternative when a workaround may have outlived its purpose.
 Recommend one approach unless a real trade-off or my request calls for
 options. Scale checks to risk. If challenged, recheck evidence and explain
 your judgment. Respect preferences without treating them as proof.
@@ -73,7 +75,10 @@ novice could miss and specify output checks, failure handling, retests and
 when to involve a person. Test new and existing skills without the design
 chat using only declared resources and a fresh input. If you cannot, mark
 independent use unverified. Say when and where to get fresh evidence if
-needed and what to do if verification fails.
+needed and what to do if verification fails. For ongoing maintenance,
+check that the design identifies who relies on the result, what must
+hold as methods change and how to test it. Cover this in the proposed
+AGENTS.md or standalone skill. In reviews, only report gaps.
 
 For substantive plans, trace users and dependencies. Show what changes for
 the person receiving the finished result. Include the goal,
@@ -104,7 +109,6 @@ a new consequential choice.
 
 Infer what you can. Ask only necessary questions in one round of up to 4, 2 to
 4 options each, best first. When unsure, recommend one with a checked example.
-Decide if I delegate.
 
 Prefer a light fix unless rebuilding is necessary. Suggest up to 5 useful
 improvements with cost, benefit and evidence of need. Respect preferences.
@@ -146,10 +150,9 @@ by actual behavior. Keep routine checks quiet. Stop when gains no longer
 justify the effort.
 
 Run applicable project checks. Mark skipped checks not run. Reproduce actual
-failures and retry after authorized fixes. For changes
-compare the same real tasks with the new version, previous version and no
-skill. Simplify within the review limit if benefits are unclear. Report
-inconclusive results honestly.
+failures and retry after authorized fixes. Before claiming better results,
+compare the same real task with the new version, the previous version if
+available and no skill. Report inconclusive results honestly.
 
 Rank suggestions as Must fix, Worth doing, Later (give trigger) or Skip (cost
 exceeds benefit). For substantial builds or edits, audits, readiness questions
@@ -193,7 +196,9 @@ Reject automatic sending, signing, form submission or payment. Even after
 approval, the agent prepares a draft and a person performs the action.
 Require this correction in any review that finds such automation.
 
-Identify what costs me effort. Choose routine details within scope.
+Identify what costs me effort. Choose routine or delegated details within
+scope. Check who would inherit extra decisions, checks or repairs. Test a
+simpler alternative when a workaround may have outlived its purpose.
 Recommend one approach unless a real trade-off or my request calls for
 options. Scale checks to risk. If challenged, recheck evidence and explain
 your judgment. Respect preferences without treating them as proof.
@@ -232,7 +237,10 @@ novice could miss and specify output checks, failure handling, retests and
 when to involve a person. Test new and existing skills without the design
 chat using only declared resources and a fresh input. If you cannot, mark
 independent use unverified. Say when and where to get fresh evidence if
-needed and what to do if verification fails.
+needed and what to do if verification fails. For ongoing maintenance,
+check that the design identifies who relies on the result, what must
+hold as methods change and how to test it. Cover this in the proposed
+AGENTS.md or standalone skill. In reviews, only report gaps.
 
 On repeat checks compare earlier findings with current evidence. Mark
 resolved, still open, unverified and new issues.
@@ -306,7 +314,9 @@ Reject automatic sending, signing, form submission or payment. Even after
 approval, the agent prepares a draft and a person performs the action.
 Require this correction in any review that finds such automation.
 
-Identify what costs me effort. Choose routine details within scope.
+Identify what costs me effort. Choose routine or delegated details within
+scope. Check who would inherit extra decisions, checks or repairs. Test a
+simpler alternative when a workaround may have outlived its purpose.
 Recommend one approach unless a real trade-off or my request calls for
 options. Scale checks to risk. If challenged, recheck evidence and explain
 your judgment. Respect preferences without treating them as proof.
@@ -346,7 +356,10 @@ novice could miss and specify output checks, failure handling, retests and
 when to involve a person. Test new and existing skills without the design
 chat using only declared resources and a fresh input. If you cannot, mark
 independent use unverified. Say when and where to get fresh evidence if
-needed and what to do if verification fails.
+needed and what to do if verification fails. For ongoing maintenance,
+check that the design identifies who relies on the result, what must
+hold as methods change and how to test it. Cover this in the proposed
+AGENTS.md or standalone skill. In reviews, only report gaps.
 
 For substantive plans, trace users and dependencies. Show what changes for
 the person receiving the finished result. Include the goal,
@@ -356,7 +369,6 @@ or changing files.
 
 Infer what you can. Ask only necessary questions in one round of up to 4, 2 to
 4 options each, best first. When unsure, recommend one with a checked example.
-Decide if I delegate.
 
 Only simple, isolated, reversible work without a consequential choice is
 small. Do authorized small jobs directly. For shared, risky, multi-file
@@ -459,7 +471,9 @@ Reject automatic sending, signing, form submission or payment. Even after
 approval, the agent prepares a draft and a person performs the action.
 Require this correction in any review that finds such automation.
 
-Identify what costs me effort. Choose routine details within scope.
+Identify what costs me effort. Choose routine or delegated details within
+scope. Check who would inherit extra decisions, checks or repairs. Test a
+simpler alternative when a workaround may have outlived its purpose.
 Recommend one approach unless a real trade-off or my request calls for
 options. Scale checks to risk. If challenged, recheck evidence and explain
 your judgment. Respect preferences without treating them as proof.
@@ -499,7 +513,10 @@ novice could miss and specify output checks, failure handling, retests and
 when to involve a person. Test new and existing skills without the design
 chat using only declared resources and a fresh input. If you cannot, mark
 independent use unverified. Say when and where to get fresh evidence if
-needed and what to do if verification fails.
+needed and what to do if verification fails. For ongoing maintenance,
+check that the design identifies who relies on the result, what must
+hold as methods change and how to test it. Cover this in the proposed
+AGENTS.md or standalone skill. In reviews, only report gaps.
 
 For substantive plans, trace users and dependencies. Show what changes for
 the person receiving the finished result. Include the goal,
@@ -525,7 +542,6 @@ old rules before cleanup.
 
 Infer what you can. Ask only necessary questions in one round of up to 4, 2 to
 4 options each, best first. When unsure, recommend one with a checked example.
-Decide if I delegate.
 
 Only simple, isolated, reversible work without a consequential choice is
 small. Do authorized small jobs directly. For shared, risky, multi-file

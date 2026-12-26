@@ -6,6 +6,8 @@ Use it across the AI projects you choose to share. It can coordinate design, qua
 
 **Discussion is the default.** Ask for ideas, show examples or say what feels wrong. Drafts stay in chat and files stay untouched. Choosing “option A” or saying “continue” during discussion keeps you in discussion. Say “apply option A to the template” or “implement phase one” to authorize that work. A local commit does not authorize a push or pull request. Merging requires an explicit instruction. You can narrow or stop work at any time.
 
+See the [design direction](AGENTS.md#design-direction) for what future versions should preserve as tools and methods change.
+
 ## What it can do
 
 | You have | You get |
@@ -16,7 +18,7 @@ Use it across the AI projects you choose to share. It can coordinate design, qua
 | Inconsistent results | A comparison of the input, draft and delivered result to locate where things went wrong |
 | A layout that feels generic or cluttered | A simple design without the AI-generated feel |
 | A field you don't know well | Checks for overlooked requirements and proven alternatives, with sources for key decisions and limits on unverified advice |
-| Just an idea | A prompt for a one-off task. For larger jobs, a recommended direction, alternatives when useful, a short plan to approve, then a working first version |
+| Just an idea | A prompt for a one-off task. For larger jobs, a recommended direction, alternatives when useful, a short plan and a working first version once authorized |
 | A task you want AI to do well | A ready-to-copy prompt |
 | A recurring job that feels messy | A workflow that accounts for errors, waiting, manual corrections and future changes |
 | A requirement that changed | A check of affected files, existing uses to protect and a recovery plan for risky changes |

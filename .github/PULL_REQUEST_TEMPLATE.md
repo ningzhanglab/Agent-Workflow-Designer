@@ -1,6 +1,6 @@
 ## Purpose
 
-What problem does this change solve, and why?
+What improves for the recipient? For behavior changes, who makes decisions, verifies results or fixes errors before and after?
 
 ## Scope
 

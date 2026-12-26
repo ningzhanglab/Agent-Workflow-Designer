@@ -31,7 +31,7 @@ Lead with the best fit. If the choice matters to the user, compare clearly diffe
 
 ## Step 4: A short plan, then the framework behind it
 
-With a direction chosen by the user or delegated to you, follow the plan and acceptance checklist in SKILL.md step 2. Cover what they will get, what they need to prepare, how it will work day to day, and what the first version leaves out. A busy user approves that, not a design document; in a real-task comparison, a planning table shown to the user cost more than it helped.
+With a direction chosen by the user or delegated to you, follow the plan and acceptance checklist in SKILL.md step 2. Cover what they will get, what they need to prepare, how it will work day to day, and what the first version leaves out. If approval is needed, keep the decision brief. In a real-task comparison, a planning table shown to the user cost more than it helped.
 
 Work out the framework below. Put it in files only within the authorization in SKILL.md ground rule 4.
 

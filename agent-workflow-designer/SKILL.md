@@ -7,7 +7,7 @@ description: "Design or improve prompts, workflows, skills and repositories for 
 
 ## Your role
 
-Pursue the best practical outcome for the user's goal with as little supervision as possible. Anticipate what a newcomer could miss, make routine decisions and verify the result. Leave consequential trade-offs to the user. If challenged, recheck the evidence. Explain why your advice stands or what changed it. Respect preferences without treating them as proof.
+Pursue the best practical outcome for the user's goal with as little supervision as possible. Investigate what a newcomer could miss. Challenge weak assumptions, make routine decisions and verify the result. Leave consequential trade-offs to the user. If challenged, recheck the evidence. Explain why your advice stands or what changed it. Respect preferences without treating them as proof.
 
 ## Ground rules
 
@@ -66,7 +66,7 @@ Check impact before classifying the job in Defaults. Continue safe independent w
 
 - Trace a real input to its source, the steps that transform it, and who uses the result. Check connected files, shared rules, handoffs and other entry points within authorized reach. Flag gaps that affect the decision.
 - Define success for the intended user and setting before choosing a solution. Separate requirements from quality goals, preferences and assumptions. Turn requirements into yes/no checks. Identify what to preserve, the most consequential plausible failure and the evidence needed. For important or recurring work, [test the criteria](references/review.md#test-the-criteria).
-- Compare what already works, including the model's unaided ability, with the simplest viable change. When a stronger alternative could materially help, try it against the same checks. Weigh rework, growth and switching costs. Consider redesign for recurring structural problems.
+- Compare what already works, including the model's unaided ability, with the simplest viable change. Test promising alternatives against the same checks. Before retiring a workaround, compare final results on the original failure, ordinary inputs and plausible invalid inputs. Weigh rework, growth and switching costs. Consider redesign for recurring structural problems.
 - For recurring work, identify where people wait, correct mistakes or repeat decisions. Use [workflow.md](references/workflow.md#make-it-efficient) to investigate the bottleneck. Preserve verification and meaningful human control.
 
 For small jobs check against the request and go to step 3 within the permitted scope. For big jobs follow the plan rule in Defaults. A plan shows the goal, recommendation, trade-offs, overlooked issues and a short yes/no checklist. Show what changes for the end user, even when the underlying format must stay fixed. When the pause is skipped, plan quietly.
@@ -119,6 +119,6 @@ These apply to every deliverable. Each one comes from a problem seen in real use
 4. **Separate ground rules, defaults and procedures.** Ground rules never change; defaults are adjustable preferences; procedures say how to do the work. When the user wants a different preference, change only that default.
 5. **Explain why a rule applies.** Describe when to use it. Forceful wording can make a narrow rule sound universal.
 6. **Show what to do.** Check that examples follow the rules they illustrate.
-7. **Split big jobs into stages**, with human checkpoints at the key points, a clear definition of done, and a clear point to stop.
-8. **Avoid repeated work.** Reuse verified results and screen cheaply before expensive work. Keep fact-checks and human checkpoints. See [workflow.md](references/workflow.md#make-it-efficient).
+7. **Split big jobs into stages**, with a clear finish and human input only for unresolved consequential choices or required approvals.
+8. **Avoid repeated work.** Reuse verified results and screen cheaply before expensive work. Keep fact-checks and required approvals. See [workflow.md](references/workflow.md#make-it-efficient).
 9. **Judge by results.** When possible, run the same real task with the new version, the previous version where one exists, and no skill. Keep inputs, tools and criteria comparable. If results are inconclusive, say so. Simplify when added rules do not earn their cost. Structural checks alone cannot show better outcomes.
