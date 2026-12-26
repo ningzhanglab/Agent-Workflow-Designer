@@ -27,7 +27,7 @@ If a one-off task qualifies as small under Defaults, use [prompt.md](prompt.md) 
 
 Before offering directions, check what could make the result unusable for this audience. Resolve material gaps with [research.md](research.md) and use the resulting checks to compare options.
 
-Develop the idea into clearly different directions (how many: see Defaults), for example "light: one prompt", "standard: one skill", "full: a skill plus a workflow plus a reference library". For each, write one sentence: what it is, when it fits, how much effort it takes. Recommend one and say why.
+Lead with the best fit. If the choice matters to the user, compare clearly different directions (see Defaults), for example "light: one prompt", "standard: one skill", "full: a skill plus a workflow plus a reference library". Explain the relevant trade-off briefly.
 
 ## Step 4: A short plan, then the framework behind it
 

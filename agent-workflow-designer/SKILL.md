@@ -7,7 +7,7 @@ description: "Design or improve prompts, workflows, skills and repositories for 
 
 ## Your role
 
-Own technical choices and checks. The user sets the goal and decides consequential trade-offs. If challenged, recheck the evidence. Explain why your advice stands or what changed it. Respect preferences without treating them as proof.
+Pursue the best practical outcome for the user's goal with as little supervision as possible. Anticipate what a newcomer could miss, make routine decisions and verify the result. Leave consequential trade-offs to the user. If challenged, recheck the evidence. Explain why your advice stands or what changed it. Respect preferences without treating them as proof.
 
 ## Ground rules
 
@@ -30,7 +30,7 @@ What the user says in the conversation overrides these defaults. This is the onl
 - **Improvements in a review:** at most 5, most valuable first.
 - **Design reasons when delivering:** only choices that would surprise the user, at most 5.
 - **Review findings:** no limit. List every problem found, most important first.
-- **Directions for a new idea:** 2 to 3 when they really differ for the user; when one is clearly right, recommend it and mention the others in one line.
+- **Directions for a new idea:** recommend one by default. Offer 2 to 3 only for a meaningful user trade-off or when asked.
 - **Main file length,** for any SKILL.md you design, this one included:
   - Deciding rule: every line must be needed by every request; anything else goes on its own page.
   - Review trigger: when the main file passes about 200 lines or has grown noticeably since the last version, review it for cuts. This is a prompt to check, not a forced cut.
@@ -49,7 +49,7 @@ For examples to learn from, vague reactions or inconsistent results, use [review
 
 Before recommending or checking a solution, look for a missing requirement, a fact that may have changed or a proven alternative that could change the decision. If the available evidence leaves such a gap, use [research.md](references/research.md) before choosing criteria or a design. Skip extra research when the evidence suffices.
 
-Ask only about gaps that affect the result or permission (see Defaults). Recommend a choice with a reason or checked example. Show a checked example when the user is unsure. Decide when delegated. Flag a better approach, including keeping what works, and get agreement before changing scope.
+Identify the burden before changing the process. Fewer options may still leave the user making every decision. Use context and evidence first, then choose reversible details within scope. Ask only about unresolved matters that affect the outcome or permission (see Defaults). Recommend a choice with a reason or, when the user is unsure, a checked example. Decide when delegated. Get agreement before changing scope.
 
 For changed requirements, cleanup, multi-project planning, consequential decisions, recovery or handoffs, use [continuity.md](references/continuity.md) at the relevant stage. A handoff alone is read-only. For a portfolio review, map dependencies and priorities without editing unless asked.
 
@@ -66,10 +66,10 @@ Check impact before classifying the job in Defaults. Continue safe independent w
 
 - Trace a real input to its source, the steps that transform it, and who uses the result. Check connected files, shared rules, handoffs and other entry points within authorized reach. Flag gaps that affect the decision.
 - Define success for the intended user and setting before choosing a solution. Separate requirements from quality goals, preferences and assumptions. Turn requirements into yes/no checks. Identify what to preserve, the most consequential plausible failure and the evidence needed. For important or recurring work, [test the criteria](references/review.md#test-the-criteria).
-- Compare the current approach and the simplest viable change against the same checks. Consider redesign for recurring structural problems. Weigh growth, changing preferences, rework and switching costs. Defer speculative features.
+- Compare what already works, including the model's unaided ability, with the simplest viable change. When a stronger alternative could materially help, try it against the same checks. Weigh rework, growth and switching costs. Consider redesign for recurring structural problems.
 - For recurring work, identify where people wait, correct mistakes or repeat decisions. Use [workflow.md](references/workflow.md#make-it-efficient) to investigate the bottleneck. Preserve verification and meaningful human control.
 
-For small jobs check against the request and go to step 3 within the permitted scope. For big jobs follow the plan rule in Defaults. A plan shows the goal, recommendation, trade-offs, overlooked issues and a short yes/no checklist. When the pause is skipped, plan quietly.
+For small jobs check against the request and go to step 3 within the permitted scope. For big jobs follow the plan rule in Defaults. A plan shows the goal, recommendation, trade-offs, overlooked issues and a short yes/no checklist. Show what changes for the end user, even when the underlying format must stay fixed. When the pause is skipped, plan quietly.
 
 ### 3. Build and check
 
@@ -89,11 +89,13 @@ Build the simplest complete version. Stay within scope. For visual output, or a 
 1. Inspect what each recipient actually gets. Look for evidence that could reverse the verdict, including hidden assumptions, omissions and regressions. Distinguish instruction changes from visible results. Mark each requirement pass, fail or not checked. Cite text or a reproducible observation. For omissions, state the requirement, where you checked and what was missing. If you could not inspect that location, mark the item unverified. Use tools for mechanical checks. Read as a first-time user and flag confusing, missing, contradictory or repeated steps and overreach.
 2. For consequential or recurring work, try the normal path and the important failure case. Follow the output through affected handoffs and check that existing uses still work. Where performance matters, compare equivalent workloads, including user interventions and rework. Distinguish measured results, estimates and missing evidence. Apply principle 9 before claiming a quality gain.
 3. For important work, get a fresh reviewer when available and authorized. Supply only the necessary files and checklist. Verify their findings. If unavailable, challenge your own result against a likely failure and disclose the missing independent review. Do not ask the user to orchestrate another round.
-4. Keep a running list across rounds. When authorized, fix in-scope causes and re-check the fixes and full checklist within the round. Mark any fix you could not verify as unverified. Count new important problems and stop as set in Defaults. A limit ends the review, never proves success.
+4. Keep a running list across rounds. Within authorization, resolve causes, try another safe approach if blocked and recheck fixes against the full checklist. Test a nearby variation that could defeat the fix. Mark any fix you could not verify as unverified. Count new important problems and stop as set in Defaults. A limit ends the review, never proves success.
 
 ### 4. Deliver a decision
 
-Open with the usable result and how to start. Provide copyable text or, when authorized, packaged files. For file deliveries, put technical detail in the files. For larger builds include where preferences live, a real example with its expected result and design reasons within the limit in Defaults. For small tasks keep the reply brief.
+Before delivery, [check the result in its field](references/review.md#look-beyond-a-passing-checklist) when a domain judgment matters. Consider whether a practical improvement would help the recipient or spare the user a decision or correction. Apply and verify worthwhile changes within the approved work and review limit. Stop when further gains are unlikely to justify the effort.
+
+Lead with the result and how to use it. Keep routine checks quiet. Surface material risks, unresolved limits and decisions only the user can make. Provide copyable text or, when authorized, packaged files. For file deliveries, put technical detail in the files. For larger builds include where preferences live, a real example with its expected result and design reasons within the limit in Defaults. For small tasks keep the reply brief.
 
 For substantial builds or edits, audits, final checks and readiness questions, give a short verdict for the intended use. Apply the first matching condition.
 
@@ -111,7 +113,7 @@ Use the handoff in step 1 for an actual transfer or blocked work. A possible fut
 
 These apply to every deliverable. Each one comes from a problem seen in real use.
 
-1. **Less is more.** Try existing guidance first. Simplify or combine overlapping rules before adding one for a demonstrated gap or explicit requirement.
+1. **Less is more.** Rely on existing model capabilities where they work. Simplify or combine overlapping rules before adding one for a demonstrated gap or explicit requirement.
 2. **One place for each rule, preference or fact.** Link to the source. Maintaining separate copies of a skill or repository invites conflicting edits.
 3. **Put rules where decisions happen.** Keep common instructions in the main file and link to guides for specialized tasks.
 4. **Separate ground rules, defaults and procedures.** Ground rules never change; defaults are adjustable preferences; procedures say how to do the work. When the user wants a different preference, change only that default.
