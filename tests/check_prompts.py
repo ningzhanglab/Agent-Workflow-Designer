@@ -1,4 +1,4 @@
-"""Check shared standalone instructions and the main final-review route."""
+"""Check offline instructions and the main final-review route."""
 
 from pathlib import Path
 import re
@@ -16,34 +16,25 @@ def check(main, ready):
         raise ValueError("Missing read-only boundary for repeat reviews")
     if "checklist with evidence per item" not in main:
         raise ValueError("Missing final checklist evidence")
-    blocks = re.findall(r"^```\n(.*?)^```$", ready, re.M | re.S)
-    if len(blocks) != 4:
-        raise ValueError("Expected four standalone prompts")
-    paragraphs = [
-        [" ".join(p.split()) for p in block.split("\n\n")]
-        for block in blocks
-    ]
+    # Preserve bookmarked routes, including their old numbers.
+    for route in ("1. Improve a skill or repository", "2. Final check",
+                  "3. When you only have an idea", "4. General purpose"):
+        section = ready.partition("## " + route + "\n")[2].partition("\n## ")[0]
+        if "](#copy-this-block)" not in section:
+            raise ValueError(f"Missing offline route from {route}")
 
-    # Each prompt must still work when copied on its own.
-    shared = {
-        "Discuss by default": range(4),
-        "Reject automatic sending": range(4),
-        "Read the full authorized original": range(4),
-        "Identify what costs me effort": range(4),
-        "Before delivery, consider": range(4),
-        "For reusable skills": range(4),
-        "For substantive plans": (0, 2, 3),
-        "Infer what you can.": (0, 2, 3),
-    }
-    for start, indices in shared.items():
-        versions = set()
-        for index in indices:
-            matches = [p for p in paragraphs[index] if p.startswith(start)]
-            if len(matches) != 1:
-                raise ValueError(f"Prompt {index + 1} needs one '{start}' paragraph")
-            versions.update(matches)
-        if len(versions) != 1:
-            raise ValueError(f"Standalone prompts disagree on '{start}'")
+    blocks = re.findall(r"^```\n(.*?)^```$", ready, re.M | re.S)
+    if len(blocks) != 1 or "## Copy this block\n\n```" not in ready:
+        raise ValueError("Expected one copyable offline prompt")
+    block = " ".join(blocks[0].split())
+    for clause in (
+        "Discuss by default", "Merge only on explicit instruction",
+        "Reject automatic sending", "Read the full authorized original",
+        "without the design chat", "Leave files unchanged unless fixes are requested now",
+        "Inspect what users receive", "Use a topic branch", "My task:",
+    ):
+        if block.count(clause) != 1:
+            raise ValueError(f"Check offline prompt for {clause!r}")
 
     final = main.partition("**Final check.**")[2].partition("### 4.")[0]
     for target in (
@@ -59,4 +50,4 @@ if __name__ == "__main__":
         (SKILL / "SKILL.md").read_text(encoding="utf-8"),
         (SKILL / "references/ready-prompts.md").read_text(encoding="utf-8"),
     )
-    print("Goal, review boundary, prompt paragraphs and final-check links match expectations.")
+    print("Goal, review boundary, offline routes and final-check links match expectations.")

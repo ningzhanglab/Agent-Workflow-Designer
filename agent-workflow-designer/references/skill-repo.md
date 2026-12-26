@@ -19,7 +19,7 @@ For a skill that depends on changing facts, decide [what to check again at runti
 
 ## Make checks work without the design conversation
 
-Give each skill the routine decisions it can safely make. Identify a failure a novice might overlook and how the skill can prevent or resolve it. Keep the designer's planning process out of everyday runs.
+Give each skill the routine decisions it can safely make. Identify a failure a novice might overlook and how the skill can prevent or resolve it. Define quality in the field's own terms at the step that creates the result. A writer might protect a distinctive voice while checking evidence. An importer might preserve each valid record while isolating broken ones. Choose a test that exposes a convincing mistake. Fit this into the existing skill without adding routine planning or mandatory sections.
 
 Check new and existing skills at the step that produces the result. Specify what to compare it against, how to handle failures and recheck corrections, and when to involve a person. Apply the human handoffs in SKILL.md step 3.
 
@@ -49,7 +49,7 @@ description: "Turn transcripts into meeting notes. Use when asked: Summarize thi
 # <Name>
 
 ## What it does
-<two or three sentences: who it is for, what problem it solves, what good looks like>
+<two or three sentences: who it is for, what problem it solves, what good looks like, one example with its expected result>
 
 ## Ground rules
 <Core limits and reasons. For file-capable agents, include the discussion boundary from SKILL.md ground rule 4 in full.>

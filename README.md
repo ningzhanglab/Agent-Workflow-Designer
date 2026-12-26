@@ -29,7 +29,7 @@ Each new chat fetches the skill again, so you do not update it by hand. Some lin
 
 If you pasted an earlier version of this block, replace it. The older link (`/main/` without `refs/heads`) could return an outdated stored copy in some tools.
 
-If your chat cannot open links, paste [prompt 4](agent-workflow-designer/references/ready-prompts.md#4-general-purpose).
+If your chat cannot open links, paste [the offline prompt](agent-workflow-designer/references/ready-prompts.md#copy-this-block).
 
 ## What it can do
 
@@ -92,12 +92,7 @@ Then just say something like "I have an idea…" or "help me improve this skill"
 
 ## No skill? Use a prompt
 
-For everyday use without links or installation, copy prompt 4. For repository edits, choose a tool with file access. See [ready-prompts.md](agent-workflow-designer/references/ready-prompts.md).
-
-1. Improve a skill or repository
-2. Final check: a complete, finite check instead of asking "check again" over and over
-3. When you only have an idea
-4. General purpose, including cross-project planning, checks and handoffs
+Copy [one self-contained prompt](agent-workflow-designer/references/ready-prompts.md#copy-this-block) and add your request. The same block handles a review, a final check, a rough idea or a general task. The four original links now lead to examples or directions for that block. Use a tool with file access for edits.
 
 ## Structure
 
@@ -112,7 +107,7 @@ agent-workflow-designer/
     skill-repo.md          Skill and repository structure
     research.md            Finding evidence and deciding what to check again
     review.md              Examples, feedback, acceptance criteria and redesign
-    ready-prompts.md       Prompts to copy and paste
+    ready-prompts.md       One offline prompt and task examples
 ```
 
 ## Contributing
