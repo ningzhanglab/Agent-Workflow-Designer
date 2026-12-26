@@ -12,7 +12,7 @@ A workflow breaks a recurring job into fixed steps: what each step does, what it
 | Step | What it does | What it needs | What it hands over | Done when | Who approves |
 |---|---|---|---|---|---|
 
-5. **Mark what the AI does and what people do.** Apply the human handoffs in SKILL.md step 3.
+5. **Mark what the AI does and what people do.** Apply SKILL.md ground rule 5.
 
 ## Checklist
 

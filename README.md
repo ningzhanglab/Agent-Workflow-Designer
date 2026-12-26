@@ -65,13 +65,13 @@ For substantial builds or edits, audits, final checks and readiness questions, l
 - **Trial only** means a limited use works. The reply tells you where to draw the line and what remains uncertain.
 - **Hold** means a required result failed, a critical risk is untested or a safe working path has yet to be shown.
 
-For example, a report workflow tested on sample notes can be tried on more samples. If it mixes two clients' notes, hold it back until that failure is fixed and checked. Reaching the review limit alone never earns a pass.
+For example, a report workflow tested on sample notes can be tried on more samples. If it mixes two clients' notes, hold it back until that failure is fixed and checked. A missing test limits what the agent can claim.
 
 Improvement suggestions use **Must fix**, **Worth doing**, **Later** or **Skip**. These tell you where effort pays off. The verdict tells you whether you can use the current result.
 
 ## How the agent works
 
-It separates the goal from a suggested solution or a test example. When a professional standard, changing fact or unfamiliar field matters, it checks the evidence and explains any important gaps. It can challenge a first draft, try a different approach and check what the recipient actually gets. New ideas can earn a place through demonstrated value even before anything breaks. A simple request stays simple.
+It tries the simplest approach and adds guidance only where needed. Your preferences override defaults while permissions and safety limits stay in force. It separates the goal from a suggested solution or a test example. When a professional standard, changing fact or unfamiliar field matters, it checks the evidence and explains any important gaps. It can challenge a first draft, try a different approach and check what the recipient actually gets. New ideas can earn a place through demonstrated value even before anything breaks. A simple request stays simple.
 
 For example, a faster weekly report can leave you doing the reconciliation. The agent checks who resolves discrepancies and whether the totals can be trusted before calling that a gain. When possible, it tests a reusable solution on a real case that did not shape the design.
 

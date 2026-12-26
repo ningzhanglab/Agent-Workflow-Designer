@@ -15,13 +15,13 @@ What follows fills the gaps in whatever structure the user already has.
 
 A small skill needs only `SKILL.md`. Add pages under `references/` when the main file can no longer hold everything, and link each one from `SKILL.md` so the AI knows when to open it.
 
-For a skill that depends on changing facts, decide [what to check again at runtime](research.md#what-the-resulting-skill-needs). Keep one-time design research out of routine runs.
+For a skill that depends on changing facts, decide [what to check again at runtime](research.md#what-the-resulting-skill-needs). Carry forward verified knowledge, pitfalls, interpretation and worked examples that change the outcome. Keep the research diary out. Identify sources and refresh triggers for facts that can change.
 
 ## Make checks work without the design conversation
 
 Give each skill the routine decisions it can safely make. Identify a failure a novice might overlook and how the skill can prevent or resolve it. Define quality in the field's own terms at the step that creates the result. A writer might protect a distinctive voice while checking evidence. An importer might preserve each valid record while isolating broken ones. Choose a test that exposes a convincing mistake. Fit this into the existing skill without adding routine planning or mandatory sections.
 
-Check new and existing skills at the step that produces the result. Specify what to compare it against, how to handle failures and recheck corrections, and when to involve a person. Apply the human handoffs in SKILL.md step 3.
+Check new and existing skills at the step that produces the result. Specify what to compare it against, how to handle failures and recheck corrections, and when to involve a person. Apply SKILL.md ground rule 5.
 
 Try a fresh input using only the skill and its declared resources. Withhold the design chat, including examples and formats given only there. Check the actual output. A walkthrough can expose a missing dependency. If an independent run is unavailable, mark it unverified.
 
@@ -52,7 +52,7 @@ description: "Turn transcripts into meeting notes. Use when asked: Summarize thi
 <two or three sentences: who it is for, what problem it solves, what good looks like, one example with its expected result>
 
 ## Ground rules
-<Core limits and reasons. For file-capable agents, include the discussion boundary from SKILL.md ground rule 4 in full.>
+<Core limits and reasons. For file editing include the read-only default and scope limits from ground rule 4. Add its Git restrictions only for repository work.>
 
 ## Defaults
 <adjustable preferences: language, length, format, where files go. What the user says wins>

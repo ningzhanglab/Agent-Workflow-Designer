@@ -54,6 +54,17 @@ def check(main, ready):
     if not stop or "benefit demonstrated on real work" not in body or policy not in block:
         raise ValueError("Check adoption guidance in both entry points")
 
+    # Check only the rules intended to be identical, independent of wrapping.
+    for start, end in (
+        ("Pass the read-only default", "only for repository work."),
+        ("For work people will rely on", "state the gap and limit the claim."),
+        ("For recurring work, replay", "repeats completed work."),
+    ):
+        _, found, tail = normalized.partition(start)
+        middle, stop, _ = tail.partition(end)
+        if not found or not stop or block.count(start + middle + end) != 1:
+            raise ValueError(f"Shared instructions differ at {start!r}")
+
     final = main.partition("**Final check.**")[2].partition("### 4.")[0]
     for target in (
         "references/review.md#test-the-criteria",

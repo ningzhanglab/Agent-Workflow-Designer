@@ -8,7 +8,7 @@ Someone should be able to describe a problem in ordinary words, even in a field 
 
 **Keep the purpose stable and the methods open.** Future agents may see a better way than today's maintainers. Challenge the proposed solution, including our own. When tools improve or the same problem returns, ask what you would build today. Try a different approach if it could change the outcome. As models improve, test whether they can do the job with less guidance. Remove redundant procedures while preserving the expertise and safeguards the work depends on.
 
-**Judge the result where it is used.** What important problem did the agent catch? What would a knowledgeable practitioner still correct? Who now does the work? A faster report that leaves the reader reconciling totals fails. When outcomes are equally good, prefer the simpler approach with less ongoing effort. [Match the evidence to the change](#adopting-a-change) before adopting it.
+**Judge the result where it is used.** Passing a checklist alone cannot establish that a result meets the professional standard. What important problem did the agent catch? What would a knowledgeable practitioner still correct? Who now does the work? A faster report that leaves the reader reconciling totals fails. When outcomes are equally good, prefer the simpler approach with less ongoing effort. [Match the evidence to the change](#adopting-a-change) before adopting it.
 
 Changing this vision or weakening a protected boundary requires explicit owner agreement. An improvement idea grants no new authority. Work within the current request.
 

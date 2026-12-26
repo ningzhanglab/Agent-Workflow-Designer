@@ -21,6 +21,7 @@ Exact file diffs live in Git history. Use [records/](records/README.md) only whe
 - README quick start: use the skill by copying a link, in a chat window or in Claude Code ([#1](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/1)).
 
 ### Changed
+- Start with the simplest sound approach. Check missing expertise early, preserve it in reusable instructions and test the next handoff after corrections. See the [comparison](records/2026-12-26-practical-verification.md) and [#20](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/20).
 - Consider proactive improvements demonstrated on real work. Check key decisions across installed and offline use and compare independent outputs. See [the evaluation](records/2026-12-26-independent-tasks.md) and [#19](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/19).
 - Use one offline prompt for four tasks. The existing links still work. Keep the [design vision](AGENTS.md#design-vision) in the maintenance instructions and check what users actually receive. See the [comparison](records/2026-12-26-offline-and-design-review.md) and [#17](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/17).
 - Recommend one approach by default and let reusable skills handle routine choices. Check for overlooked needs, improvements that matter to recipients and similar failures after a fix. See the [regression cases](tests/README.md) and [#13](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/13).
