@@ -49,3 +49,23 @@ A later edit let ideas come from any source while real results decide adoption, 
 A fresh session then reviewed the whole branch with its own skill. It recommended holding the merge and found that the new priority sentence could be read as outranking the human-send and privacy limits, that the user's right to override defaults had been lost and that audits skipped the step that looks for missing needs. Those and four smaller points were corrected. The corrected text has had no behavior test.
 
 **Not run:** a comparison of the final wording with `main`, the offline block after this revision, the other shared scenarios, no skill on this task and use by a person.
+
+## First real use, and a repeat
+
+The maintainer asked for a skill that finds domain names worth holding or fun to own and checks whether they can be registered. Built with this branch, the skill was weaker than one built with no guide. It copied the rules on commits and pull requests into a domain skill, left out traps the agent had met while designing and gave thin naming know-how. The guide had caused two of these: it told agents to include the file boundary in full and to keep design research out of routine runs.
+
+Both instructions were replaced. A designed skill now gets the limits its own task needs and carries what the design work taught. It is also compared with what the agent would build without the guide.
+
+The same two requests were then built four times in fresh sessions, twice with the guide and twice without. All four lookup scripts checked the same eight domains, chosen for known traps:
+
+| | Guide, 2 runs | No guide, 2 runs |
+|---|---|---|
+| Six registered names reported as registered | both | both |
+| Unregistered name with a high premium price | both flagged it as premium | both said unregistered and left the price to a later manual step |
+| Trademark lookup in the script | both, exact US names only | neither |
+| Traps found while designing, written into the skill | both | one or two examples each |
+| Example to retest after a change | both | neither |
+| Git rules in the domain skill | neither | neither |
+| Build time | 18 to 19 minutes | 11 to 13 minutes |
+
+**What this shows.** On this task the corrected guide produced the more reliable skill in both runs. The skills without it were shorter and had comparable naming advice. No blind judge or person has compared the names they suggest. The task also shaped the fix, so it cannot prove a general gain. Neither guided run made the comparison with an unguided version, because it could not start a separate session. One said so.

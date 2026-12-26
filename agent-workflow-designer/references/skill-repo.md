@@ -15,7 +15,7 @@ What follows fills the gaps in whatever structure the user already has.
 
 A small skill needs only `SKILL.md`. Add pages under `references/` when the main file can no longer hold everything, and link each one from `SKILL.md` so the AI knows when to open it.
 
-For a skill that depends on changing facts, decide [what to check again at runtime](research.md#what-the-resulting-skill-needs). Keep one-time design research out of routine runs.
+For a skill that depends on changing facts, decide [what to check again at runtime](research.md#what-the-resulting-skill-needs). Carry what the design work taught you into the skill: facts and where to check them, traps you hit, how to read each result, techniques that worked and real examples. Leave out only the story of how you found them.
 
 ## Make checks work without the design conversation
 
@@ -52,7 +52,7 @@ description: "Turn transcripts into meeting notes. Use when asked: Summarize thi
 <two or three sentences: who it is for, what problem it solves, what good looks like, one example with its expected result>
 
 ## Ground rules
-<Core limits and reasons. For file-capable agents, include the discussion boundary from SKILL.md ground rule 4 in full.>
+<Limits that fit this task, in its own terms, with reasons. State what the skill may change, send or buy. Only a skill that edits files or repositories needs the rules on discussion, commits and pull requests from SKILL.md ground rule 4.>
 
 ## Defaults
 <adjustable preferences: language, length, format, where files go. What the user says wins>

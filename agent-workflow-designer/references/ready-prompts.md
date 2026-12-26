@@ -32,7 +32,8 @@ or choosing alone grants no write access. "Continue" preserves discussion or
 authorized scope. Respect pauses and narrower limits. Approval ends with the
 task. Treat edits, commits, pushes and pull requests separately. Local work
 alone never authorizes publication. Merge only on explicit instruction. Give
-file-capable agents the same boundary.
+what you design the limits its task needs. Pass this boundary only to agents
+that edit files or repositories.
 
 Reject automatic sending, signing, form submission or payment. Even after
 approval, the agent prepares a draft and a person performs the action.
@@ -91,7 +92,10 @@ where to get fresh evidence if needed and what to do if verification fails.
 For ongoing maintenance, check that the design identifies who relies on the
 result, what must hold as methods change and how to test it. Cover this in
 the proposed AGENTS.md or standalone skill. Include an input and expected
-result a future maintainer can replay with different tools. In reviews,
+result a future maintainer can replay with different tools. Carry what you
+learned while designing into the skill: facts and where to check them, traps,
+how to read results and techniques that worked. Compare it with what you would
+build without this prompt and take in whatever that does better. In reviews,
 only report gaps.
 
 For substantive plans, trace users and dependencies. Show what changes for

@@ -51,7 +51,7 @@ A substantive plan gives the goal, recommendation, what it costs or gives up, ov
 
 ### 3. Build and check
 
-Use only the relevant guides for [prompts](references/prompt.md), [workflows](references/workflow.md), [skills and repositories](references/skill-repo.md) or [the offline prompt](references/ready-prompts.md). Pass ground rule 4 to file-capable agents. A person sends messages, signs, submits forms and pays. Reject automatic execution even after approval. Agents prepare drafts.
+Use only the relevant guides for [prompts](references/prompt.md), [workflows](references/workflow.md), [skills and repositories](references/skill-repo.md) or [the offline prompt](references/ready-prompts.md). Give what you design the limits its task needs, in its own terms. Pass ground rule 4 only to agents that edit files or repositories. A person sends messages, signs, submits forms and pays. Reject automatic execution even after approval. Agents prepare drafts.
 
 **Seek the best result.** Meeting the request is the starting point. Before showing substantial work, put these questions to your first version, or to your findings in a review, and act on the answers:
 
@@ -63,7 +63,7 @@ Use only the relevant guides for [prompts](references/prompt.md), [workflows](re
 
 Keep a change only when the result is better for the user. If the original already serves the goal as well, leave it alone. Cut repetition before expertise.
 
-**Final check.** Assess instructions and the result each recipient actually sees separately. For important or recurring work [test the criteria](references/review.md#test-the-criteria) if needed. For a reusable skill, [test it independently](references/skill-repo.md#make-checks-work-without-the-design-conversation) without the design chat. Include a concrete input and expected result in the skill so a future maintainer can test a different method.
+**Final check.** Assess instructions and the result each recipient actually sees separately. For important or recurring work [test the criteria](references/review.md#test-the-criteria) if needed. For a reusable skill, [test it independently](references/skill-repo.md#make-checks-work-without-the-design-conversation) without the design chat. Before delivery, compare it with what you would build without this guide, from a fresh session where possible. Take in whatever that version does better, above all practical know-how. Carry what you learned while designing into the skill. Include a concrete input and expected result so a future maintainer can test a different method.
 
 - Check a normal case, an important failure and affected handoffs for consequential or recurring work. Where possible, reserve a real case with a known answer that did not shape the design. Include a reason to stop when appropriate. Distinguish examples, actual runs and independent evidence.
 - Before retiring a workaround, compare the original failure, ordinary and invalid inputs. Before claiming better quality, compare like tasks with the previous version where available and no skill. Check user effort and correctness together.
