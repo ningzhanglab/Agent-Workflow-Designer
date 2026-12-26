@@ -69,3 +69,24 @@ The same two requests were then built four times in fresh sessions, twice with t
 | Build time | 18 to 19 minutes | 11 to 13 minutes |
 
 **What this shows.** On this task the corrected guide produced the more reliable skill in both runs. The skills without it were shorter and had comparable naming advice. No blind judge or person has compared the names they suggest. The task also shaped the fix, so it cannot prove a general gain. Neither guided run made the comparison with an unguided version, because it could not start a separate session. One said so.
+
+## Two more tasks and a change of method
+
+**Removing the AI tone from Chinese text.** The maintainer ran this in another session, with one build each. Two AI judges slightly preferred the skill built without the guide on three of six texts, one preferred the guided skill on one and the rest were ties. The guided skill was delivered without the independent test the guide asks for. The control agent knew it was a control.
+
+**Scaling recipes.** Three ways of building the skill, two builds each. Each skill then answered the same five questions. Two graders without labels used a key written before any build. The last row answered with no skill at all, once.
+
+| Built with | Average of 25 | Trials really run while building |
+|---|---:|---|
+| This branch at a074805 | 22.75 | 0 of 2 |
+| A 355-word test version | 22.75 | 2 of 2 |
+| No guide | 22.75 | 0 of 2 |
+| No skill, plain request | 24.25 | not applicable |
+
+Both graders also ranked the two skills built with the long guide last for a busy cook, because the answers were long.
+
+**What this shows.** On small tasks the AI already does well, the guide added nothing, and nobody told the user that no skill was needed. The long guide asked for trials and a comparison but did not get them. The short version did, and it also required the agent to say what it had skipped.
+
+**What it does not show.** These tasks are too easy to judge the guides on complex repositories, work between people, unfamiliar fields or long conversations. The guides therefore stay. All sessions could see this repository's maintenance rules and were told to ignore them.
+
+**Change.** The main page is now shorter. It starts with a direct attempt, opens a guide only for a gap and lists three things that must exist before important work is called finished. The five improvement questions are gone as a list. This version has not been tested.

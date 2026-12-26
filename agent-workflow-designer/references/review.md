@@ -66,7 +66,7 @@ For example, if a missing field breaks an import, try a field of the wrong type 
 
 ## What to deliver
 
-Use SKILL.md step 1 to distinguish a factual question from an audit. For an audit alone, give the step 4 readiness verdict, the main reason and all findings with evidence, effects and suggested fixes. Report coverage limits and stop.
+Answer a factual question directly instead of turning it into an audit. For an audit alone, give the step 4 readiness verdict, the main reason and all findings with evidence, effects and suggested fixes. Report coverage limits and stop.
 
 For small edits as defined in Defaults, give the fixed version first and briefly explain what changed. For big reviews use the items below to prepare the plan and delivery. Keep details in the files when editing. Surface decisions and material risks unless the user requests the full review.
 
@@ -74,7 +74,7 @@ For small edits as defined in Defaults, give the fixed version first and briefly
 2. **Problem table**: problem | evidence | effect | suggestion. Order by impact as in Defaults.
 3. **Improvements**, only if any are worth the user's attention: changes worth making even though nothing is broken, such as a better structure, faster or cheaper runs, or what a well-made comparable project does (only ones you have checked). For each: the expected gain, the cost, and whether real use has shown the need; an improvement no one has needed yet is labelled as such. Describe each by what the user gets (better results, less work), not by how it works. How many: see Defaults.
 4. **Redesign options**: recommend whichever serves the goal best, a "light fix" (fix the problems) or a "rebuild" (change the structure). Explain the gain and the cost of switching. Say which improvements each includes.
-5. **The revised version**: follow the approval decision in SKILL.md step 2. When there are many changes, include a summary of what was removed, merged, moved and added.
+5. **The revised version**: follow the approval rule in SKILL.md Defaults. When there are many changes, include a summary of what was removed, merged, moved and added.
 6. **Evidence**: report the real-task checks from SKILL.md step 3, any gaps and what would change the verdict.
 
 ## Take care

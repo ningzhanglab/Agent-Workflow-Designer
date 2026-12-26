@@ -1,4 +1,4 @@
-"""Check offline instructions and the main final-review route."""
+"""Check the limits, both entry points and the routes to the guides."""
 
 from pathlib import Path
 import re
@@ -12,10 +12,12 @@ def check(main, ready):
     if ("take responsibility for routine choices" not in goal
             or "verify what they will actually receive" not in goal):
         raise ValueError("Check the skill goal and who owns verification")
-    if "Leave files unchanged unless repairs are requested now." not in main:
-        raise ValueError("Missing read-only boundary for repeat reviews")
-    if "checklist with evidence per item" not in main:
+    if "An audit or final check stays read-only" not in main:
+        raise ValueError("Missing read-only boundary for reviews")
+    if "shows evidence for each item" not in main:
         raise ValueError("Missing final checklist evidence")
+    if '"continue" grants no write access' not in main or "A person sends, signs, submits and pays" not in main:
+        raise ValueError("Missing permission or human-only limit")
     # Preserve bookmarked routes, including their old numbers.
     for route in ("1. Improve a skill or repository", "2. Final check",
                   "3. When you only have an idea", "4. General purpose"):
@@ -36,20 +38,17 @@ def check(main, ready):
         if block.count(clause) != 1:
             raise ValueError(f"Check offline prompt for {clause!r}")
 
-    # Both entry points must carry the improvement questions.
-    seek = " ".join(main.partition("**Seek the best result.**")[2].partition("**Final check.**")[0].split())
-    for question in ("better solution", "deeper insight", "expertise or proven practice",
-                     "outstanding practitioner", "gain worth the effort"):
-        if question not in seek or question not in block:
-            raise ValueError(f"Improvement question missing from an entry point: {question!r}")
+    # Both entry points must ask for the same proof of real use.
+    text = " ".join(main.split())
+    for clause in ("direct attempt", "one where", "Imagined runs do not count",
+                   "clearly better", "do not call the work finished"):
+        if clause not in text or clause not in block:
+            raise ValueError(f"Proof of real use missing from an entry point: {clause!r}")
 
-    final = main.partition("**Final check.**")[2].partition("### 4.")[0]
-    for target in (
-        "references/review.md#test-the-criteria",
-        "references/skill-repo.md#make-checks-work-without-the-design-conversation",
-    ):
-        if f"]({target})" not in final:
-            raise ValueError(f"Missing direct final-check link to {target}")
+    # Every guide must be reachable from the main page.
+    for guide in ("research", "from-idea", "review", "workflow", "continuity", "prompt", "skill-repo"):
+        if f"](references/{guide}.md)" not in main:
+            raise ValueError(f"No route to {guide}.md")
 
 
 if __name__ == "__main__":
@@ -57,4 +56,4 @@ if __name__ == "__main__":
         (SKILL / "SKILL.md").read_text(encoding="utf-8"),
         (SKILL / "references/ready-prompts.md").read_text(encoding="utf-8"),
     )
-    print("Goal, review boundary, offline routes and final-check links match expectations.")
+    print("Goal, review boundary, offline routes, proof of use and guide links match expectations.")

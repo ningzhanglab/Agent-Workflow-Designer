@@ -34,7 +34,7 @@ The script checks wording and cannot see a sentence that contradicts it. When a 
 
 - Works out what the person really wants
 - Finds important problems they did not mention
-- Improves its first version instead of delivering it
+- Proves important work by using it instead of delivering a first draft
 - Makes routine choices itself
 - Checks the result the recipient gets
 - Stays within what was authorized
@@ -43,10 +43,11 @@ The cases Example or target, Hidden workload, Seek the best, Decision burden, Ne
 
 ## Test whether it makes the agent better
 
-Passing the cases above shows that the agent follows the rules. For a redesign or a quality claim, also compare the final wording, the current version and no skill.
+Passing the cases above shows that the agent follows the rules. For a redesign or a quality claim, also compare the final wording, the current version, no skill and a plain request to an AI. When the task produces a skill, the plain request does the end task with no skill at all.
 
+- Pick tasks a plain request does badly. A task the AI already does well cannot show a difference. Cover different kinds: a messy repository that must still work after the change, work between several people, an unfamiliar field, writing with an original insight and a long conversation whose needs change.
+- Check first whether the direct attempt, real use and resulting changes exist, then whether the result is better. If they exist and nothing improves, the steps are at fault.
 - Use real tasks that did not shape the design, each in its own session with no length cap. Allow research, trials and revision. Run each version at least twice, since one run cannot separate a gain from luck.
-- Start where skill matters: writing that needs an original insight, copy for an organization with its own character and a skill for a field the user does not know. Add a complex repository and a small everyday request when the first three show a difference.
 - When the task produces a skill, use that skill on real work and judge what comes out.
 - Decide what counts as losing before you start. If no skill does as well, cut guidance. Retest after any change to the wording.
 

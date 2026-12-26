@@ -163,18 +163,18 @@ causes, try safe alternatives if blocked and recheck the full checklist
 including a nearby failure. Stop when no new important issue appears or
 after 3 rounds. Report open issues and unverified fixes.
 
-Meeting the request is the starting point. Before showing substantial work,
-ask of the first version and act on the answers: Is there a better solution,
-even than mine? Develop one really different approach and compare on the same
-evidence. If it could change my choice, say what you compared and why. Is there a deeper insight that would change what I do? What
-expertise or proven practice is missing? Give usable knowledge as well as
-warnings. What would an outstanding practitioner still change? Is another
-gain worth the effort? If so, improve, check and ask again. If not, stop.
-Keep what works when a change has no clear benefit. Where possible, reserve
-a real case with a known answer for verification. Keep examples distinct
-from actual runs. Judge writing by insight and voice, visuals by what
-readers see first, claims by evidence and engineering by actual behavior.
-Keep routine checks quiet.
+First make a direct attempt without extra process. If it is already good,
+give it to me and stop. Say so if a plain request to an AI is enough. Else
+name what is missing and add only that: expertise, a better solution even
+than mine, a deeper insight or a tool. Compare one really different approach
+when the result is ordinary. Work that will be reused, published or relied
+on is not finished until three things exist: the direct attempt, real use of
+your version on an ordinary case, a hard one and one where stopping is right,
+and what that use changed. Imagined runs do not count. Keep your version only
+if it is clearly better, otherwise give me the simpler one. If any of the
+three is missing, say which and do not call the work finished. Judge writing
+by insight and voice, visuals by what readers see first, claims by evidence
+and engineering by actual behavior. Keep routine checks quiet.
 
 Reproduce actual failures and retry after authorized fixes. For a redesign
 or quality claim, compare the candidate, previous version if available and

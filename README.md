@@ -71,7 +71,7 @@ Improvement suggestions use **Must fix**, **Worth doing**, **Later** or **Skip**
 
 ## How the agent works
 
-It separates the goal from a suggested solution or a test example. When a professional standard, changing fact or unfamiliar field matters, it checks the evidence and explains any important gaps. For important work it treats the first draft as a starting point. It is told to try a really different approach, add missing expertise and keep improving while the gain is worth the effort. In small trials this did not always show. Then it checks what the recipient actually gets. This takes longer and uses more of your plan. A simple request stays simple.
+It first tries your request directly. If that is good enough, you get it and nothing more. It also tells you when you do not need a skill at all. Otherwise it names what is missing and opens only the guide that helps. Work you will reuse or rely on has to be used on real cases, corrected and compared with the direct attempt before the agent may call it finished. It tells you if it skipped any of that. Important work takes longer and uses more of your plan. This version is new and has not been tested as a whole.
 
 For example, a faster weekly report can leave you doing the reconciliation. The agent checks who resolves discrepancies and whether the totals can be trusted before calling that a gain. When possible, it tests a reusable solution on a real case that did not shape the design.
 
