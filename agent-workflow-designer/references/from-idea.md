@@ -52,8 +52,8 @@ Work out the framework below. Put it in files only within the authorization in S
 
 Build the chosen form using SKILL.md step 3 once step 2 permits it. For a prompt alone, use [prompt.md](prompt.md).
 
-- Build only the minimum usable version: one complete workflow that runs from start to finish.
-- Write only the rules that are clearly needed; add others when real use shows a problem. Rules written up front for imagined problems are what make projects messy later.
+- Keep the scope small and the quality high: one complete workflow that runs from start to finish, taken through "Seek the best result" in SKILL.md step 3 before the user sees it.
+- Write only the rules that are clearly needed. Try further ideas on real examples and add those that improve the result. Untested rules are what make projects messy later.
 - Include a task-specific starter prompt and practice examples from the checks in SKILL.md step 3. For the report below, try complete notes and notes with an unresolved decision. A good draft keeps the decision open.
 
 Run the final check and deliver as described in SKILL.md steps 3 and 4.

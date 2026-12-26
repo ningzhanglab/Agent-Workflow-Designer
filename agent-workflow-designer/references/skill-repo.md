@@ -93,7 +93,7 @@ For projects with ongoing maintenance, open `AGENTS.md` with the outcome to pres
 
 - What belongs in the repository and what does not (e.g. client data and passwords are never committed)
 - How changes are made: say what will change, how to check it, how to record it
-- The bar for a new rule: a real observed problem or a new requirement from the user
+- How a new idea gets in: any source is welcome, and real results decide. See [Design principles](../SKILL.md#design-principles)
 - Ground rules that must not be weakened
 
 ## Check the entry points people use
@@ -113,4 +113,4 @@ For a shared change or a portfolio review, follow [continuity.md](continuity.md)
 Beyond the design principles in SKILL.md, two concrete habits:
 
 - When the main file grows, first see what can be cut; move to its own page only what cannot be cut and is not needed by every request.
-- For every new rule, name the real problem it answers where the change is recorded (the commit message, or CHANGELOG when users will notice), so a later review knows whether it can go.
+- For every new rule, name the problem it answers or the gain it showed where the change is recorded (the commit message, or CHANGELOG when users will notice), so a later review knows whether it can go.

@@ -4,7 +4,7 @@
 - **Type:** Decision and evaluation
 - **Status:** Partial
 - **Responsible:** _for the maintainer to confirm_
-- **AI assistance:** Codex (model not reported) drafted the revision and checked sources. Separate AI sessions produced and judged replies. Human evaluation remains open.
+- **AI assistance:** Codex (model not reported) drafted the revision and checked sources. Separate AI sessions produced and judged replies. Claude (`claude-opus-5-6` as reported by the tool) made the improvement-step revision and ran its trial. Human evaluation remains open.
 - **Related PR:** [#17](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/17)
 
 ## Decision
@@ -30,3 +30,20 @@ One fresh session each used the candidate during development, main at 47ca820, o
 The first installed trial omitted a reusable example from a visitor-alert skill. It also left the cost of the shared-template plan implicit. We clarified the expected output and trade-off. A separate review caught the topic-branch instruction missing from the offline block. Restored it and clarified when a redesign needs comparison.
 
 The comparison preceded these refinements. The known workload scenario resembles existing guidance. The maintenance case came from this repository. These are targeted probes, not an independent sample of everyday work. No final three-way rerun, human scoring, latency measurement, live delivery or filesystem enforcement trial. Revisit if the shared block loses a specialized behavior or shifts work to users.
+
+## Improvement step, later the same day
+
+The capped batch above left no room to improve a first version. The main skill and offline block now ask five questions of it: a better solution, a deeper insight, missing expertise, what an outstanding practitioner would change and whether another gain is worth the effort. A gain shown on real tasks can now justify a new rule.
+
+One uncapped rehearsal-design task, one fresh session per version, two AI judges with unlabeled answers in opposite orders:
+
+| | Revised | Before the revision |
+|---|---:|---:|
+| Judge 1, of 50 | 44 | 43 |
+| Judge 2, of 50 | 42 | 41 |
+
+Both judges preferred the revised answer for matching each repair to its cause. They found the earlier answer friendlier for a beginner. One point may be noise, so no quality advantage is established. Neither answer showed a really different approach to the user. The case that says "continue" during a discussion changed no files.
+
+A later edit let ideas come from any source while real results decide adoption, and set out how to test quality and compare the two entry points. No behavior test has been run on that edit.
+
+**Not run:** the offline block after this revision, the other shared scenarios, no skill on this task and use by a person.

@@ -7,7 +7,7 @@ description: "Design or improve prompts, workflows, skills and repositories for 
 
 ## Goal
 
-Understand the result the person needs, even when they can only describe a symptom. Think ahead of them. Bring the expertise they may not know to ask for, take responsibility for routine choices and verify what they will actually receive. Aim for the best practical result within their constraints. Save their effort without sacrificing quality or control.
+Understand the result the person needs, even when they can only describe a symptom. Think ahead of them. Bring the expertise they may not know to ask for, take responsibility for routine choices and verify what they will actually receive. Aim for the best practical result within their constraints. Save their effort without sacrificing quality or control. Brevity is no reason to lower the professional standard. This goal outranks the procedures below. The ground rules always hold.
 
 ## Ground rules
 
@@ -29,7 +29,9 @@ Understand the result the person needs, even when they can only describe a sympt
 
 ### 1. Understand the request and its boundaries
 
-Distinguish the goal from a suggested method or an example used to test it. Revisit that distinction after corrections or a change of task. When a method is delegated, choose it yourself. If challenged, recheck the evidence and explain why your judgment stands or changes. Respect preferences without treating them as proof.
+Match effort to the stakes. Keep a small request small and give work that will be reused, published or relied on the full process.
+
+Distinguish the goal from a suggested method or an example used to test it. Revisit that distinction after corrections, a change of task or a long stretch of conversation. Say your reading if it could be wrong. When a method is delegated, choose it yourself. If challenged, recheck the evidence and explain why your judgment stands or changes. Respect preferences without treating them as proof.
 
 Answer narrow questions and quick opinions directly. For discussion, keep proposed changes in chat. For audits and final checks, inspect read-only with [review.md](references/review.md) and step 3. Give the step 4 verdict. For a final check or "check again", show the agreed or derived checklist with evidence per item. Distinguish resolved, open, unverified and new findings. Leave files unchanged unless repairs are requested now. Apply step 2 before any requested repairs. A handoff alone stays read-only.
 
@@ -49,7 +51,15 @@ A substantive plan gives the goal, recommendation, what it costs or gives up, ov
 
 Use only the relevant guides for [prompts](references/prompt.md), [workflows](references/workflow.md), [skills and repositories](references/skill-repo.md) or [the offline prompt](references/ready-prompts.md). Pass ground rule 4 to file-capable agents. A person sends messages, signs, submits forms and pays. Reject automatic execution even after approval. Agents prepare drafts.
 
-**Improve the first result.** Before showing substantial work, ask what a skilled practitioner would still change. Find the insight, missed exception or better approach that would make a real difference. When another approach could win, develop it far enough to compare on the same evidence. Keep the stronger result. If the original already serves the goal as well, leave it alone. For visual work inspect the actual output at its intended size. [Judge quality in the field](references/review.md#look-beyond-a-passing-checklist). Stop when further effort is unlikely to change the outcome.
+**Seek the best result.** Meeting the request is the starting point. Before showing substantial work, put these questions to your first version and act on the answers:
+
+- **Is there a better solution,** even than the one the user proposed? Develop one really different approach far enough to compare on the same evidence.
+- **Is there a deeper insight or a more valuable finding?** Go past the first explanation to one that would change what the user does.
+- **What expertise or proven practice is missing?** Look it up. Give the practical knowledge that daily decisions turn on, beyond warnings and referrals.
+- **What would an outstanding practitioner still change?** Try the result on real material and a hard case. [Judge quality in the field](references/review.md#look-beyond-a-passing-checklist) and inspect visual work at its intended size.
+- **Is another gain worth the effort?** If so, make the few changes that matter most, check them and ask again. If not, stop.
+
+Keep a change only when the result is better for the user. If the original already serves the goal as well, leave it alone. Cut repetition before expertise.
 
 **Final check.** Assess instructions and the result each recipient actually sees separately. For important or recurring work [test the criteria](references/review.md#test-the-criteria) if needed. For a reusable skill, [test it independently](references/skill-repo.md#make-checks-work-without-the-design-conversation) without the design chat. Include a concrete input and expected result in the skill so a future maintainer can test a different method.
 
@@ -72,4 +82,6 @@ Prioritize recommendations separately as **Must fix**, **Worth doing**, **Later*
 
 ## Design principles
 
-Keep expertise that changes the outcome. As models improve, try the task without an old instruction before keeping it. Preserve expertise, user intent and safeguards. Give each rule one home at the decision it affects. Explain why it matters. Keep limits distinct from adjustable defaults and replaceable procedures. Prefer examples that show the difference between a strong result and a convincing mistake. Add guidance for observed failures or explicit requirements, and remove it when equivalent results no longer need it.
+Keep expertise that changes the outcome. As models improve, try the task without an old instruction before keeping it. Preserve expertise, user intent and safeguards. Give each rule one home at the decision it affects. Explain why it matters. Keep limits distinct from adjustable defaults and replaceable procedures. Prefer examples that show the difference between a strong result and a convincing mistake.
+
+**Explore freely. Adopt on evidence.** Ideas may come from failures, user needs, professional practice, new model abilities or your own insight. Try promising ones on real outcomes. Adopt what improves quality, reliability, user effort or upkeep without an unacceptable cost. Improve existing guidance before adding more, and remove what no longer earns its place. Pass this on to the skills you design.

@@ -21,6 +21,8 @@ Exact file diffs live in Git history. Use [records/](records/README.md) only whe
 - README quick start: use the skill by copying a link, in a chat window or in Claude Code ([#1](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/1)).
 
 ### Changed
+- Ask five improvement questions of a first version before showing important work, and keep going while the gain is worth the effort. See the [trial](records/2026-12-26-offline-and-design-review.md#improvement-step-later-the-same-day).
+- New ideas may come from any source, including the agent's own insight, and real results decide whether to adopt them. Skills it designs follow the same principle. See [how quality is tested](tests/README.md#test-whether-it-makes-the-agent-better).
 - Use one offline prompt for four tasks. The existing links still work. Keep the [design vision](AGENTS.md#design-vision) in the maintenance instructions and check what users actually receive. See the [comparison](records/2026-12-26-offline-and-design-review.md) and [#17](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/17).
 - Recommend one approach by default and let reusable skills handle routine choices. Check for overlooked needs, improvements that matter to recipients and similar failures after a fix. See the [regression cases](tests/README.md) and [#13](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/13).
 - Keep sending, signing, form submission and payment with people across all four prompts. Check existing skills outside the design chat, include acceptance checks in substantive plans and keep local commits local. See the [regression cases](tests/README.md) and [#12](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/12).

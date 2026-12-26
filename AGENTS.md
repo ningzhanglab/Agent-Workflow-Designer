@@ -8,7 +8,7 @@ Someone should be able to describe a problem in ordinary words, even in a field 
 
 **Keep the purpose stable and the methods open.** Future agents may see a better way than today's maintainers. Challenge the proposed solution, including our own. When tools improve or the same problem returns, ask what you would build today. Try a different approach if it could change the outcome. As models improve, test whether they can do the job with less guidance. Remove redundant procedures while preserving the expertise and safeguards the work depends on.
 
-**Judge the result where it is used.** What important problem did the agent catch? What would a knowledgeable practitioner still correct? Who now does the work? A faster report that leaves the reader reconciling totals fails. When outcomes are equally good, prefer the simpler approach with less ongoing effort. [Match the evidence to the change](#adopting-a-change) before adopting it.
+**Judge the result where it is used.** The skill should make the agent more capable, not merely more compliant. A version that passes every check but produces ordinary work has failed. What important problem did the agent catch? What would a knowledgeable practitioner still correct? Who now does the work? A faster report that leaves the reader reconciling totals fails. When outcomes are equally good, prefer the simpler approach with less ongoing effort. [Match the evidence to the change](#adopting-a-change) before adopting it.
 
 Changing this vision or weakening a protected boundary requires explicit owner agreement. An improvement idea grants no new authority. Work within the current request.
 
@@ -35,18 +35,19 @@ Apply [the skill's file permission rule](agent-workflow-designer/SKILL.md#ground
 The skill is the folder `agent-workflow-designer/`. Users install it by zipping or copying that folder; there is no build step.
 
 - **Public and generic.** The repository is public and in English. No personal, client, company or private-repository information goes into any tracked file; examples use generic scenarios.
-- **The skill follows its own principles.** Changes must respect the design principles in `agent-workflow-designer/SKILL.md`, in particular: a new rule needs a real observed problem or a maintainer's request; each rule and setting lives in one place.
+- **The skill follows its own principles.** Changes must respect the design principles in `agent-workflow-designer/SKILL.md`, in particular: explore freely and [adopt on evidence](#adopting-a-change); each rule and setting lives in one place.
 - **Settings live only in the Defaults section of `SKILL.md`.** Other pages refer to Defaults instead of restating numbers or preferences. This includes the main-file length guidance, which applies to this skill's own `SKILL.md`.
 - **One offline prompt.** [The copyable block](agent-workflow-designer/references/ready-prompts.md#copy-this-block) must work without links or installed guides. Sync affected behavior with the skill in the same change. Keep task examples short and preserve existing section links.
 - **Keep the README current.** Update affected instructions, examples and file descriptions in the same change. Verify the route a new user would follow.
 - **Checks before committing a skill change:** no non-English text in the skill or README, no private names or details, every relative link resolves. Report them as Pass, Fail or Not run.
+- **Reread what you changed.** Before committing, read the changes for any sentence that contradicts the goal or the ground rules. The script cannot see this.
 - **Shared behavior changes:** run the [entry point checks](tests/README.md) for the affected paths. Report behavioral results separately from wording checks.
 
 ## Adopting a change
 
 For a wording correction, check the affected text and links. For a behavior change, replay the failure and protect a working case. For a redesign or a quality claim, compare the candidate, current version and no skill on the same real task with comparable tools. Record the actual outcome and limitations in [records](records/).
 
-Judge the benefit the change claims. Preserve accuracy, safeguards and user control. A simpler approach can earn adoption through lower upkeep at equivalent quality. If a meaningful trade-off remains, recommend a choice to the owner. If the evidence is inconclusive, say so and avoid adding complexity.
+Judge the benefit the change claims. Preserve accuracy, safeguards and user control. A simpler approach can earn adoption through lower upkeep at equivalent quality. If a meaningful trade-off remains, recommend a choice to the owner. If the evidence is inconclusive, say so and avoid adding complexity. If no skill does as well, cut guidance instead of adding more. Follow [how to test quality](tests/README.md#test-whether-it-makes-the-agent-better).
 
 ## Development workflow
 

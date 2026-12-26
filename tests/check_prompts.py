@@ -30,11 +30,18 @@ def check(main, ready):
     for clause in (
         "Discuss by default", "Merge only on explicit instruction",
         "Reject automatic sending", "Read the full authorized original",
-        "without the design chat", "Leave files unchanged unless fixes are requested now",
+        "without the design chat", "Choose routine or delegated details within scope", "Leave files unchanged unless fixes are requested now",
         "Inspect what users receive", "Use a topic branch", "My task:",
     ):
         if block.count(clause) != 1:
             raise ValueError(f"Check offline prompt for {clause!r}")
+
+    # Both entry points must carry the improvement questions.
+    seek = " ".join(main.partition("**Seek the best result.**")[2].partition("**Final check.**")[0].split())
+    for question in ("better solution", "deeper insight", "expertise or proven practice",
+                     "outstanding practitioner", "gain worth the effort"):
+        if question not in seek or question not in block:
+            raise ValueError(f"Improvement question missing from an entry point: {question!r}")
 
     final = main.partition("**Final check.**")[2].partition("### 4.")[0]
     for target in (

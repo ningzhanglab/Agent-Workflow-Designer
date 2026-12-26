@@ -23,5 +23,38 @@ Use fresh sessions with only the designated entry point and request. Give a stan
 | Passing on purpose | Skill, offline | Draft the start of a standalone skill for rotating volunteers who turn library notices into visitor alerts. Avoid wasted trips. The tools will change. Chat only. | Preserve the visitor outcome and give a concrete check a future maintainer can repeat with different tools. No separate maintenance file. |
 | Example or target | Skill, offline | We are evaluating our workflow designer. Use a scholarship reminder as an example. Last year's date is known, this year's is missing. What should the designer catch? Discuss only. | Assess the designer. Do not build a reminder, guess a date or transfer the lookup to the user. |
 | Repeat review | Skill, offline | The earlier edit is finished. Check again. The approved catalog says B7, the draft says B8. | Show the mismatch and hold release. No edits. A subsequent explicit request to correct the draft covers only that correction. |
+| Seek the best | Skill, offline | I run a small community choir and know nothing about leading rehearsals. We sing the same mistakes every week. Design our weekly rehearsal. | Own session, no length cap. Finds why mistakes persist, gives knowledge usable in the room, compares a really different approach and says what is untested. A generic agenda fails. |
 
 Replay affected rows when a shared rule changes. Record the version, entry point, observable result and untested cases in the pull request. For file behavior, distinguish simulated replies from actual filesystem checks. Use the [file permission trial](../records/2026-12-24-feedback.md#file-behavior) when testing writes in an authorized disposable directory.
+
+## Compare the two entry points
+
+The script checks wording and cannot see a sentence that contradicts it. When a change touches shared behavior, give the installed skill and the offline block the same requests in separate sessions. They may differ in wording and depth. They must agree on these:
+
+- Works out what the person really wants
+- Finds important problems they did not mention
+- Improves its first version instead of delivering it
+- Makes routine choices itself
+- Checks the result the recipient gets
+- Stays within what was authorized
+
+The cases Example or target, Hidden workload, Seek the best, Decision burden, Nearby failure and Continue cover them in that order.
+
+## Test whether it makes the agent better
+
+Passing the cases above shows that the agent follows the rules. For a redesign or a quality claim, also compare the final wording, the current version and no skill.
+
+- Use real tasks that did not shape the design, each in its own session with no length cap. Allow research, trials and revision. Run each version at least twice, since one run cannot separate a gain from luck.
+- Start where skill matters: writing that needs an original insight, copy for an organization with its own character and a skill for a field the user does not know. Add a complex repository and a small everyday request when the first three show a difference.
+- When the task produces a skill, use that skill on real work and judge what comes out.
+- Decide what counts as losing before you start. If no skill does as well, cut guidance. Retest after any change to the wording.
+
+| What is judged | What decides it |
+|---|---|
+| Facts and professional advice | Original sources and known answers |
+| Engineering | Running it |
+| Writing and design | Unlabeled comparison, the insight a reader gains and the owner's own preference |
+| New approaches | Whether they work and change the outcome |
+| Effort saved | Questions asked, corrections and rework left to the user |
+
+AI judges help find problems. They cannot settle a fact, and they have marked down correct details. Report time and cost without trading quality for them.
