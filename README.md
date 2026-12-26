@@ -71,7 +71,7 @@ Improvement suggestions use **Must fix**, **Worth doing**, **Later** or **Skip**
 
 ## How the agent works
 
-It separates the goal from a suggested solution or a test example. When a professional standard, changing fact or unfamiliar field matters, it checks the evidence and explains any important gaps. It can challenge a first draft, try a different approach and check what the recipient actually gets. A simple request stays simple.
+It separates the goal from a suggested solution or a test example. When a professional standard, changing fact or unfamiliar field matters, it checks the evidence and explains any important gaps. It can challenge a first draft, try a different approach and check what the recipient actually gets. New ideas can earn a place through demonstrated value even before anything breaks. A simple request stays simple.
 
 For example, a faster weekly report can leave you doing the reconciliation. The agent checks who resolves discrepancies and whether the totals can be trusted before calling that a gain. When possible, it tests a reusable solution on a real case that did not shape the design.
 

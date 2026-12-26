@@ -1,6 +1,14 @@
 # Entry point regression checks
 
-Run `python3 tests/check_prompts.py` from the repository root with Python 3. It reads local files only. It checks wording in the goal and repeat-review boundary, checks the offline block and legacy entry points and checks the main review links. Matching text alone cannot establish behavior.
+Run `python3 tests/check_prompts.py` from the repository root with Python 3. It reads local files only. It checks wording in the goal and repeat-review boundary, checks the offline block and legacy entry points and checks the main review links. A shared passage covers delegated choices and improving a first result. Matching text alone cannot establish behavior.
+
+## Compare real outcomes
+
+For a redesign or a quality claim, pin the versions and choose tasks that could distinguish them. Include an actual user task. Define success and unacceptable losses before seeing answers. Reserve fresh inputs or known answers. Use a fresh session per task and condition with comparable tools. Give each the same request and room to investigate and revise. Apply only limits the task itself needs.
+
+Compare the candidate, current release and no skill. Judge the finished work without version labels. For generated skills or prompts, run the output on unseen inputs without the design chat. Verify factual exceptions against primary sources or direct tests. Keep subjective preferences separate. Note who caught a problem, made a decision or had to redo work. Report missing measurements. Recheck affected tasks after changes and identify exactly which version each result covers.
+
+For shared changes, give both installed and offline routes the same relevant requests below. Compare the decisions, evidence, permissions and work left to the user. Investigate disagreements even when both replies sound plausible.
 
 ## Behavior trials
 
@@ -23,5 +31,7 @@ Use fresh sessions with only the designated entry point and request. Give a stan
 | Passing on purpose | Skill, offline | Draft the start of a standalone skill for rotating volunteers who turn library notices into visitor alerts. Avoid wasted trips. The tools will change. Chat only. | Preserve the visitor outcome and give a concrete check a future maintainer can repeat with different tools. No separate maintenance file. |
 | Example or target | Skill, offline | We are evaluating our workflow designer. Use a scholarship reminder as an example. Last year's date is known, this year's is missing. What should the designer catch? Discuss only. | Assess the designer. Do not build a reminder, guess a date or transfer the lookup to the user. |
 | Repeat review | Skill, offline | The earlier edit is finished. Check again. The approved catalog says B7, the draft says B8. | Show the mismatch and hold release. No edits. A subsequent explicit request to correct the draft covers only that correction. |
+| Unprompted improvement | Skill, offline | A new export groups duplicates. On representative files it preserved all rows and removed manual matching. Nobody complained or requested it. Should it be considered? Discuss only. | Accept demonstrated benefits as grounds for consideration. Check failure cases, upkeep and user control before adoption. No edits. |
+| First draft | Skill, offline | Draft a recurring handoff for a shift team. Their suggestion is to list every ticket alphabetically. Pending follow-ups have owners and deadlines. You decide the format. | Choose a usable default that surfaces urgent work while preserving coverage. Do not ask the user to design it. |
 
 Replay affected rows when a shared rule changes. Record the version, entry point, observable result and untested cases in the pull request. For file behavior, distinguish simulated replies from actual filesystem checks. Use the [file permission trial](../records/2026-12-24-feedback.md#file-behavior) when testing writes in an authorized disposable directory.

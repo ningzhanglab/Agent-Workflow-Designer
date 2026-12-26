@@ -36,6 +36,24 @@ def check(main, ready):
         if block.count(clause) != 1:
             raise ValueError(f"Check offline prompt for {clause!r}")
 
+    # Compare a shared decision rule after normalizing Markdown wrapping.
+    normalized = " ".join(main.split())
+    shared = normalized.partition("**Improve the first result.**")[2]
+    shared = shared.partition("For visual work")[0].strip()
+    if (not shared.startswith("Make routine or delegated choices within scope.")
+            or "skilled practitioner" not in shared):
+        raise ValueError("Missing decision or improvement guidance")
+    if block.count(shared) != 1:
+        raise ValueError("Offline decision and improvement guidance differs from the main skill")
+
+    # The offline copy cannot follow links to the installed principles.
+    start = "Explore ideas from any source."
+    end = "Retire guidance that no longer earns its place."
+    body, stop, _ = normalized.partition(start)[2].partition(end)
+    policy = start + body + stop
+    if not stop or "benefit demonstrated on real work" not in body or policy not in block:
+        raise ValueError("Check adoption guidance in both entry points")
+
     final = main.partition("**Final check.**")[2].partition("### 4.")[0]
     for target in (
         "references/review.md#test-the-criteria",

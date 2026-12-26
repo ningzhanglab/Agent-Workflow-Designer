@@ -35,7 +35,7 @@ Apply [the skill's file permission rule](agent-workflow-designer/SKILL.md#ground
 The skill is the folder `agent-workflow-designer/`. Users install it by zipping or copying that folder; there is no build step.
 
 - **Public and generic.** The repository is public and in English. No personal, client, company or private-repository information goes into any tracked file; examples use generic scenarios.
-- **The skill follows its own principles.** Changes must respect the design principles in `agent-workflow-designer/SKILL.md`, in particular: a new rule needs a real observed problem or a maintainer's request; each rule and setting lives in one place.
+- **The skill follows its own principles.** Apply the [design principles](agent-workflow-designer/SKILL.md#design-principles) to new guidance, including ideas the agent discovers. Use the [adoption standard](#adopting-a-change) below.
 - **Settings live only in the Defaults section of `SKILL.md`.** Other pages refer to Defaults instead of restating numbers or preferences. This includes the main-file length guidance, which applies to this skill's own `SKILL.md`.
 - **One offline prompt.** [The copyable block](agent-workflow-designer/references/ready-prompts.md#copy-this-block) must work without links or installed guides. Sync affected behavior with the skill in the same change. Keep task examples short and preserve existing section links.
 - **Keep the README current.** Update affected instructions, examples and file descriptions in the same change. Verify the route a new user would follow.
@@ -44,7 +44,7 @@ The skill is the folder `agent-workflow-designer/`. Users install it by zipping 
 
 ## Adopting a change
 
-For a wording correction, check the affected text and links. For a behavior change, replay the failure and protect a working case. For a redesign or a quality claim, compare the candidate, current version and no skill on the same real task with comparable tools. Record the actual outcome and limitations in [records](records/).
+For a wording correction, check the affected text and links. For a behavior change, test the intended gain and protect a working case. Replay the original failure if there was one. For a redesign or a quality claim, compare the candidate, current version and no skill on the same real task with comparable tools. Use the [comparison method](tests/README.md#compare-real-outcomes). Record the actual outcome and limitations in [records](records/).
 
 Judge the benefit the change claims. Preserve accuracy, safeguards and user control. A simpler approach can earn adoption through lower upkeep at equivalent quality. If a meaningful trade-off remains, recommend a choice to the owner. If the evidence is inconclusive, say so and avoid adding complexity.
 
