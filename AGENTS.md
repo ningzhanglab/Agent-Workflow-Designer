@@ -26,6 +26,7 @@ The skill is the folder `agent-workflow-designer/`. Users install it by zipping 
 - **`references/ready-prompts.md` is a deliberate copy** of the process in `SKILL.md`, because those prompts must work without the skill installed. Whenever a page that a prompt copies changes (the table at the top of `ready-prompts.md` lists them), update that prompt in the same commit, and update the README's list of prompts if one is added or removed.
 - **Keep the README in step with the skill.** The README's capability table, principles, prompt list and folder structure describe the skill; change them in the same commit as the skill.
 - **Checks before committing a skill change:** no non-English text in the skill or README, no private names or details, every relative link resolves. Report them as Pass, Fail or Not run.
+- **Shared behavior changes:** run the [entry point checks](tests/README.md) for the affected paths. Report behavioral results separately from wording checks.
 - **Quality claims need a real-task comparison.** Structural checks do not show the skill works. Before claiming a change improves results, run the same real task with the new version, the previous version and no skill, and record the outcome in `records/`.
 
 ## Development workflow

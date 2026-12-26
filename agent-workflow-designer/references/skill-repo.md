@@ -19,7 +19,9 @@ For a skill that depends on changing facts, decide [what to check again at runti
 
 ## Make checks work without the design conversation
 
-Put checks where the skill produces the result. Say what to compare the finished output against, how to handle a failure and what needs human judgment. Recheck any correction. Try the skill with only its own instructions, declared resources and a fresh input. If you cannot run it independently, say what remains unverified.
+Check new and existing skills at the step that produces the result. Specify what to compare it against, how to handle failures and recheck corrections, and when to involve a person. Apply the human handoffs in SKILL.md step 3.
+
+Try a fresh input using only the skill and its declared resources. Withhold the design chat, including examples and formats given only there. Check the actual output. A walkthrough can expose a missing dependency. If an independent run is unavailable, mark it unverified.
 
 ## Where a rule goes
 

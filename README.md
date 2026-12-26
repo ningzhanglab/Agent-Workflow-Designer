@@ -4,7 +4,7 @@ Describe the result you want in everyday language. The AI designs a prompt, work
 
 Use it across the AI projects you choose to share. It can coordinate design, quality checks and maintenance while specialist skills handle their own subject matter. It works with the files and access available in the current session.
 
-**Discussion is the default.** Ask for ideas, show examples or say what feels wrong. Drafts stay in chat and files stay untouched. Choosing “option A” or saying “continue” during discussion keeps you in discussion. Say “apply option A to the template” or “implement phase one” to authorize that work. You can narrow or stop it at any time.
+**Discussion is the default.** Ask for ideas, show examples or say what feels wrong. Drafts stay in chat and files stay untouched. Choosing “option A” or saying “continue” during discussion keeps you in discussion. Say “apply option A to the template” or “implement phase one” to authorize that work. A local commit does not authorize a push or pull request. Merging requires an explicit instruction. You can narrow or stop work at any time.
 
 ## What it can do
 
@@ -53,14 +53,14 @@ Improvement suggestions use **Must fix**, **Worth doing**, **Later** or **Skip**
 - **Follow the whole job.** Check the sources, people and downstream uses affected by a change. A clearer instruction for a writer may disappear from the report readers see. Consider what happens when volume grows or a shared preference changes.
 - **Count your time too.** A faster draft that leaves you with more manual corrections can be a poor trade. Compare the complete job.
 - **Check proactively.** For important work, seek a fresh review when available and authorized. Report missing evidence and retry real failures after fixing their cause.
-- **Read the full original.** A file list or summary leaves gaps. Reuse earlier reading only when it covers the current question and is still current. Check changes and dependencies. Repeat the full read when uncertain.
+- **Read the full original within scope.** A narrow question needs the complete relevant source and dependencies. A whole review covers the full project. Reuse earlier reading only if it still covers the question and is current.
 - **Follow the current request.** A switch from discussion to "turn that into a prompt" calls for a fresh look at the goal and audience. A later "check again" leaves files unchanged unless you ask for repairs.
 - **Keep design plain.** Visual work is simple and built from your content, without the AI-generated feel. Everything else is up to you.
 - **Less is more.** Combine overlapping guidance before adding a rule for a real need.
 - **Define success early.** Separate requirements from preferences and agree on what to protect. For important or recurring work, check whether a bad result could pass or a good one could fail. Report gaps in the evidence.
-- **Test reusable skills on their own.** Check a new result without the design conversation. Make clear how to handle failures and which decisions need a person.
+- **Test reusable skills on their own.** Both new builds and reviews check a fresh input without the design conversation. A walkthrough alone leaves independent use unverified. People handle sending messages, signing, submitting forms and paying.
 - **Help with decisions.** Expect a recommendation with a checked example or comparison when you are unsure. You can delegate a choice without authorizing edits.
-- **Plan by impact.** A one-line change can break another project. Keep the old interface working until the transition is verified. Approve the plan once or ask to proceed directly. A new consequential choice still needs a decision.
+- **Plan by impact.** A one-line change can break another project. Keep the old interface working until the transition is verified. A plan alone includes acceptance checks and stops before edits. Approve the plan once or ask to proceed directly. A new consequential choice still needs a decision.
 - **Avoid repeated work.** Reuse verified results while keeping fact-checks and human decisions.
 - **Quiet checks during editing.** The final check uses your requirements or agreed checklist. It stops when no new important issues appear or the review limit is reached. You get the result first, plus a line or two on what only you can judge and any fixes the AI could not verify.
 - **Judge by results.** Compare the new skill, the previous version and no skill on the same real task.
