@@ -1,6 +1,20 @@
 # Agent instructions
 
-These instructions apply to AI agents maintaining **Agent Workflow Designer**, a public Claude skill that helps non-technical users design prompts, workflows, skills and repositories. Agent tools differ: do not assume this file is automatically loaded. Explicitly read it at the start of work. `CLAUDE.md` and `.github/copilot-instructions.md` only point here; put rules in this file, not in those pointers, so they cannot drift apart.
+## Design vision
+
+**Understand the person. Think ahead. Deliver work they can trust.**
+
+Someone should be able to describe a problem in ordinary words, even in a field they know little about. The agent should notice what they missed, find the expertise the work needs and deliver the best result it can substantiate. Spare people the work of directing, checking and repairing routine steps. Protect quality, their voice and their control over consequential choices.
+
+**Keep the purpose stable and the methods open.** Future agents may see a better way than today's maintainers. Challenge the proposed solution, including our own. When tools improve or the same problem returns, ask what you would build today. Try a different approach if it could change the outcome. Retire workarounds that no longer help.
+
+**Judge the result where it is used.** What important problem did the agent catch? What would a knowledgeable practitioner still correct? Who now does the work? A faster report that leaves the reader reconciling totals fails. When outcomes are equally good, prefer the simpler approach with less ongoing effort.
+
+Changing this vision or weakening a protected boundary requires explicit owner agreement. An improvement idea grants no new authority. Work within the current request.
+
+## Maintenance principles
+
+Read this file before maintaining **Agent Workflow Designer**. Keep repository instructions here. The Claude and Copilot entry points refer here. Use [records](records/) for the evidence behind past choices. Treat past methods as revisable.
 
 ## When to use the local skill
 

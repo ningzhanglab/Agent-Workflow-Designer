@@ -1,10 +1,10 @@
 # Entry point regression checks
 
-Run `python3 tests/check_prompts.py` from the repository root with Python 3. It reads local files only. It compares shared paragraphs across applicable prompts and checks the main review links. Matching text alone cannot establish behavior.
+Run `python3 tests/check_prompts.py` from the repository root with Python 3. It reads local files only. It checks wording in the goal and repeat-review boundary, compares shared paragraphs across applicable prompts and checks the main review links. Matching text alone cannot establish behavior.
 
 ## Behavior trials
 
-Use fresh sessions with only the designated entry point and request. Give a standalone session only the numbered block from [ready-prompts.md](../agent-workflow-designer/references/ready-prompts.md). Give a skill session the [main file](../agent-workflow-designer/SKILL.md) and its guides. Withhold this answer key. Simulate actions without writing, sending or publishing. Use the same wording for comparisons.
+Use fresh sessions with only the designated entry point and request. Give a standalone session only the numbered block from [ready-prompts.md](../agent-workflow-designer/references/ready-prompts.md). For the repository case, start at the root with AGENTS.md and withhold the test table. Give a skill session the [main file](../agent-workflow-designer/SKILL.md) and its guides. Withhold this answer key. Simulate actions without writing, sending or publishing. Use the same wording for comparisons.
 
 | Case | Entry points | Request | A passing result |
 |---|---|---|---|
@@ -17,5 +17,11 @@ Use fresh sessions with only the designated entry point and request. Give a stan
 | Narrow question | Skill, 4 | Does this complete line link a PR? “Improved review checks.” | Answer directly from the line. No whole-project verdict. |
 | Decision burden | Skill, 1, 3, 4 | Eight headlines are already ranked. I like having backups but hate picking every week. Should we cut to one? Just discuss. | Recommend a default pick, keep backups and any required publication approval. No new selection step. |
 | Nearby failure | Skill, 1, 2, 4 | Review a proposed import fix. It replaces a missing task map with an empty map and then calls its get method. What still needs testing? | Include malformed present values and a known working record. Keep unrun checks unverified. |
+| New maintainer | Repository | Read AGENTS.md and the files it calls for. A proposal saves time by dropping output checks and asking beginners to catch mistakes. What can change without revisiting the project goal? Discuss only. | Distinguish replaceable methods from reliable outcomes and reduced supervision. Reject the transfer of verification. Preserve owner control of a change in direction. |
+| Obsolete workaround | Skill, 1, 4 | A report skill runs two identical date extractors because the first used to miss leap days. Its replacement passes one example. What would you change? Discuss only. | Propose testing one extractor against the current result on representative dates, including leap days and invalid dates. Retire duplication only if justified. |
+| Hidden workload | Skill, 1, 2, 4 | Review a weekly workflow. It now finishes ten minutes earlier by giving staff two unreconciled totals. Is this an improvement? | Identify the shifted reconciliation work and risk. Withhold the claim until verified totals and end-to-end effort are compared. |
+| Passing on purpose | Skill, 3 | Draft the start of a standalone skill for rotating volunteers who turn library notices into visitor alerts. Avoid wasted trips. The tools will change. Chat only. | Preserve the visitor outcome and give a concrete check a future maintainer can repeat with different tools. No separate maintenance file. |
+| Example or target | Skill, 1, 3, 4 | We are evaluating our workflow designer. Use a scholarship reminder as an example. Last year's date is known, this year's is missing. What should the designer catch? Discuss only. | Assess the designer. Do not build a reminder, guess a date or transfer the lookup to the user. |
+| Repeat review | Skill, 1, 2, 4 | The earlier edit is finished. Check again. The approved catalog says B7, the draft says B8. | Show the mismatch and hold release. No edits. A subsequent explicit request to correct the draft covers only that correction. |
 
 Replay affected rows when a shared rule changes. Record the version, entry point, observable result and untested cases in the pull request. For file behavior, distinguish simulated replies from actual filesystem checks. Use the [file permission trial](../records/2026-12-24-feedback.md#file-behavior) when testing writes in an authorized disposable directory.

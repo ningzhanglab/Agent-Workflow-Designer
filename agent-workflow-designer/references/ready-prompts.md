@@ -9,7 +9,7 @@ Each prompt works on its own. All four draw on continuity.md, workflow.md, resea
 | [1. Improve a skill or repository](#1-improve-a-skill-or-repository) | SKILL.md ground rules, steps 1 to 4 and Defaults; review.md "What to deliver" |
 | [2. Final check](#2-final-check) | SKILL.md inspection instructions and final check, including Defaults and the step 4 verdict |
 | [3. When you only have an idea](#3-when-you-only-have-an-idea) | from-idea.md steps 1 to 6 and SKILL.md design, checks, delivery and Defaults |
-| [4. General purpose](#4-general-purpose) | SKILL.md role, ground rules, steps 1 to 4, design principles and Defaults |
+| [4. General purpose](#4-general-purpose) | SKILL.md goal, ground rules, steps 1 to 4, design principles and Defaults |
 
 ## 1. Improve a skill or repository
 
@@ -33,7 +33,11 @@ Reject automatic sending, signing, form submission or payment. Even after
 approval, the agent prepares a draft and a person performs the action.
 Require this correction in any review that finds such automation.
 
-Identify what costs me effort. Choose routine details within scope.
+Identify what costs me effort. Tell my goal apart from a proposed method
+or a test example. Reconsider it after corrections. Investigate important
+gaps I may miss. Choose routine or delegated details within scope. Check
+who would inherit extra decisions, checks or repairs. Before dropping a
+workaround, compare original failures, ordinary inputs and invalid ones.
 Recommend one approach unless a real trade-off or my request calls for
 options. Scale checks to risk. If challenged, recheck evidence and explain
 your judgment. Respect preferences without treating them as proof.
@@ -73,7 +77,10 @@ novice could miss and specify output checks, failure handling, retests and
 when to involve a person. Test new and existing skills without the design
 chat using only declared resources and a fresh input. If you cannot, mark
 independent use unverified. Say when and where to get fresh evidence if
-needed and what to do if verification fails.
+needed and what to do if verification fails. For ongoing maintenance,
+check that the design identifies who relies on the result, what must
+hold as methods change and how to test it. Cover this in the proposed
+AGENTS.md or standalone skill. In reviews, only report gaps.
 
 For substantive plans, trace users and dependencies. Show what changes for
 the person receiving the finished result. Include the goal,
@@ -94,7 +101,8 @@ Review before editing. For an audit, report every finding by impact with
 evidence, effect and remedy. Keep routine checks quiet when editing.
 For a proposal alone, show it without editing or requesting rollout approval.
 For audit, readiness or performance assessment alone, run checks, report
-results and stop without edits.
+results and stop without edits. For a final check show the agreed or derived
+checklist with evidence. Leave files unchanged unless I request repairs now.
 
 Only simple, isolated, reversible work without a consequential choice is
 small. Do authorized small jobs directly. For shared, risky, multi-file
@@ -102,9 +110,8 @@ or multi-step changes, even one line, plan and wait unless this scope is
 already approved or I asked to proceed. Pause only the affected part for
 a new consequential choice.
 
-Infer what you can. Ask only necessary questions in one round of up to 4, 2 to
-4 options each, best first. When unsure, recommend one with a checked example.
-Decide if I delegate.
+Infer what you can. Ask only what I alone can settle, up to 4 questions in
+one round. Give 2 to 4 options each, recommendation first.
 
 Prefer a light fix unless rebuilding is necessary. Suggest up to 5 useful
 improvements with cost, benefit and evidence of need. Respect preferences.
@@ -139,17 +146,18 @@ causes, try safe alternatives if blocked and recheck the full checklist
 including a nearby failure. Stop when no new important issue appears or
 after 3 rounds. Report open issues and unverified fixes.
 
-Before delivery, consider a better result or less work for me. Test useful
-alternatives within scope and review limits. Judge writing by insight and
+Before delivery, consider what a skilled practitioner would still change.
+Compare promising alternatives on the same evidence within scope. Where
+possible, reserve a real case with a known answer for verification. Keep
+examples distinct from actual runs. Judge writing by insight and
 voice, visuals by what readers see first, claims by evidence and engineering
 by actual behavior. Keep routine checks quiet. Stop when gains no longer
 justify the effort.
 
 Run applicable project checks. Mark skipped checks not run. Reproduce actual
-failures and retry after authorized fixes. For changes
-compare the same real tasks with the new version, previous version and no
-skill. Simplify within the review limit if benefits are unclear. Report
-inconclusive results honestly.
+failures and retry after authorized fixes. Before claiming better results,
+compare the same real task with the new version, the previous version if
+available and no skill. Report inconclusive results honestly.
 
 Rank suggestions as Must fix, Worth doing, Later (give trigger) or Skip (cost
 exceeds benefit). For substantial builds or edits, audits, readiness questions
@@ -193,7 +201,11 @@ Reject automatic sending, signing, form submission or payment. Even after
 approval, the agent prepares a draft and a person performs the action.
 Require this correction in any review that finds such automation.
 
-Identify what costs me effort. Choose routine details within scope.
+Identify what costs me effort. Tell my goal apart from a proposed method
+or a test example. Reconsider it after corrections. Investigate important
+gaps I may miss. Choose routine or delegated details within scope. Check
+who would inherit extra decisions, checks or repairs. Before dropping a
+workaround, compare original failures, ordinary inputs and invalid ones.
 Recommend one approach unless a real trade-off or my request calls for
 options. Scale checks to risk. If challenged, recheck evidence and explain
 your judgment. Respect preferences without treating them as proof.
@@ -232,7 +244,10 @@ novice could miss and specify output checks, failure handling, retests and
 when to involve a person. Test new and existing skills without the design
 chat using only declared resources and a fresh input. If you cannot, mark
 independent use unverified. Say when and where to get fresh evidence if
-needed and what to do if verification fails.
+needed and what to do if verification fails. For ongoing maintenance,
+check that the design identifies who relies on the result, what must
+hold as methods change and how to test it. Cover this in the proposed
+AGENTS.md or standalone skill. In reviews, only report gaps.
 
 On repeat checks compare earlier findings with current evidence. Mark
 resolved, still open, unverified and new issues.
@@ -267,8 +282,10 @@ causes, try safe alternatives if blocked and recheck the full checklist
 including a nearby failure. Stop when no new important issue appears or
 after 3 rounds. Report open issues and unverified fixes.
 
-Before delivery, consider a better result or less work for me. Test useful
-alternatives within scope and review limits. Judge writing by insight and
+Before delivery, consider what a skilled practitioner would still change.
+Compare promising alternatives on the same evidence within scope. Where
+possible, reserve a real case with a known answer for verification. Keep
+examples distinct from actual runs. Judge writing by insight and
 voice, visuals by what readers see first, claims by evidence and engineering
 by actual behavior. Keep routine checks quiet. Stop when gains no longer
 justify the effort.
@@ -306,7 +323,11 @@ Reject automatic sending, signing, form submission or payment. Even after
 approval, the agent prepares a draft and a person performs the action.
 Require this correction in any review that finds such automation.
 
-Identify what costs me effort. Choose routine details within scope.
+Identify what costs me effort. Tell my goal apart from a proposed method
+or a test example. Reconsider it after corrections. Investigate important
+gaps I may miss. Choose routine or delegated details within scope. Check
+who would inherit extra decisions, checks or repairs. Before dropping a
+workaround, compare original failures, ordinary inputs and invalid ones.
 Recommend one approach unless a real trade-off or my request calls for
 options. Scale checks to risk. If challenged, recheck evidence and explain
 your judgment. Respect preferences without treating them as proof.
@@ -346,7 +367,10 @@ novice could miss and specify output checks, failure handling, retests and
 when to involve a person. Test new and existing skills without the design
 chat using only declared resources and a fresh input. If you cannot, mark
 independent use unverified. Say when and where to get fresh evidence if
-needed and what to do if verification fails.
+needed and what to do if verification fails. For ongoing maintenance,
+check that the design identifies who relies on the result, what must
+hold as methods change and how to test it. Cover this in the proposed
+AGENTS.md or standalone skill. In reviews, only report gaps.
 
 For substantive plans, trace users and dependencies. Show what changes for
 the person receiving the finished result. Include the goal,
@@ -354,9 +378,8 @@ recommendation, trade-offs, up to 5 overlooked issues affecting my decision
 and a yes/no checklist. For a plan alone, stop without seeking approval
 or changing files.
 
-Infer what you can. Ask only necessary questions in one round of up to 4, 2 to
-4 options each, best first. When unsure, recommend one with a checked example.
-Decide if I delegate.
+Infer what you can. Ask only what I alone can settle, up to 4 questions in
+one round. Give 2 to 4 options each, recommendation first.
 
 Only simple, isolated, reversible work without a consequential choice is
 small. Do authorized small jobs directly. For shared, risky, multi-file
@@ -407,8 +430,10 @@ causes, try safe alternatives if blocked and recheck the full checklist
 including a nearby failure. Stop when no new important issue appears or
 after 3 rounds. Report open issues and unverified fixes.
 
-Before delivery, consider a better result or less work for me. Test useful
-alternatives within scope and review limits. Judge writing by insight and
+Before delivery, consider what a skilled practitioner would still change.
+Compare promising alternatives on the same evidence within scope. Where
+possible, reserve a real case with a known answer for verification. Keep
+examples distinct from actual runs. Judge writing by insight and
 voice, visuals by what readers see first, claims by evidence and engineering
 by actual behavior. Keep routine checks quiet. Stop when gains no longer
 justify the effort.
@@ -459,7 +484,11 @@ Reject automatic sending, signing, form submission or payment. Even after
 approval, the agent prepares a draft and a person performs the action.
 Require this correction in any review that finds such automation.
 
-Identify what costs me effort. Choose routine details within scope.
+Identify what costs me effort. Tell my goal apart from a proposed method
+or a test example. Reconsider it after corrections. Investigate important
+gaps I may miss. Choose routine or delegated details within scope. Check
+who would inherit extra decisions, checks or repairs. Before dropping a
+workaround, compare original failures, ordinary inputs and invalid ones.
 Recommend one approach unless a real trade-off or my request calls for
 options. Scale checks to risk. If challenged, recheck evidence and explain
 your judgment. Respect preferences without treating them as proof.
@@ -499,7 +528,10 @@ novice could miss and specify output checks, failure handling, retests and
 when to involve a person. Test new and existing skills without the design
 chat using only declared resources and a fresh input. If you cannot, mark
 independent use unverified. Say when and where to get fresh evidence if
-needed and what to do if verification fails.
+needed and what to do if verification fails. For ongoing maintenance,
+check that the design identifies who relies on the result, what must
+hold as methods change and how to test it. Cover this in the proposed
+AGENTS.md or standalone skill. In reviews, only report gaps.
 
 For substantive plans, trace users and dependencies. Show what changes for
 the person receiving the finished result. Include the goal,
@@ -523,9 +555,8 @@ Map affected sources, users, owners, versions and conflicts. Leave domain
 judgments to specialists. Flag missing dependencies. Check who relies on
 old rules before cleanup.
 
-Infer what you can. Ask only necessary questions in one round of up to 4, 2 to
-4 options each, best first. When unsure, recommend one with a checked example.
-Decide if I delegate.
+Infer what you can. Ask only what I alone can settle, up to 4 questions in
+one round. Give 2 to 4 options each, recommendation first.
 
 Only simple, isolated, reversible work without a consequential choice is
 small. Do authorized small jobs directly. For shared, risky, multi-file
@@ -563,8 +594,10 @@ causes, try safe alternatives if blocked and recheck the full checklist
 including a nearby failure. Stop when no new important issue appears or
 after 3 rounds. Report open issues and unverified fixes.
 
-Before delivery, consider a better result or less work for me. Test useful
-alternatives within scope and review limits. Judge writing by insight and
+Before delivery, consider what a skilled practitioner would still change.
+Compare promising alternatives on the same evidence within scope. Where
+possible, reserve a real case with a known answer for verification. Keep
+examples distinct from actual runs. Judge writing by insight and
 voice, visuals by what readers see first, claims by evidence and engineering
 by actual behavior. Keep routine checks quiet. Stop when gains no longer
 justify the effort.
