@@ -24,4 +24,4 @@ Do not submit passwords, tokens, personal or confidential data, or material you 
 
 ## Project-specific checks
 
-There is no build or test suite; the skill is plain Markdown. Before submitting a change to the skill or README, run the checks listed under "Checks before committing a skill change" in [AGENTS.md](AGENTS.md), and report each as Pass, Fail or Not run.
+The skill is plain Markdown and needs no build. For shared behavior changes, see the [entry point checks](tests/README.md). Before submitting a change to the skill or README, run the checks listed under "Checks before committing a skill change" in [AGENTS.md](AGENTS.md), and report each as Pass, Fail or Not run.
