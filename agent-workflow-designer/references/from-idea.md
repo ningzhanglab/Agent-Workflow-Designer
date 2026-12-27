@@ -16,7 +16,7 @@ What would someone experienced in this field check before proceeding? Use [resea
 
 ## Step 4: A short plan, then the framework behind it
 
-Follow SKILL.md step 2. For a requested plan, explain what the user will get, what they must supply and how they will know it works. Keep internal design choices quiet unless they affect the decision.
+Follow SKILL.md step 2. For a requested plan, explain what the user will get, what they must supply, what the first version leaves out and how they will know it works. Keep internal design choices quiet unless they affect the decision.
 
 ## Step 5: Build the first version
 
@@ -34,7 +34,7 @@ Apply SKILL.md steps 3 and 4. Give a reusable workflow a starter request and a p
 
 **What already exists:** The team already keeps meeting notes for each client in one shared folder. The report workflow can read those notes instead of collecting the information again.
 
-**Answers to the questions:** Used by the team; consistent quality matters most; produces a document; once a week per client.
+**What is known:** Used by the team; consistent quality matters most; produces a document; once a week per client.
 
 **Possible directions if the trade-off matters:**
 - Light: one prompt; a teammate pastes the week's notes and gets a draft. Least effort, but everyone will use it a little differently.

@@ -24,7 +24,7 @@ For ongoing work, compare against the last comparable run when evidence is avail
 
 For example, an import may finish sooner because staff now have to find duplicate records manually. Count the extra handoff and check the resulting records before recommending the change. Keep the simpler process if the change just moves work to the user.
 
-Choose tools and models by the accuracy, permissions, cost and recovery the job requires. Test the constraint most likely to change the choice. For example, batching exports may save time, while an interrupted run may need checkpoints. Reuse verified reading while the scope, source and version still match.
+Choose tools and models by the accuracy, permissions, cost and recovery the job requires. Test the constraint most likely to change the choice. For a batch, read shared instructions once, collect everything needed from a source in one visit and compile at the end. An interrupted run may still need checkpoints. Reuse verified reading while the scope, source and version still match.
 
 Preserve checks for changed or conflicting facts, final verification and required human decisions. Report measured savings only. Reading less text alone does not establish a cost reduction.
 
