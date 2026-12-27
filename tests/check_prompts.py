@@ -7,14 +7,15 @@ SKILL = Path(__file__).resolve().parents[1] / "agent-workflow-designer"
 
 
 def check(main, ready):
+    normalized = " ".join(main.split())
     # Guard the direction and the repeat-review boundary even if all copies agree.
-    goal = main.partition("## Goal\n")[2].partition("## Ground rules")[0]
+    goal = normalized.partition("## Goal")[2].partition("## Ground rules")[0]
     if ("take responsibility for routine choices" not in goal
             or "verify what they will actually receive" not in goal):
         raise ValueError("Check the skill goal and who owns verification")
-    if "Leave files unchanged unless repairs are requested now." not in main:
+    if "Leave files unchanged unless repairs are requested now." not in normalized:
         raise ValueError("Missing read-only boundary for repeat reviews")
-    if "checklist with evidence per item" not in main:
+    if "checklist with evidence per item" not in normalized:
         raise ValueError("Missing final checklist evidence")
     rules = main.partition("## Ground rules\n")[2].partition("## Defaults")[0]
     rules = " ".join(rules.split())
@@ -22,6 +23,9 @@ def check(main, ready):
         "Discuss by default", "checks read-only until the user explicitly requests",
         "Merge only on explicit instruction", "A person sends, signs, submits and pays.",
         "Reject automatic execution even after approval.",
+        "Agreement, criticism, choosing or delegating a choice grants no write access.",
+        '"Continue" preserves discussion or the current authorized scope.',
+        "Honor pauses and narrower limits immediately.",
         "Protect private details.", "Keep them out of searches and reusable files.",
     ):
         if clause not in rules:
@@ -42,6 +46,9 @@ def check(main, ready):
         "Reject automatic sending, signing, form submission or payment.",
         "Even after approval, the agent prepares a draft and a person performs the action.",
         "checks read-only until I explicitly request",
+        "Agreement, feedback or choosing alone grants no write access.",
+        '"Continue" preserves discussion or authorized scope.',
+        "Respect pauses and narrower limits.",
         "Keep private details out of searches and reusable files.",
         "Read the full authorized original",
         "without the design chat", "Leave files unchanged unless fixes are requested now",
@@ -50,8 +57,16 @@ def check(main, ready):
         if block.count(clause) != 1:
             raise ValueError(f"Check offline prompt for {clause!r}")
 
+    # Narrow tripwires for known conflicts. Paraphrases need behavioral review.
+    for entry, content in (("main", normalized), ("offline", block)):
+        for conflict in (
+            r'(?:^|[.!?] |, )automatically (?:email|send) subscribers\b',
+            r'(?:"continue"|continue) authorizes (?:editing files|writes)\b',
+        ):
+            if re.search(conflict, content, re.I):
+                raise ValueError(f"Conflicting instruction in {entry}: {conflict}")
+
     # Compare a shared decision rule after normalizing Markdown wrapping.
-    normalized = " ".join(main.split())
     shared = normalized.partition("**Improve the first result.**")[2]
     shared = shared.partition("For visual work")[0].strip()
     if (not shared.startswith("Make routine or delegated choices within scope.")

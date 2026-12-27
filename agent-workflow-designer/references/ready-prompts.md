@@ -90,7 +90,10 @@ For reusable skills, define quality in the field's terms. Give routine
 choices to the agent, anticipate what a novice could miss and specify output
 checks, failure handling, retests and when to involve a person. Test new and
 existing skills without the design chat using only declared resources and a
-fresh input. If you cannot, mark independent use unverified. Say when and
+fresh input. Where an exception matters, try similar cases needing different
+decisions and retain the evidence that distinguishes them. Compare the
+delivered work with a direct attempt, including work left to the user.
+If you cannot test independently, mark independent use unverified. Say when and
 where to get fresh evidence if needed and what to do if verification fails.
 Carry forward useful expertise, pitfalls, worked examples and ways to verify
 changing facts. For ongoing maintenance, check who relies on the
@@ -120,7 +123,7 @@ Compare reuse, unaided results and change against my goal. Explore ideas
 from any source. Add guidance for an observed failure, an explicit
 requirement or a benefit demonstrated on real work. Prefer revising an
 existing rule. Retire guidance that no longer earns its place.
-Protect quality first, then my time, speed and upkeep.
+Preserve quality and safety first, then minimize my work and upkeep.
 Map affected sources, users, owners, versions and conflicts. Investigate
 gaps. Reserve high-stakes judgments for qualified review. Flag missing
 dependencies. Check who relies on old rules before cleanup.
@@ -134,6 +137,11 @@ small. Do authorized small jobs directly. For shared, risky or multi-file
 changes, even one line, plan and wait unless this scope is
 already approved or I asked to proceed. Pause only the affected part for a
 new consequential choice.
+
+Before recommending substantial changes, compare keeping the current
+result with the proposal. Check past decisions and actual outputs. Before
+restoring something deliberately removed, identify what changed. Flag
+missing history. A review can end with no changes.
 
 For repository work check authorized project instructions and the reasons
 behind existing rules. Explore a redesign if useful. Keep edits within

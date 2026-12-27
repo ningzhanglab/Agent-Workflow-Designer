@@ -52,8 +52,8 @@ If your chat cannot open links, paste [the offline prompt](agent-workflow-design
 | A checklist that misses the point | Examples of what it could wrongly accept or reject, with a suggested correction |
 | A final check or "check again" | A checklist with evidence. Repeat checks show which issues are resolved, still open, unverified or new. Files stay unchanged unless you request fixes |
 | A specific question like "Does this entry link the pull request?" | A direct answer backed by evidence. A broader review happens only if you ask for one |
-| An audit request | Findings with evidence and suggested fixes, with your files left unchanged |
-| A skill or repository that has grown messy | A review, a redesign plan, and the revised version |
+| An audit request | Findings grounded in past decisions and actual results. The recommendation may be to keep what works. Files stay unchanged |
+| A skill or repository that has grown messy | A review and a proposed redesign, with changes applied only on request |
 
 For example, ask "Review these projects together. Which parts should we share, what could break, and what should we change first?" For ongoing comparisons, share earlier results or an accessible project history. The skill runs when invoked and cannot monitor projects in the background.
 

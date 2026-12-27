@@ -4,7 +4,7 @@ Goal: find what makes results worse or work slower, find what would make them be
 
 ## What to look at
 
-Apply ground rule 2 in SKILL.md. Pay particular attention to the reasons for past changes and the results people actually received. Support each finding with evidence as defined in step 3. Distinguish an observed gap from an untested suspicion.
+Apply ground rule 2 in SKILL.md. Before recommending a substantial change, compare it with keeping the current result. Check relevant decisions and actual outputs, especially before restoring something deliberately removed. What changed since that decision? Preserve the user's intent even when the method changes. If history is missing, say what remains uncertain. Distinguish observed failures, demonstrated opportunities and ideas still worth testing. A review can end with no changes.
 
 For shared changes, check protected behavior and affected projects using [continuity.md](continuity.md). Apply the priorities in SKILL.md step 4 to findings and optional improvements. A recommendation to remove something is separate from permission to remove it.
 
@@ -80,5 +80,5 @@ For small edits as defined in Defaults, give the fixed version first and briefly
 ## Take care
 
 - Keep preferences the user stated before (in records or the conversation). Ask before changing them.
-- Before deleting a rule, check the records for why it was added. If that problem could still happen, keep the rule or find a better wording.
+- Before dropping a safeguard, show how the original failure stays covered.
 - Change only what needs changing; do not touch unrelated content along the way.

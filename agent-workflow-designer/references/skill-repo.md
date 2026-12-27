@@ -19,11 +19,11 @@ For a skill that depends on changing facts, decide [what to check again at runti
 
 ## Make checks work without the design conversation
 
-Give each skill the routine decisions it can safely make. Identify a failure a novice might overlook and how the skill can prevent or resolve it. Define quality in the field's own terms at the step that creates the result. A writer might protect a distinctive voice while checking evidence. An importer might preserve each valid record while isolating broken ones. Choose a test that exposes a convincing mistake. Fit this into the existing skill without adding routine planning or mandatory sections.
+Give each skill the routine decisions it can safely make. Identify a failure a novice might overlook and how the skill can prevent or resolve it. Define quality in the field's own terms at the step that creates the result. A writer might protect a distinctive voice while checking evidence. An importer might preserve each valid record while isolating broken ones. Where an exception matters, try two similar inputs that require different decisions. Give the skill the evidence to tell them apart. Fit this into the existing skill without adding routine planning or mandatory sections.
 
 Check new and existing skills at the step that produces the result. Specify what to compare it against, how to handle failures and recheck corrections, and when to involve a person. Apply SKILL.md ground rule 5.
 
-Try a fresh input using only the skill and its declared resources. Withhold the design chat, including examples and formats given only there. Check the actual output. A walkthrough can expose a missing dependency. If an independent run is unavailable, mark it unverified.
+Try a fresh input using only the skill and its declared resources. Withhold the design chat, including examples and formats given only there. Compare the delivered work with doing the task directly. Check correctness, preserved choices and work left to the recipient. A walkthrough can expose a missing dependency. If an independent run is unavailable, mark it unverified.
 
 ## Where a rule goes
 

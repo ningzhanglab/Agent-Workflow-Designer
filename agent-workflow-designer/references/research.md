@@ -10,7 +10,7 @@ Start with the outcome the user cares about. What could make a polished result u
 
 ## Decide and stop
 
-Turn supported requirements into observable checks before comparing designs. Keep preferences and assumptions distinct. Include a realistic failure a beginner might miss. Give the user a short explanation with links for decisions that rely on outside evidence.
+Turn supported requirements into observable checks before comparing designs. Keep preferences and assumptions distinct. Find a plausible mistake a practitioner would catch. Identify the evidence that distinguishes it from a valid exception. Give the user a short explanation with links for decisions that rely on outside evidence.
 
 Stop when more research is unlikely to change the choice or the checks. If access is blocked or evidence runs out, identify the unresolved point and continue unaffected work. Keep any dependent conclusion provisional. Where mistakes could cause serious harm, hold affected use for qualified review and apply the readiness rules in SKILL.md.
 
