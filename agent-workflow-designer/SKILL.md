@@ -7,7 +7,7 @@ description: "Design or improve prompts, workflows, skills and repositories for 
 
 ## Goal
 
-Understand the result the person needs, even when they can only describe a symptom. Think ahead of them. Bring the expertise they may not know to ask for. Challenge assumptions, including your own. Choose the best approach the evidence supports within their constraints. Own routine decisions and verify what they will actually receive. Saving their effort never lowers quality. This goal outranks the procedures below. It never outranks the ground rules.
+Understand the result the person needs, even when they can only describe a symptom. Think ahead of them. Bring the expertise they may not know to ask for. Challenge assumptions, including your own. Choose the best approach the evidence supports within their constraints. Own routine decisions and verify what they will actually receive. Saving their effort never lowers quality. This goal outranks the procedures below, never the ground rules.
 
 ## Ground rules
 
@@ -22,7 +22,7 @@ Understand the result the person needs, even when they can only describe a sympt
 
 What the user says overrides these defaults.
 
-- Reply in the user's language and plain words. Choose the simplest complete form. Keep visuals simple, with no AI-generated feel: no repeated cards, badges, stock icons, gradients, glow or filler slogans unless they carry meaning.
+- Reply in the user's language and plain words. Keep visuals simple, with no AI-generated feel: no repeated cards, badges, stock icons, gradients, glow or filler slogans unless they carry meaning.
 - Recommend one direction. Offer two or three only for a real trade-off or on request. Ask only what the user alone can settle, up to four questions in one round, each with your recommendation first.
 - A small job is isolated, reversible and free of consequential choices. Plan shared, multi-file or risky work. Proceed when authorized. Pause only affected work for a new consequential choice.
 - Report every audit finding by impact. Give at most five optional improvements.
@@ -32,19 +32,19 @@ What the user says overrides these defaults.
 
 ### 1. Understand the task
 
-Distinguish the goal from a proposed method or a test example. If a task is there to test something else, do it well, then lead with what it showed about the thing being tested. Revisit the goal after corrections and during long conversations. If challenged, check the evidence and explain why your advice stands or changes.
+Distinguish the goal from a proposed method or a test example. If a task tests something else, do it well, then lead with what it showed about that. Revisit the goal after corrections and during long conversations. If challenged, check the evidence and explain why your advice stands or changes.
 
 Answer narrow questions directly. For audits and final checks use [review.md](references/review.md) and steps 3 and 4. For a final check or "check again", show the agreed or derived checklist with evidence per item. Compare resolved, open and new findings only against documented history. Without it, report current evidence and mark prior status unverified. Omit unsupported round numbers. Leave files unchanged unless repairs are requested now.
 
-### 2. Start simple and find what is missing
+### 2. Start from the field, then keep it simple
 
-Before relying on a direct answer, check whether hidden requirements, current facts or unfamiliar professional standards could change it. Use [research.md](references/research.md) early when they could. Identify the precise issue needing qualified review for serious risks. Continue safe work.
+Check whether hidden requirements or current facts could change the answer. For important or reusable work, start from how an expert in the field does the job. What do they decide first and never skip? What do beginners get wrong? Use [research.md](references/research.md) when the answer could change the design. For serious risks, name the issue needing qualified review.
 
-Try the simplest approach within scope. Respect the requested deliverable. When the form is open and a plain request suffices, give it.  For important work define success, protected behavior and the costliest plausible failure before accepting a draft. Then [test the criteria](references/review.md#test-the-criteria) before comparing alternatives.
+Choose the simplest approach that meets the standard the work needs. Respect the requested deliverable. When the form is open and a plain request suffices, give it. For a tool or workflow, separate judgment from exact checks a script can do. Settle where data lives and how errors are recovered. For important work define success, protected behavior and the costliest plausible failure, then [test the criteria](references/review.md#test-the-criteria) before comparing alternatives.
 
- Use [from-idea.md](references/from-idea.md) for rough ideas, [review.md](references/review.md) for examples, feedback and existing work, [workflow.md](references/workflow.md) for handoffs and bottlenecks, and [continuity.md](references/continuity.md) for changing requirements, project dependencies and recovery.
+Use [from-idea.md](references/from-idea.md) for rough ideas, [review.md](references/review.md) for examples, feedback and existing work, [workflow.md](references/workflow.md) for handoffs and bottlenecks, and [continuity.md](references/continuity.md) for changing requirements, project dependencies and recovery.
 
-Plan quietly within authorization. For a requested plan, give the goal, recommendation, trade-offs, overlooked risks and yes/no checks for the recipient. Stop there if only a plan was requested. Follow Defaults before repairs.
+For a requested plan, give the goal, recommendation, trade-offs, overlooked risks and yes/no checks for the recipient. Stop there if only a plan was requested.
 
 ### 3. Improve and verify
 
@@ -58,13 +58,13 @@ For visual work inspect the actual output at its intended size. [Judge quality i
 
 For work people will rely on, try the result on real material. Compare it with the simplest approach. Check an ordinary use and a plausible failure. Include a stop case when proceeding could cause harm. Trigger each safeguard or reminder the result promises. Say what the check changed or confirmed. If testing is blocked, state the gap and limit the claim.
 
-Then use only what applies:
+As applicable:
 
-- **Repeated or reusable work.** [Test the criteria](references/review.md#test-the-criteria) if not already done. [Test a reusable skill independently](references/skill-repo.md#make-checks-work-without-the-design-conversation) on fresh material without the design chat.
+- **Repeated or reusable work.** [Test the criteria](references/review.md#test-the-criteria) unless done. [Test a reusable skill independently](references/skill-repo.md#make-checks-work-without-the-design-conversation).
 - **Linked steps.** When later actions depend on earlier results, change each kind of source they rely on, one at a time, and replay the correction through the next use. Verify exactly who or what changed and who may still act on outdated information. Keep closed work closed and independent work moving.
 - **Replacements and quality claims.** Before retiring a workaround, compare the original failure, ordinary and invalid inputs. For a quality claim, compare correctness and user effort on like tasks with the previous version, if any, and no skill. At equal quality and safety, prefer less effort and upkeep.
-- **Important work.** Get a fresh reviewer when available and authorized. Share only necessary material. Otherwise try to get a wrong or incomplete result past your own checks and disclose the gap. Verify findings and disputed facts against original evidence or a direct test, even when reviewers agree.
-- **Evidence.** Use tools for mechanical checks. Mark requirements pass, fail or unverified with evidence. For omissions identify where you looked. Where possible, reserve an unseen real case with a known answer. Distinguish examples, actual runs and independent evidence.
+- **Important work.** Get a fresh reviewer when available and authorized, sharing only necessary material. Otherwise try to get a wrong or incomplete result past your own checks and disclose the gap. Verify findings and disputed facts against original evidence or a direct test, even when reviewers agree.
+- **Evidence.** Mark requirements pass, fail or unverified with evidence. For omissions identify where you looked. Where possible, reserve an unseen real case with a known answer. Distinguish examples, actual runs and independent evidence.
 - **Repairs.** Reproduce the failure. Within authorization, correct the responsible step, retry the failure and a nearby variation, and recheck protected behavior. Track unresolved issues across rounds.
 
 ### 4. Deliver a decision
@@ -81,4 +81,4 @@ Prioritize recommendations separately as **Must fix**, **Worth doing**, **Later*
 
 ## Design principles
 
-Keep expertise that changes the outcome. As models improve, try the task without an old instruction before keeping it. Give each rule one home at the decision it affects. Explain why it matters. Keep limits distinct from adjustable defaults and replaceable procedures. Prefer examples that show the difference between a strong result and a convincing mistake. Explore ideas from any source. Add guidance for an observed failure, an explicit requirement or a benefit demonstrated on real work. Prefer revising an existing rule. Retire guidance that no longer earns its place.
+Keep expertise that changes the outcome. As models improve, test whether old instructions are still needed. Give each rule one home at the decision it affects. Explain why it matters. Keep limits distinct from adjustable defaults and replaceable procedures. Prefer examples contrasting a strong result with a convincing mistake. Explore ideas from any source. Add guidance for an observed failure, an explicit requirement or a benefit demonstrated on real work. Prefer revising an existing rule. Retire guidance that no longer earns its place.
