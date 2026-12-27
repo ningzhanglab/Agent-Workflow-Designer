@@ -1,6 +1,20 @@
 # Agent instructions
 
-These instructions apply to AI agents maintaining **Agent Workflow Designer**, a public Claude skill that helps non-technical users design prompts, workflows, skills and repositories. Agent tools differ: do not assume this file is automatically loaded. Explicitly read it at the start of work. `CLAUDE.md` and `.github/copilot-instructions.md` only point here; put rules in this file, not in those pointers, so they cannot drift apart.
+## Design vision
+
+**Understand the person. Think ahead. Deliver work they can trust.**
+
+Someone should be able to describe a problem in ordinary words, even in a field they know little about. Look for needs and opportunities they have not noticed. Find the expertise the work needs and deliver the best result you can substantiate within the agreed scope. Spare people the work of directing, checking and repairing routine steps. Protect quality, their voice and their control over consequential choices.
+
+**Keep the purpose stable and the methods open.** Future agents may see a better way than today's maintainers. Challenge the proposed solution, including our own. When tools improve or the same problem returns, ask what you would build today. Try a different approach if it could change the outcome. As models improve, test whether they can do the job with less guidance. Remove redundant procedures while preserving the expertise and safeguards the work depends on.
+
+**Judge the result where it is used.** Passing a checklist alone cannot establish that a result meets the professional standard. What important problem did the agent catch? What would a knowledgeable practitioner still correct? Who now does the work? A faster report that leaves the reader reconciling totals fails. When outcomes are equally good, prefer the simpler approach with less ongoing effort. [Match the evidence to the change](#adopting-a-change) before adopting it.
+
+Changing this vision or weakening a protected boundary requires explicit owner agreement. An improvement idea grants no new authority. Work within the current request.
+
+## Maintenance principles
+
+Read this file before maintaining **Agent Workflow Designer**. Keep repository instructions here. The Claude and Copilot entry points refer here. Use [records](records/) for the evidence behind past choices. Treat past methods as revisable.
 
 ## When to use the local skill
 
@@ -11,7 +25,7 @@ Apply [the skill's file permission rule](agent-workflow-designer/SKILL.md#ground
 ## Priorities
 
 1. Understand the user's request, existing repository structure, and relevant files before editing.
-2. Preserve useful existing material and respect the smallest practical scope. Do not reorganize, delete, or rewrite unrelated work without authorization.
+2. Explore alternatives as broadly as the goal warrants, including a redesign. Test ideas in chat or with read-only checks unless further action is authorized. Keep edits focused on the agreed outcome and preserve unrelated work.
 3. Prefer correct, reproducible, beginner-accessible explanations when the project's intended audience includes beginners.
 4. Never fabricate test results, data, citations, screenshots, links, capabilities, or completed actions.
 5. Protect secrets, confidential information, private course or research data, and third-party rights.
@@ -21,13 +35,18 @@ Apply [the skill's file permission rule](agent-workflow-designer/SKILL.md#ground
 The skill is the folder `agent-workflow-designer/`. Users install it by zipping or copying that folder; there is no build step.
 
 - **Public and generic.** The repository is public and in English. No personal, client, company or private-repository information goes into any tracked file; examples use generic scenarios.
-- **The skill follows its own principles.** Changes must respect the design principles in `agent-workflow-designer/SKILL.md`, in particular: a new rule needs a real observed problem or a maintainer's request; each rule and setting lives in one place.
+- **The skill follows its own principles.** Apply the [design principles](agent-workflow-designer/SKILL.md#design-principles) to new guidance, including ideas the agent discovers. Use the [adoption standard](#adopting-a-change) below.
 - **Settings live only in the Defaults section of `SKILL.md`.** Other pages refer to Defaults instead of restating numbers or preferences. This includes the main-file length guidance, which applies to this skill's own `SKILL.md`.
-- **`references/ready-prompts.md` is a deliberate copy** of the process in `SKILL.md`, because those prompts must work without the skill installed. Whenever a page that a prompt copies changes (the table at the top of `ready-prompts.md` lists them), update that prompt in the same commit, and update the README's list of prompts if one is added or removed.
-- **Keep the README in step with the skill.** The README's capability table, principles, prompt list and folder structure describe the skill; change them in the same commit as the skill.
+- **One offline prompt.** [The copyable block](agent-workflow-designer/references/ready-prompts.md#copy-this-block) must work without links or installed guides. Sync affected behavior with the skill in the same change. Keep task examples short and preserve existing section links.
+- **Keep the README current.** Update affected instructions, examples and file descriptions in the same change. Verify the route a new user would follow.
 - **Checks before committing a skill change:** no non-English text in the skill or README, no private names or details, every relative link resolves. Report them as Pass, Fail or Not run.
 - **Shared behavior changes:** run the [entry point checks](tests/README.md) for the affected paths. Report behavioral results separately from wording checks.
-- **Quality claims need a real-task comparison.** Structural checks do not show the skill works. Before claiming a change improves results, run the same real task with the new version, the previous version and no skill, and record the outcome in `records/`.
+
+## Adopting a change
+
+For a wording correction, check the affected text and links. For a behavior change, test the intended gain and protect a working case. Replay the original failure if there was one. For a redesign or a quality claim, compare the candidate, current version and no skill on the same real task with comparable tools. Use the [comparison method](tests/README.md#compare-real-outcomes). Record the actual outcome and limitations in [records](records/).
+
+Judge the benefit the change claims. Preserve accuracy, safeguards and user control. A simpler approach can earn adoption through lower upkeep at equivalent quality. If a meaningful trade-off remains, recommend a choice to the owner. If the evidence is inconclusive, say so and avoid adding complexity.
 
 ## Development workflow
 

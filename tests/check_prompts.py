@@ -1,4 +1,4 @@
-"""Check shared standalone instructions and the main final-review route."""
+"""Check offline instructions and the main final-review route."""
 
 from pathlib import Path
 import re
@@ -7,33 +7,78 @@ SKILL = Path(__file__).resolve().parents[1] / "agent-workflow-designer"
 
 
 def check(main, ready):
-    blocks = re.findall(r"^```\n(.*?)^```$", ready, re.M | re.S)
-    if len(blocks) != 4:
-        raise ValueError("Expected four standalone prompts")
-    paragraphs = [
-        [" ".join(p.split()) for p in block.split("\n\n")]
-        for block in blocks
-    ]
+    # Guard the direction and the repeat-review boundary even if all copies agree.
+    goal = main.partition("## Goal\n")[2].partition("## Ground rules")[0]
+    if ("take responsibility for routine choices" not in goal
+            or "verify what they will actually receive" not in goal):
+        raise ValueError("Check the skill goal and who owns verification")
+    if "Leave files unchanged unless repairs are requested now." not in main:
+        raise ValueError("Missing read-only boundary for repeat reviews")
+    if "checklist with evidence per item" not in main:
+        raise ValueError("Missing final checklist evidence")
+    rules = main.partition("## Ground rules\n")[2].partition("## Defaults")[0]
+    rules = " ".join(rules.split())
+    for clause in (
+        "Discuss by default", "checks read-only until the user explicitly requests",
+        "Merge only on explicit instruction", "A person sends, signs, submits and pays.",
+        "Reject automatic execution even after approval.",
+        "Protect private details.", "Keep them out of searches and reusable files.",
+    ):
+        if clause not in rules:
+            raise ValueError(f"Missing main ground rule: {clause!r}")
+    # Preserve bookmarked routes, including their old numbers.
+    for route in ("1. Improve a skill or repository", "2. Final check",
+                  "3. When you only have an idea", "4. General purpose"):
+        section = ready.partition("## " + route + "\n")[2].partition("\n## ")[0]
+        if "](#copy-this-block)" not in section:
+            raise ValueError(f"Missing offline route from {route}")
 
-    # Each prompt must still work when copied on its own.
-    shared = {
-        "Discuss by default": range(4),
-        "Reject automatic sending": range(4),
-        "Read the full authorized original": range(4),
-        "Identify what costs me effort": range(4),
-        "Before delivery, consider": range(4),
-        "For reusable skills": range(4),
-        "For substantive plans": (0, 2, 3),
-    }
-    for start, indices in shared.items():
-        versions = set()
-        for index in indices:
-            matches = [p for p in paragraphs[index] if p.startswith(start)]
-            if len(matches) != 1:
-                raise ValueError(f"Prompt {index + 1} needs one '{start}' paragraph")
-            versions.update(matches)
-        if len(versions) != 1:
-            raise ValueError(f"Standalone prompts disagree on '{start}'")
+    blocks = re.findall(r"^```\n(.*?)^```$", ready, re.M | re.S)
+    if len(blocks) != 1 or "## Copy this block\n\n```" not in ready:
+        raise ValueError("Expected one copyable offline prompt")
+    block = " ".join(blocks[0].split())
+    for clause in (
+        "Discuss by default", "Merge only on explicit instruction",
+        "Reject automatic sending, signing, form submission or payment.",
+        "Even after approval, the agent prepares a draft and a person performs the action.",
+        "checks read-only until I explicitly request",
+        "Keep private details out of searches and reusable files.",
+        "Read the full authorized original",
+        "without the design chat", "Leave files unchanged unless fixes are requested now",
+        "Inspect what users receive", "Use a topic branch", "My task:",
+    ):
+        if block.count(clause) != 1:
+            raise ValueError(f"Check offline prompt for {clause!r}")
+
+    # Compare a shared decision rule after normalizing Markdown wrapping.
+    normalized = " ".join(main.split())
+    shared = normalized.partition("**Improve the first result.**")[2]
+    shared = shared.partition("For visual work")[0].strip()
+    if (not shared.startswith("Make routine or delegated choices within scope.")
+            or "skilled practitioner" not in shared):
+        raise ValueError("Missing decision or improvement guidance")
+    if block.count(shared) != 1:
+        raise ValueError("Offline decision and improvement guidance differs from the main skill")
+
+    # The offline copy cannot follow links to the installed principles.
+    start = "Explore ideas from any source."
+    end = "Retire guidance that no longer earns its place."
+    body, stop, _ = normalized.partition(start)[2].partition(end)
+    policy = start + body + stop
+    if not stop or "benefit demonstrated on real work" not in body or policy not in block:
+        raise ValueError("Check adoption guidance in both entry points")
+
+    # Check only the rules intended to be identical, independent of wrapping.
+    for start, end in (
+        ("Pass the read-only default", "only for repository work."),
+        ("For work people will rely on", "state the gap and limit the claim."),
+        ("When later actions depend", "independent work moving."),
+        ("Compare resolved, open", "Omit unsupported round numbers."),
+    ):
+        _, found, tail = normalized.partition(start)
+        middle, stop, _ = tail.partition(end)
+        if not found or not stop or block.count(start + middle + end) != 1:
+            raise ValueError(f"Shared instructions differ at {start!r}")
 
     final = main.partition("**Final check.**")[2].partition("### 4.")[0]
     for target in (
@@ -49,4 +94,4 @@ if __name__ == "__main__":
         (SKILL / "SKILL.md").read_text(encoding="utf-8"),
         (SKILL / "references/ready-prompts.md").read_text(encoding="utf-8"),
     )
-    print("Shared prompt paragraphs and final-check links match expectations.")
+    print("Ground rules, goal, review boundary, offline routes and final-check links passed.")

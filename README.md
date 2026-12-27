@@ -6,6 +6,31 @@ Use it across the AI projects you choose to share. It can coordinate design, qua
 
 **Discussion is the default.** Ask for ideas, show examples or say what feels wrong. Drafts stay in chat and files stay untouched. Choosing “option A” or saying “continue” during discussion keeps you in discussion. Say “apply option A to the template” or “implement phase one” to authorize that work. A local commit does not authorize a push or pull request. Merging requires an explicit instruction. You can narrow or stop work at any time.
 
+The [design vision](AGENTS.md#design-vision) explains what future versions should preserve and what they can rethink.
+
+## Quick start: copy a link
+
+Nothing to install. Copy this block as it is:
+
+```
+Follow this skill for every request in this conversation:
+https://raw.githubusercontent.com/ningzhanglab/Agent-Workflow-Designer/refs/heads/main/agent-workflow-designer/SKILL.md
+
+Read the full current text and the guides it needs using read-only
+access. Summaries and old copies do not count. Keep discussion in chat
+unless I explicitly request file changes or a defined implementation.
+Tell me if anything fails to load.
+```
+
+- **For every chat in a Claude Project:** paste it once into the project instructions. Then type each task in the chat.
+- **For a single chat:** paste it as your first message and add your task below it.
+
+Each new chat fetches the skill again, so you do not update it by hand. Some link tools may still return an old copy; the block asks the AI to tell you when that happens. If the AI loses track in a long chat, say "Follow the skill again from step 1 for this request."
+
+If you pasted an earlier version of this block, replace it. The older link (`/main/` without `refs/heads`) could return an outdated stored copy in some tools.
+
+If your chat cannot open links, paste [the offline prompt](agent-workflow-designer/references/ready-prompts.md#copy-this-block).
+
 ## What it can do
 
 | You have | You get |
@@ -16,7 +41,7 @@ Use it across the AI projects you choose to share. It can coordinate design, qua
 | Inconsistent results | A comparison of the input, draft and delivered result to locate where things went wrong |
 | A layout that feels generic or cluttered | A simple design without the AI-generated feel |
 | A field you don't know well | Checks for overlooked requirements and proven alternatives, with sources for key decisions and limits on unverified advice |
-| Just an idea | A prompt for a one-off task. For larger jobs, a recommended direction, alternatives when useful, a short plan to approve, then a working first version |
+| Just an idea | A prompt for a one-off task. For larger jobs, a recommended direction, alternatives when useful, a short plan and a working first version once authorized |
 | A task you want AI to do well | A ready-to-copy prompt |
 | A recurring job that feels messy | A workflow that accounts for errors, waiting, manual corrections and future changes |
 | A requirement that changed | A check of affected files, existing uses to protect and a recovery plan for risky changes |
@@ -40,54 +65,15 @@ For substantial builds or edits, audits, final checks and readiness questions, l
 - **Trial only** means a limited use works. The reply tells you where to draw the line and what remains uncertain.
 - **Hold** means a required result failed, a critical risk is untested or a safe working path has yet to be shown.
 
-For example, a report workflow tested on sample notes can be tried on more samples. If it mixes two clients' notes, hold it back until that failure is fixed and checked. Reaching the review limit alone never earns a pass.
+For example, a report workflow tested on sample notes can be tried on more samples. If it mixes two clients' notes, hold it back until that failure is fixed and checked. A missing test limits what the agent can claim.
 
 Improvement suggestions use **Must fix**, **Worth doing**, **Later** or **Skip**. These tell you where effort pays off. The verdict tells you whether you can use the current result.
 
-## Principles
+## How the agent works
 
-- **Question the proposed solution.** Expect a comparison with simpler options, including keeping what works. If you challenge a recommendation, the AI checks the evidence and explains why it stands or changes.
-- **Research when it matters.** The AI starts with what you have. When a gap could change the decision, it looks for evidence online if allowed and available. It tells you what it could not verify. A new skill only repeats a lookup when its task needs fresh information.
-- **Protect what works.** Follow a changed rule to its users, test the familiar path and look for obsolete work that can safely go.
-- **Match effort to risk.** Quick opinions stay brief. Explore relevant alternatives before committing to a design. Keep critical checks even on a short request.
-- **Follow the whole job.** Check the sources, people and downstream uses affected by a change. A clearer instruction for a writer may disappear from the report readers see. Consider what happens when volume grows or a shared preference changes.
-- **Count your time too.** A faster draft that leaves you with more manual corrections can be a poor trade. Compare the complete job.
-- **Check proactively.** For important work, seek a fresh review when available and authorized. Report missing evidence and retry real failures after fixing their cause.
-- **Read the full original within scope.** A narrow question needs the complete relevant source and dependencies. A whole review covers the full project. Reuse earlier reading only if it still covers the question and is current.
-- **Follow the current request.** A switch from discussion to "turn that into a prompt" calls for a fresh look at the goal and audience. A later "check again" leaves files unchanged unless you ask for repairs.
-- **Keep design plain.** Visual work is simple and built from your content, without the AI-generated feel. Everything else is up to you.
-- **Less is more.** Combine overlapping guidance before adding a rule for a real need.
-- **Define success early.** Separate requirements from preferences and agree on what to protect. For important or recurring work, check whether a bad result could pass or a good one could fail. Report gaps in the evidence.
-- **Test reusable skills on their own.** Both new builds and reviews check a fresh input without the design conversation. A walkthrough alone leaves independent use unverified. People handle sending messages, signing, submitting forms and paying.
-- **Help with decisions.** Expect one recommendation unless there is a real trade-off or you ask for options. Reusable skills take on routine decisions too. Delegating a choice does not authorize edits.
-- **Look for a better result.** Compare promising alternatives against the same goal. Check the insight in a draft, what readers notice first in a design or how a fix handles a similar failure. Stop when extra work adds little.
-- **Plan by impact.** A one-line change can break another project. Keep the old interface working until the transition is verified. A plan alone includes acceptance checks and stops before edits. Approve the plan once or ask to proceed directly. A new consequential choice still needs a decision.
-- **Avoid repeated work.** Reuse verified results while keeping fact-checks and human decisions.
-- **Quiet checks during editing.** The final check uses your requirements or agreed checklist. It stops when no new important issues appear or the review limit is reached. You get the result first, plus a line or two on what only you can judge and any fixes the AI could not verify.
-- **Judge by results.** Compare the new skill, the previous version and no skill on the same real task.
+It tries the simplest approach and adds guidance only where needed. Your preferences override defaults while permissions and safety limits stay in force. It separates the goal from a suggested solution or a test example. When a professional standard, changing fact or unfamiliar field matters, it checks the evidence and explains any important gaps. It can challenge a first draft, try a different approach and check what the recipient actually gets. New ideas can earn a place through demonstrated value even before anything breaks. A simple request stays simple.
 
-## Quick start: copy a link
-
-Nothing to install. Copy this block as it is:
-
-```
-Follow this skill for every request in this conversation:
-https://raw.githubusercontent.com/ningzhanglab/Agent-Workflow-Designer/refs/heads/main/agent-workflow-designer/SKILL.md
-
-Read the full current text and the guides it needs using read-only
-access. Summaries and old copies do not count. Keep discussion in chat
-unless I explicitly request file changes or a defined implementation.
-Tell me if anything fails to load.
-```
-
-- **For every chat in a Claude Project:** paste it once into the project instructions. Then type each task in the chat.
-- **For a single chat:** paste it as your first message and add your task below it.
-
-Each new chat fetches the skill again, so you do not update it by hand. Some link tools may still return an old copy; the block asks the AI to tell you when that happens. If the AI loses track in a long chat, say "Follow the skill again from step 1 for this request."
-
-If you pasted an earlier version of this block, replace it. The older link (`/main/` without `refs/heads`) could return an outdated stored copy in some tools.
-
-If your chat cannot open links, paste [prompt 4](agent-workflow-designer/references/ready-prompts.md#4-general-purpose).
+For example, a faster weekly report can leave you doing the reconciliation. The agent checks who resolves discrepancies and whether the totals can be trusted before calling that a gain. When possible, it tests a reusable solution on a real case that did not shape the design.
 
 ## Install instead (optional)
 
@@ -106,12 +92,7 @@ Then just say something like "I have an idea…" or "help me improve this skill"
 
 ## No skill? Use a prompt
 
-For everyday use without links or installation, copy prompt 4. For repository edits, choose a tool with file access. See [ready-prompts.md](agent-workflow-designer/references/ready-prompts.md).
-
-1. Improve a skill or repository
-2. Final check: a complete, finite check instead of asking "check again" over and over
-3. When you only have an idea
-4. General purpose, including cross-project planning, checks and handoffs
+Copy [one self-contained prompt](agent-workflow-designer/references/ready-prompts.md#copy-this-block) and add your request. The same block handles a review, a final check, a rough idea or a general task. The four original links now lead to examples or directions for that block. Use a tool with file access for edits.
 
 ## Structure
 
@@ -126,7 +107,7 @@ agent-workflow-designer/
     skill-repo.md          Skill and repository structure
     research.md            Finding evidence and deciding what to check again
     review.md              Examples, feedback, acceptance criteria and redesign
-    ready-prompts.md       Prompts to copy and paste
+    ready-prompts.md       One offline prompt and task examples
 ```
 
 ## Contributing

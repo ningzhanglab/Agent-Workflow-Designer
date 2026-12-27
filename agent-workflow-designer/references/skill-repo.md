@@ -15,13 +15,13 @@ What follows fills the gaps in whatever structure the user already has.
 
 A small skill needs only `SKILL.md`. Add pages under `references/` when the main file can no longer hold everything, and link each one from `SKILL.md` so the AI knows when to open it.
 
-For a skill that depends on changing facts, decide [what to check again at runtime](research.md#what-the-resulting-skill-needs). Keep one-time design research out of routine runs.
+For a skill that depends on changing facts, decide [what to check again at runtime](research.md#what-the-resulting-skill-needs). Carry forward verified knowledge, pitfalls, interpretation and worked examples that change the outcome. Keep the research diary out. Identify sources and refresh triggers for facts that can change.
 
 ## Make checks work without the design conversation
 
-Give each skill the routine decisions it can safely make. Identify a failure a novice might overlook and how the skill can prevent or resolve it. Keep the designer's planning process out of everyday runs.
+Give each skill the routine decisions it can safely make. Identify a failure a novice might overlook and how the skill can prevent or resolve it. Define quality in the field's own terms at the step that creates the result. A writer might protect a distinctive voice while checking evidence. An importer might preserve each valid record while isolating broken ones. Choose a test that exposes a convincing mistake. Fit this into the existing skill without adding routine planning or mandatory sections.
 
-Check new and existing skills at the step that produces the result. Specify what to compare it against, how to handle failures and recheck corrections, and when to involve a person. Apply the human handoffs in SKILL.md step 3.
+Check new and existing skills at the step that produces the result. Specify what to compare it against, how to handle failures and recheck corrections, and when to involve a person. Apply SKILL.md ground rule 5.
 
 Try a fresh input using only the skill and its declared resources. Withhold the design chat, including examples and formats given only there. Check the actual output. A walkthrough can expose a missing dependency. If an independent run is unavailable, mark it unverified.
 
@@ -49,10 +49,10 @@ description: "Turn transcripts into meeting notes. Use when asked: Summarize thi
 # <Name>
 
 ## What it does
-<two or three sentences: who it is for, what problem it solves, what good looks like>
+<two or three sentences: who it is for, what problem it solves, what good looks like, one example with its expected result>
 
 ## Ground rules
-<Core limits and reasons. For file-capable agents, include the discussion boundary from SKILL.md ground rule 4 in full.>
+<Core limits and reasons. For file editing include the read-only default and scope limits from ground rule 4. Add its Git restrictions only for repository work.>
 
 ## Defaults
 <adjustable preferences: language, length, format, where files go. What the user says wins>
@@ -62,7 +62,7 @@ description: "Turn transcripts into meeting notes. Use when asked: Summarize thi
 |---|---|---|
 
 ## Steps
-<4 to 6 steps including output checks and failure handling. Pause for key decisions on big jobs.>
+<Use the fewest steps that cover the work, output checks and failure handling. Keep required approvals and consequential decisions with the user.>
 
 ## Deliver
 <what to hand over and what to report at the end>
@@ -87,11 +87,13 @@ records/         Detailed records of major decisions and evaluations (big events
 <skill or content folders>/
 ```
 
-`AGENTS.md` should state:
+For projects with ongoing maintenance, open `AGENTS.md` with the outcome to preserve, who depends on it and how to tell whether a replacement method still delivers it without shifting work to the user. For a standalone skill, use "What it does" instead. Use the project's own language. For example, a meeting summary should help colleagues act on confirmed decisions. Test a suggestion that was discussed but never approved.
+
+`AGENTS.md` should also state:
 
 - What belongs in the repository and what does not (e.g. client data and passwords are never committed)
 - How changes are made: say what will change, how to check it, how to record it
-- The bar for a new rule: a real observed problem or a new requirement from the user
+- When to adopt guidance under the [design principles](../SKILL.md#design-principles), including improvements demonstrated before anything breaks
 - Ground rules that must not be weakened
 
 ## Check the entry points people use
@@ -111,4 +113,4 @@ For a shared change or a portfolio review, follow [continuity.md](continuity.md)
 Beyond the design principles in SKILL.md, two concrete habits:
 
 - When the main file grows, first see what can be cut; move to its own page only what cannot be cut and is not needed by every request.
-- For every new rule, name the real problem it answers where the change is recorded (the commit message, or CHANGELOG when users will notice), so a later review knows whether it can go.
+- Where the change is recorded, name the need or demonstrated benefit and what would make the guidance unnecessary. Use the existing record for the change.
