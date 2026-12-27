@@ -1,6 +1,6 @@
 # Reviewing an existing prompt, skill or repository
 
-Goal: find what makes results worse or work slower, find what would make them better even where nothing is broken, and propose a redesign. With the user's permission the original design may be changed substantially, but explain why, and keep the preferences the user has explicitly asked for.
+Identify what is worth changing and what should be preserved. Consider a redesign if it could materially improve the outcome. Explain the trade-off and respect the user's preferences and scope.
 
 ## What to look at
 
@@ -68,14 +68,7 @@ For example, if a missing field breaks an import, try a field of the wrong type 
 
 Use SKILL.md step 1 to distinguish a factual question from an audit. For an audit alone, give the step 4 readiness verdict, the main reason and all findings with evidence, effects and suggested fixes. Report coverage limits and stop.
 
-For small edits as defined in Defaults, give the fixed version first and briefly explain what changed. For big reviews use the items below to prepare the plan and delivery. Keep details in the files when editing. Surface decisions and material risks unless the user requests the full review.
-
-1. **One-sentence verdict**: the biggest problem right now.
-2. **Problem table**: problem | evidence | effect | suggestion. Order by impact as in Defaults.
-3. **Improvements**, only if any are worth the user's attention: changes worth making even though nothing is broken, such as a better structure, faster or cheaper runs, or what a well-made comparable project does (only ones you have checked). For each: the expected gain, the cost, and whether real use has shown the need; an improvement no one has needed yet is labelled as such. Describe each by what the user gets (better results, less work), not by how it works. How many: see Defaults.
-4. **Redesign options**: compare a focused change with a redesign when a different structure could materially improve the result. Recommend the simplest option supported by evidence. Say which improvements each includes.
-5. **The revised version**: follow the approval decision in SKILL.md step 2. When there are many changes, include a summary of what was removed, merged, moved and added.
-6. **Evidence**: report the real-task checks from SKILL.md step 3, any gaps and what would change the verdict.
+For requested edits, follow SKILL.md steps 2 through 4. For larger reviews, group findings by impact and connect the evidence to what the recipient experiences. Distinguish observed problems from untested opportunities. Compare the costs and benefits of a targeted change, a redesign or leaving things alone when the choice matters. Recommend the best supported option.
 
 ## Take care
 

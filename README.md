@@ -71,6 +71,8 @@ The designer starts with the simplest approach that could work. It handles routi
 
 **Before recommending a change**, it compares the proposal with keeping the current result. If a team deliberately removed a layout manual, a missing manual alone gives no reason to restore it. If phone readers now miss a venue change, the designer should inspect the notice at phone size and check that a fix preserves the desktop version.
 
+**When choosing a design**, the agent checks what an experienced practitioner would do differently and which technical approach fits the work. For instance, a print shop can prevent an outdated proof from reaching the press by checking the queued file against the approved copy for that order. A second proof on another paper may be exactly what the customer ordered.
+
 **For a reusable skill**, it checks what someone can produce without the original design conversation. For example, a meeting summary should distinguish a proposed launch date from one the team approved. The designer compares the summary with a direct attempt and checks how much work the reader still has to do. If an independent trial is unavailable, it reports that gap.
 
 See the [design vision](AGENTS.md#design-vision), [test scenarios](tests/README.md#behavior-trials) and [comparison method](tests/README.md#compare-real-outcomes). The scenarios describe expected behavior. [Evaluation records](records/README.md) document what was actually tested and the limits of the results.
