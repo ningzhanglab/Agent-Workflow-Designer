@@ -72,6 +72,18 @@ class PromptChecks(unittest.TestCase):
                     with self.assertRaises(ValueError):
                         check(*((changed, READY) if entry == "main" else (MAIN, changed)))
 
+    def test_hold_and_human_actions(self):
+        for entry, content, phrase in (
+            ("main", MAIN, "a critical risk is untested"),
+            ("offline", READY, "unchecked critical risks"),
+            ("offline", READY, "Keep these actions with a person in every instruction you design"),
+        ):
+            with self.subTest(entry=entry, phrase=phrase):
+                changed, count = re.subn(r"\s+".join(map(re.escape, phrase.split())), "", content)
+                self.assertEqual(count, 1)
+                with self.assertRaises(ValueError):
+                    check(*((changed, READY) if entry == "main" else (MAIN, changed)))
+
     def test_editable_guidance(self):
         main = re.sub(r"## Goal.*?## Ground rules",
                       "## Goal\n\nOwn routine choices and check delivered work.\n\n## Ground rules",

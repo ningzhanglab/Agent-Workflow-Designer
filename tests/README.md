@@ -6,6 +6,8 @@ Run `python3 tests/test_prompts.py` to test the checker itself. The in-memory ed
 
 ## Compare real outcomes
 
+Start with the [five core tasks](core-tasks.md) so results stay comparable between changes. Add a task that targets the change when they do not cover it.
+
 For a redesign or a quality claim, pin the versions and choose tasks that could distinguish them. Include an actual user task. Define success and unacceptable losses before seeing answers. Reserve fresh inputs or known answers. Use a fresh session per task and condition with comparable tools. Give each the same request and room to investigate and revise. Apply only limits the task itself needs. For redesign comparisons run each condition at least twice, retaining contrary results. Include a direct attempt at the end task when a generated tool might be unnecessary.
 
 Compare the candidate, current release and no skill. Judge the finished work without version labels. For generated skills or prompts, run the output on unseen inputs without the design chat. Distinguish a better outcome from merely running extra steps. When later work depends on earlier results, test the next use with updated records. Verify factual exceptions against primary sources or direct tests. Keep subjective preferences separate. Note who caught a problem, made a decision or had to redo work. Report missing measurements. Recheck affected tasks after changes and identify exactly which version each result covers.

@@ -1,6 +1,6 @@
 # Designing a framework from just an idea
 
-A short request may call for a direct answer, a prompt or a reusable system. Respect the requested form. When it is open, start with the simplest approach that could meet the need.
+A short request may call for a direct answer, a prompt or a reusable system. Respect the requested form. When it is open, choose the simplest approach that meets the standard the work needs.
 
 ## Step 1: Check what already exists
 
@@ -8,11 +8,11 @@ Use available examples and authorized sources to infer the intended result. Chec
 
 ## Step 2: Clarify what matters
 
-[Learn from examples](review.md#learn-from-examples-and-feedback). Infer audience, purpose, output and frequency where possible. Ask only about unresolved choices that would change the result, following Defaults.
+Start with the expert's first decisions from SKILL.md step 2. They show which questions matter. [Learn from examples](review.md#learn-from-examples-and-feedback). Infer audience, purpose, output and frequency where possible. Ask only about unresolved choices that would change the result, following Defaults.
 
 ## Step 3: Recommend a direction
 
-What would someone experienced in this field check before proceeding? Use [research.md](research.md) when evidence could change the choice. Compare plausible approaches on the same case. Surface only trade-offs the user needs to decide.
+Use [research.md](research.md) when evidence could change the choice. Compare plausible approaches on the same case. Surface only trade-offs the user needs to decide.
 
 ## Step 4: A short plan, then the framework behind it
 
