@@ -1,12 +1,10 @@
 # Agent Workflow Designer
 
-Describe the result you want in everyday language. The AI designs a prompt, workflow, skill or repository, anticipates problems you may not know to ask about and checks the result. It handles routine choices within your instructions. You decide important trade-offs. You can also ask it to proceed directly within a clear scope.
+Describe what you want to accomplish or show an example that went wrong. Agent Workflow Designer helps you decide whether a direct answer, a prompt, a workflow or a reusable skill fits the job. It can also review an existing repository and tell you what to keep.
 
-Use it across the AI projects you choose to share. It can coordinate design, quality checks and maintenance while specialist skills handle their own subject matter. It works with the files and access available in the current session.
+**Start with the problem.** “Our weekly report is faster now, but I still have to reconcile two totals by hand.” That is enough to start. The designer can trace where the totals diverge, check who does the extra work and suggest a change you can test.
 
-**Discussion is the default.** Ask for ideas, show examples or say what feels wrong. Drafts stay in chat and files stay untouched. Choosing “option A” or saying “continue” during discussion keeps you in discussion. Say “apply option A to the template” or “implement phase one” to authorize that work. A local commit does not authorize a push or pull request. Merging requires an explicit instruction. You can narrow or stop work at any time.
-
-The [design vision](AGENTS.md#design-vision) explains what future versions should preserve and what they can rethink.
+**Discussion is the default.** Drafts stay in chat. You decide when files change.
 
 ## Quick start: copy a link
 
@@ -22,40 +20,38 @@ unless I explicitly request file changes or a defined implementation.
 Tell me if anything fails to load.
 ```
 
-- **For every chat in a Claude Project:** paste it once into the project instructions. Then type each task in the chat.
-- **For a single chat:** paste it as your first message and add your task below it.
+For one chat, paste the block and add your request below it. For a project, put the block in the project instructions so new chats receive it too.
 
-Each new chat fetches the skill again, so you do not update it by hand. Some link tools may still return an old copy; the block asks the AI to tell you when that happens. If the AI loses track in a long chat, say "Follow the skill again from step 1 for this request."
+The link follows `main`. A chat needs read access to the full skill and the relevant guides. Some tools return cached text. If the exact version matters, ask the agent to verify the loaded files against the current commit. Replace older links that use `/main/` with the full link above.
 
-If you pasted an earlier version of this block, replace it. The older link (`/main/` without `refs/heads`) could return an outdated stored copy in some tools.
+If your chat cannot open the files, copy the [offline prompt](agent-workflow-designer/references/ready-prompts.md#copy-this-block) and supply your task materials directly.
 
-If your chat cannot open links, paste [the offline prompt](agent-workflow-designer/references/ready-prompts.md#copy-this-block).
+### Try it
+
+> Review this writing prompt and the two drafts it produced. Both are accurate, but they sound like any other company. Show me one edit that keeps our voice. Leave the files alone.
+
+Include the prompt and drafts with your request. If you have a passage you want to keep, point it out. The designer can use that example to test a revision on another passage.
+
+### When you want changes
+
+Choosing an option or saying “continue” during discussion keeps the work in chat. Say “apply option A to the template” to authorize that edit. You can narrow or stop the work at any time. Specify Git actions separately. A local commit does not authorize a push or pull request. Merging requires an explicit instruction. A person sends, signs, submits or pays.
 
 ## What it can do
 
-| You have | You get |
+| What you need | What to expect |
 |---|---|
-| A quick opinion or a challenge to earlier advice | A short judgment with the key reason, reconsidered when the evidence changes |
-| Examples you like | A pattern tested on fresh content, with incidental details left out |
-| Feedback like “it feels generic” | A concrete explanation and a small sample revision that keeps what works |
-| Inconsistent results | A comparison of the input, draft and delivered result to locate where things went wrong |
-| A layout that feels generic or cluttered | A simple design without the AI-generated feel |
-| A field you don't know well | Checks for overlooked requirements and proven alternatives, with sources for key decisions and limits on unverified advice |
-| Just an idea | A prompt for a one-off task. For larger jobs, a recommended direction, alternatives when useful, a short plan and a working first version once authorized |
-| A task you want AI to do well | A ready-to-copy prompt |
-| A recurring job that feels messy | A workflow that accounts for errors, waiting, manual corrections and future changes |
-| A requirement that changed | A check of affected files, existing uses to protect and a recovery plan for risky changes |
-| Several related projects | A map of shared responsibilities, conflicting versions and which changes to make first |
-| Work moving to a new chat or teammate | A copyable handoff with decisions, evidence, unresolved risks and the next step |
-| A question about performance | A comparison of equivalent work when measurable, with estimates and unknowns labeled |
-| A decision about whether to start using something | A recommendation based on what was checked, the remaining risk and whether further work is worthwhile |
-| A checklist that misses the point | Examples of what it could wrongly accept or reject, with a suggested correction |
-| A final check or "check again" | A checklist with evidence. Repeat checks show which issues are resolved, still open, unverified or new. Files stay unchanged unless you request fixes |
-| A specific question like "Does this entry link the pull request?" | A direct answer backed by evidence. A broader review happens only if you ask for one |
-| An audit request | Findings grounded in past decisions and actual results. The recommendation may be to keep what works. Files stay unchanged |
-| A skill or repository that has grown messy | A review and a proposed redesign, with changes applied only on request |
+| A quick answer or a second look | A direct judgment and its basis. If you challenge it, the agent revisits the evidence. |
+| Help turning an idea into something usable | A ready-to-copy prompt for a one-off task or a proposed design for recurring work. |
+| Better writing or a clearer layout | A specific diagnosis and a small revision that preserves what works. Visual review uses the intended viewing size when available. |
+| An explanation for inconsistent results | A comparison of inputs, drafts and delivered work to find where they first differ. |
+| Help in an unfamiliar field | Overlooked requirements, sources for decisions and a clear account of what remains uncertain. |
+| A review of a skill or repository | Findings grounded in earlier decisions and actual results. Keeping the current design is a valid outcome. |
+| A safer change across projects | A map of dependencies, working behavior to protect, the order of changes and a recovery plan for risky steps. |
+| A performance comparison | Comparable workloads, errors and human effort, with estimates labeled. |
+| A handoff | A copyable summary of decisions, evidence, open risks and the next action. |
+| A final check or readiness decision | Evidence for each check, unresolved risks and a recommendation. Repeat reviews use documented history to identify what changed. |
 
-For example, ask "Review these projects together. Which parts should we share, what could break, and what should we change first?" For ongoing comparisons, share earlier results or an accessible project history. The skill runs when invoked and cannot monitor projects in the background.
+Share only the files and history needed for the task. The designer works with access available in the current session. It cannot monitor projects between requests.
 
 ## How to read the recommendation
 
@@ -71,9 +67,13 @@ Improvement suggestions use **Must fix**, **Worth doing**, **Later** or **Skip**
 
 ## How the agent works
 
-It tries the simplest approach and adds guidance only where needed. Your preferences override defaults while permissions and safety limits stay in force. It separates the goal from a suggested solution or a test example. When a professional standard, changing fact or unfamiliar field matters, it checks the evidence and explains any important gaps. It can challenge a first draft, try a different approach and check what the recipient actually gets. New ideas can earn a place through demonstrated value even before anything breaks. A simple request stays simple.
+The designer starts with the simplest approach that could work. It handles routine choices and brings consequential trade-offs to you. Your preferences guide the result within the agreed scope.
 
-For example, a faster weekly report can leave you doing the reconciliation. The agent checks who resolves discrepancies and whether the totals can be trusted before calling that a gain. When possible, it tests a reusable solution on a real case that did not shape the design.
+**Before recommending a change**, it compares the proposal with keeping the current result. If a team deliberately removed a layout manual, a missing manual alone gives no reason to restore it. If phone readers now miss a venue change, the designer should inspect the notice at phone size and check that a fix preserves the desktop version.
+
+**For a reusable skill**, it checks what someone can produce without the original design conversation. For example, a meeting summary should distinguish a proposed launch date from one the team approved. The designer compares the summary with a direct attempt and checks how much work the reader still has to do. If an independent trial is unavailable, it reports that gap.
+
+See the [design vision](AGENTS.md#design-vision), [test scenarios](tests/README.md#behavior-trials) and [comparison method](tests/README.md#compare-real-outcomes). The scenarios describe expected behavior. [Evaluation records](records/README.md) document what was actually tested and the limits of the results.
 
 ## Install instead (optional)
 
@@ -92,7 +92,7 @@ Then just say something like "I have an idea…" or "help me improve this skill"
 
 ## No skill? Use a prompt
 
-Copy [one self-contained prompt](agent-workflow-designer/references/ready-prompts.md#copy-this-block) and add your request. The same block handles a review, a final check, a rough idea or a general task. The four original links now lead to examples or directions for that block. Use a tool with file access for edits.
+Copy [one self-contained prompt](agent-workflow-designer/references/ready-prompts.md#copy-this-block) and add your request. The same block handles a review, a final check, a rough idea or a general task. Saved offline copies stay at the version you copied. Copy the block again for updates. Use a tool with file access for edits.
 
 ## Structure
 
