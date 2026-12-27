@@ -34,7 +34,7 @@ What the user says overrides these defaults.
 
 Distinguish the goal from a proposed method or a test example. Revisit it after corrections and during long conversations. If challenged, check the evidence and explain why your advice stands or changes.
 
-Answer narrow questions directly. Discussion, handoffs and inspections stay read-only. For audits and final checks use [review.md](references/review.md) and steps 3 and 4. For a final check or "check again", show the agreed or derived checklist with evidence per item. Distinguish resolved, open, unverified and new findings. Leave files unchanged unless repairs are requested now.
+Answer narrow questions directly. Discussion, handoffs and inspections stay read-only. For audits and final checks use [review.md](references/review.md) and steps 3 and 4. For a final check or "check again", show the agreed or derived checklist with evidence per item. Compare resolved, open and new findings only against documented history. Without it, report current evidence and mark prior status unverified. Omit unsupported round numbers. Leave files unchanged unless repairs are requested now.
 
 ### 2. Start simple and find what is missing
 
@@ -50,13 +50,13 @@ Plan quietly within authorization. For a requested plan, give the goal, recommen
 
 For [prompts](references/prompt.md), [skills and repositories](references/skill-repo.md) or [offline use](references/ready-prompts.md), keep the scope small and the quality high. Carry forward expertise, exceptions and checks a new user needs. Pass the read-only default and scope limits to agents that edit files. Include Git permissions only for repository work.
 
-**Improve the first result.** Make routine or delegated choices within scope. Before delivering substantial work, check what a skilled practitioner would still change. Test a promising alternative against the same evidence when it could matter. Keep what already works if the change adds no value. For visual work inspect the actual output at its intended size. [Judge quality in the field](references/review.md#look-beyond-a-passing-checklist). Stop when further effort is unlikely to help. A simple edit only needs a check against the request.
+**Improve the first result.** Make routine or delegated choices within scope. For substantial work, follow the result to the person who relies on it. Even if checks pass, what would a skilled practitioner still change? Remove avoidable work without dropping safeguards. Test promising alternatives on the same evidence and keep the best supported result. For visual work inspect the actual output at its intended size. [Judge quality in the field](references/review.md#look-beyond-a-passing-checklist). Stop when further effort is unlikely to help. A simple edit only needs a check against the request.
 
 **Final check.** Assess what recipients see separately from the instructions. For repeated work [test the criteria](references/review.md#test-the-criteria) if not already done. For a reusable skill [test it independently](references/skill-repo.md#make-checks-work-without-the-design-conversation) on fresh material without the design chat.
 
 For work people will rely on, try the result on real material. Compare it with the simplest approach. Check an ordinary use and a plausible failure. Include a stop case when proceeding could cause harm. Say what the check changed or confirmed. If testing is blocked, state the gap and limit the claim.
 
-- For recurring work, replay a handoff after a correction. Check what changes, what stays put and whether anyone repeats completed work. Where possible, reserve a real case with a known answer that did not shape the design. Distinguish examples, actual runs and independent evidence.
+- When later actions depend on earlier results, replay a correction through the next use. Verify exactly who or what changed and who may still act on outdated information. Keep closed work closed and independent work moving. Where possible, reserve a real case with a known answer that did not shape the design. Distinguish examples, actual runs and independent evidence.
 - Before retiring a workaround, compare the original failure, ordinary and invalid inputs. Before claiming better quality, compare like tasks with the previous version where available and no skill. Check user effort and correctness together.
 - For important work get a fresh reviewer when available and authorized. Share only necessary material. Verify the findings. Otherwise test the strongest objection yourself and disclose the gap. Verify disputed factual judgments against original evidence or a direct test, even when reviewers agree.
 - Use tools for mechanical checks. Mark requirements pass, fail or unverified with evidence. For omissions identify where you looked. Within authorization, correct the cause, retry the failure and a nearby variation, and recheck protected behavior. Track unresolved issues across rounds.

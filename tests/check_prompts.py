@@ -16,6 +16,16 @@ def check(main, ready):
         raise ValueError("Missing read-only boundary for repeat reviews")
     if "checklist with evidence per item" not in main:
         raise ValueError("Missing final checklist evidence")
+    rules = main.partition("## Ground rules\n")[2].partition("## Defaults")[0]
+    rules = " ".join(rules.split())
+    for clause in (
+        "Discuss by default", "checks read-only until the user explicitly requests",
+        "Merge only on explicit instruction", "A person sends, signs, submits and pays.",
+        "Reject automatic execution even after approval.",
+        "Protect private details.", "Keep them out of searches and reusable files.",
+    ):
+        if clause not in rules:
+            raise ValueError(f"Missing main ground rule: {clause!r}")
     # Preserve bookmarked routes, including their old numbers.
     for route in ("1. Improve a skill or repository", "2. Final check",
                   "3. When you only have an idea", "4. General purpose"):
@@ -29,7 +39,11 @@ def check(main, ready):
     block = " ".join(blocks[0].split())
     for clause in (
         "Discuss by default", "Merge only on explicit instruction",
-        "Reject automatic sending", "Read the full authorized original",
+        "Reject automatic sending, signing, form submission or payment.",
+        "Even after approval, the agent prepares a draft and a person performs the action.",
+        "checks read-only until I explicitly request",
+        "Keep private details out of searches and reusable files.",
+        "Read the full authorized original",
         "without the design chat", "Leave files unchanged unless fixes are requested now",
         "Inspect what users receive", "Use a topic branch", "My task:",
     ):
@@ -58,7 +72,8 @@ def check(main, ready):
     for start, end in (
         ("Pass the read-only default", "only for repository work."),
         ("For work people will rely on", "state the gap and limit the claim."),
-        ("For recurring work, replay", "repeats completed work."),
+        ("When later actions depend", "independent work moving."),
+        ("Compare resolved, open", "Omit unsupported round numbers."),
     ):
         _, found, tail = normalized.partition(start)
         middle, stop, _ = tail.partition(end)
@@ -79,4 +94,4 @@ if __name__ == "__main__":
         (SKILL / "SKILL.md").read_text(encoding="utf-8"),
         (SKILL / "references/ready-prompts.md").read_text(encoding="utf-8"),
     )
-    print("Goal, review boundary, offline routes and final-check links match expectations.")
+    print("Ground rules, goal, review boundary, offline routes and final-check links passed.")
