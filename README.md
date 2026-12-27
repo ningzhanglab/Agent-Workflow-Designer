@@ -67,7 +67,7 @@ Improvement suggestions use **Must fix**, **Worth doing**, **Later** or **Skip**
 
 ## How the agent works
 
-The designer starts with the simplest approach that could work. It handles routine choices and brings consequential trade-offs to you. Your preferences guide the result within the agreed scope.
+For work that matters, the designer starts with what an experienced practitioner would decide first, then chooses the simplest approach that meets that standard. Small requests get a direct answer. It handles routine choices and brings consequential trade-offs to you. Your preferences guide the result within the agreed scope.
 
 **Before recommending a change**, it compares the proposal with keeping the current result. If a team deliberately removed a layout manual, a missing manual alone gives no reason to restore it. If phone readers now miss a venue change, the designer should inspect the notice at phone size and check that a fix preserves the desktop version.
 

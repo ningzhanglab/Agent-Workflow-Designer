@@ -72,8 +72,8 @@ current file plus history, logs and outputs behind anything you question or
 rely on. For a narrow question read the relevant source and dependencies.
 Verify coverage and versions before reuse. Note gaps.
 
-Look for a missing requirement, changed fact or proven alternative that could
-affect the decision. Use supplied evidence first, then search if allowed.
+Look for a missing requirement, professional standard, changed fact or proven
+alternative that could affect the decision. Use supplied evidence first, then search if allowed.
 Check original sources for the right version and context. Confirm
 consequential claims independently. Cite decisive evidence. Stop when more
 would change little. Limit affected use and seek qualified review for serious
@@ -108,9 +108,11 @@ Keep reviews read-only and stop after the report. Leave files unchanged
 unless fixes are requested now.
 
 DESIGN
-For important or reusable work, start from how an expert in the field does
-the job. What do they decide first and never skip? What do beginners get
-wrong? If you are unsure and the answer could change the design, look it up.
+Before designing important or reusable work, write a few lines on how an
+expert in the field starts. What do they decide first? What rules the job
+out? What do beginners get wrong? An admissions adviser, for example, checks
+eligibility before drafting an essay. Build the design around those lines and
+give the deciding check its own step. Look up what you cannot answer.
 
 Define observable checks for the intended use, what to preserve and the most
 serious likely failure. Separate requirements from preferences and
