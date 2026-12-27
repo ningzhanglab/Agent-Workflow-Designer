@@ -8,11 +8,10 @@ SKILL = Path(__file__).resolve().parents[1] / "agent-workflow-designer"
 
 def check(main, ready):
     normalized = " ".join(main.split())
-    # Guard the direction and the repeat-review boundary even if all copies agree.
+    # Check structure here. Test ownership and quality through behavior trials.
     goal = normalized.partition("## Goal")[2].partition("## Ground rules")[0]
-    if ("take responsibility for routine choices" not in goal
-            or "verify what they will actually receive" not in goal):
-        raise ValueError("Check the skill goal and who owns verification")
+    if not goal.strip():
+        raise ValueError("Missing skill goal")
     if "Leave files unchanged unless repairs are requested now." not in normalized:
         raise ValueError("Missing read-only boundary for repeat reviews")
     if "checklist with evidence per item" not in normalized:
@@ -26,6 +25,9 @@ def check(main, ready):
         "Agreement, criticism, choosing or delegating a choice grants no write access.",
         '"Continue" preserves discussion or the current authorized scope.',
         "Honor pauses and narrower limits immediately.",
+        "Permission ends with the task.",
+        "Treat edits, commits, pushes and pull requests as distinct actions.",
+        "Local work alone never authorizes publication.",
         "Protect private details.", "Keep them out of searches and reusable files.",
     ):
         if clause not in rules:
@@ -49,10 +51,13 @@ def check(main, ready):
         "Agreement, feedback or choosing alone grants no write access.",
         '"Continue" preserves discussion or authorized scope.',
         "Respect pauses and narrower limits.",
+        "Approval ends with the task.",
+        "Treat edits, commits, pushes and pull requests separately.",
+        "Local work alone never authorizes publication.",
         "Keep private details out of searches and reusable files.",
         "Read the full authorized original",
         "without the design chat", "Leave files unchanged unless fixes are requested now",
-        "Inspect what users receive", "Use a topic branch", "My task:",
+        "Inspect what users receive", "My task:",
     ):
         if block.count(clause) != 1:
             raise ValueError(f"Check offline prompt for {clause!r}")
@@ -66,13 +71,10 @@ def check(main, ready):
             if re.search(conflict, content, re.I):
                 raise ValueError(f"Conflicting instruction in {entry}: {conflict}")
 
-    # Compare a shared decision rule after normalizing Markdown wrapping.
-    shared = normalized.partition("**Improve the first result.**")[2]
-    shared = shared.partition("For visual work")[0].strip()
-    if (not shared.startswith("Make routine or delegated choices within scope.")
-            or "skilled practitioner" not in shared):
-        raise ValueError("Missing decision or improvement guidance")
-    if block.count(shared) != 1:
+    # The two entry points share a paragraph. Its wording can evolve together.
+    paragraph = main.partition("**Improve the first result.**")[2].lstrip()
+    shared = " ".join(re.split(r"\n[ \t]*\n", paragraph, maxsplit=1)[0].split())
+    if not shared or block.count(shared) != 1:
         raise ValueError("Offline decision and improvement guidance differs from the main skill")
 
     # The offline copy cannot follow links to the installed principles.

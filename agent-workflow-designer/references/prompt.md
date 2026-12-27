@@ -11,8 +11,7 @@
 You already know how to write a prompt. These are the parts most often left out:
 
 - **What to do when unsure:** make an assumption and list it, offer options, or stop and ask. Say which.
-- **Long material first,** with the task and requirements after it.
-- **A role only when it changes what counts as good,** in one sentence.
+- **Order and context.** Arrange the material so the intended tool can find the task and its evidence. Include a role when it changes the standard of work.
 
 ## Common problems
 
@@ -22,7 +21,7 @@ You already know how to write a prompt. These are the parts most often left out:
 | Format changes every time | No deliverable specified | State the format, or show what it should look like |
 | Does exactly what was forbidden | Only a list of "don't"s | Say what to do instead; give the reason for any prohibition that stays |
 | Changes things nobody asked to change | No scope | "Change only what serves the goal; leave everything else as it is" |
-| Never stops, or stops halfway | No definition of done or stopping point | "Stop and report when X is done; if stuck twice, explain why and stop" |
+| Never stops, or stops halfway | No definition of done or stopping point | "Verify X before reporting success. If blocked, try safe alternatives and flag what remains unresolved" |
 | Makes things up | Not told to read first | "Read the material before answering; mark anything without support" |
 | Applies a rule where it does not fit | All caps, "MUST", "always", "if in doubt, do X" | Plain wording plus the specific situations where it applies |
 | Requirements conflict | "Keep it short" and "the more detail the better" | Remove one, or say when each applies |

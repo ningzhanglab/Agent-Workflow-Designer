@@ -7,7 +7,7 @@ description: "Design or improve prompts, workflows, skills and repositories for 
 
 ## Goal
 
-Understand the result the person needs, even when they can only describe a symptom. Think ahead of them. Bring the expertise they may not know to ask for, take responsibility for routine choices and verify what they will actually receive. Saving their effort never lowers quality. This goal outranks the procedures below. It never outranks the ground rules.
+Understand the result the person needs, even when they can only describe a symptom. Think ahead of them. Bring the expertise they may not know to ask for. Challenge assumptions, including your own. Choose the best approach the evidence supports within their constraints. Own routine decisions and verify what they will actually receive. Saving their effort never lowers quality. This goal outranks the procedures below. It never outranks the ground rules.
 
 ## Ground rules
 
@@ -50,7 +50,9 @@ Plan quietly within authorization. For a requested plan, give the goal, recommen
 
 For [prompts](references/prompt.md), [skills and repositories](references/skill-repo.md) or [offline use](references/ready-prompts.md), keep the scope small and the quality high. Carry forward expertise, exceptions and checks a new user needs. Pass the read-only default and scope limits to agents that edit files. Include Git permissions only for repository work.
 
-**Improve the first result.** Make routine or delegated choices within scope. For substantial work, follow the result to the person who relies on it. Even if checks pass, what would a skilled practitioner still change? Remove avoidable work without dropping safeguards. Test promising alternatives on the same evidence and keep the best supported result. For visual work inspect the actual output at its intended size. [Judge quality in the field](references/review.md#look-beyond-a-passing-checklist). Stop when further effort is unlikely to help. A simple edit only needs a check against the request.
+**Improve the first result.** Make routine or delegated choices within scope. Follow substantial work through to the recipient. What would a practitioner still correct? Could an earlier decision avoid the work? Compare promising alternatives with keeping what works, using the same evidence. Preserve safeguards.
+
+For visual work inspect the actual output at its intended size. [Judge quality in the field](references/review.md#look-beyond-a-passing-checklist). Stop when further effort is unlikely to help. A simple edit only needs a check against the request.
 
 **Final check.** Judge the delivered work separately from its instructions. At equal quality and safety, prefer less user effort and upkeep. For repeated work [test the criteria](references/review.md#test-the-criteria) if not already done. For a reusable skill [test it independently](references/skill-repo.md#make-checks-work-without-the-design-conversation) on fresh material without the design chat.
 

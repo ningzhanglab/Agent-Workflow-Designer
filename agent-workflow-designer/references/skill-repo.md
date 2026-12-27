@@ -27,7 +27,7 @@ Try a fresh input using only the skill and its declared resources. Withhold the 
 
 ## Where a rule goes
 
-Decide by scope; each rule lives in exactly one place:
+Give each rule one authoritative home. For example, organize guidance by scope as follows.
 
 | Applies to | Goes in |
 |---|---|
@@ -70,11 +70,11 @@ description: "Turn transcripts into meeting notes. Use when asked: Summarize thi
 
 ## When to split into several skills
 
-Split only when the AI's role and limits differ. For example, "help me understand this paper" (the AI may add explanations) and "help me edit my own article" (the AI may not add content, only make it clearer) should be two skills. A different output format alone, such as Word versus PDF, is not a reason to split.
+Consider separate skills when permissions, expertise, context size, maintenance or deployment needs differ enough to justify the extra handoffs. For example, explaining a paper may allow adding context while editing an article may require preserving every claim. Test whether one skill handles both reliably before splitting. A change of file format alone rarely warrants a new skill.
 
 ## Separate entry points for different kinds of steps
 
-When a workflow has steps that need judgment and steps that only follow an approved plan, give each kind its own short entry prompt, such as "research", "execute" and "review hard cases". Write the shared procedure once and have each entry refer to it, adding only what is specific to it. The follow-the-plan entries can then run on a lighter setup; see "Match effort to difficulty" in [workflow.md](workflow.md#make-it-efficient).
+Separate research, execution or review when doing so helps enforce permissions or improves results. Share the common procedure and test each entry point with only the material it will actually receive. See [workflow.md](workflow.md#make-it-efficient).
 
 ## Repository structure
 
@@ -104,9 +104,7 @@ Trace the most common request from the README through the files it loads to the 
 
 For a shared change or a portfolio review, follow [continuity.md](continuity.md) for ownership, change order, compatibility and recovery.
 
-- Each kind of information is owned by one repository. For example, product data is maintained only in the data repository; the website repository reads its exported version and never edits it, and reports problems back in an agreed format.
-- Each skill lives in one repository only. Where it is needed elsewhere, install or reference it; do not copy it and edit the copies separately, or they drift apart.
-- When an old version is retired, say at the top of its README where it moved, then archive it, so no one keeps editing two versions.
+Identify who maintains each source and how consumers receive updates. A shared reference, a versioned package or a generated copy may fit different access and release needs. Avoid independently editing distributed copies. Verify compatibility and migration before retiring an old entry point. Archive only with authorization.
 
 ## Keeping it lean
 

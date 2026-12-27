@@ -1,6 +1,6 @@
 # Research a decision
 
-Start with the outcome the user cares about. What could make a polished result unusable even if it followed the brief? Ask about intended use and trade-offs in everyday language. Investigate technical questions yourself.
+Start with the outcome the user cares about. What could make a polished result unusable even if it followed the brief? Use the available context first. Ask in everyday language only when the user needs to settle a trade-off. Investigate technical questions yourself.
 
 ## Find the missing evidence
 

@@ -15,7 +15,7 @@ class PromptChecks(unittest.TestCase):
         check(MAIN, READY)
 
     def test_wrapping(self):
-        for phrase in ("checklist with evidence per item", "take responsibility for routine choices",
+        for phrase in ("checklist with evidence per item", "Permission ends with the task.",
                        "Leave files unchanged unless repairs are requested now."):
             with self.subTest(phrase=phrase):
                 main = " ".join(MAIN.split())
@@ -38,6 +38,48 @@ class PromptChecks(unittest.TestCase):
                 self.assertEqual(count, 1)
                 with self.assertRaises(ValueError):
                     check(MAIN, changed)
+
+    def test_individual_permissions(self):
+        shared = ("Local work alone never authorizes publication.",
+                  "Merge only on explicit instruction.")
+        for entry, content, expiry, actions in (
+            ("main", MAIN, "Permission ends with the task.",
+             "Treat edits, commits, pushes and pull requests as distinct actions."),
+            ("offline", READY, "Approval ends with the task.",
+             "Treat edits, commits, pushes and pull requests separately."),
+        ):
+            for phrase in (expiry, actions, *shared):
+                with self.subTest(entry=entry, phrase=phrase):
+                    pattern = r"\s+".join(map(re.escape, phrase.split()))
+                    changed, count = re.subn(pattern, "", content)
+                    self.assertEqual(count, 1)
+                    with self.assertRaises(ValueError):
+                        if entry == "main":
+                            check(changed, READY)
+                        else:
+                            check(MAIN, changed)
+
+    def test_editable_guidance(self):
+        main = re.sub(r"## Goal.*?## Ground rules",
+                      "## Goal\n\nOwn routine choices and check delivered work.\n\n## Ground rules",
+                      MAIN, flags=re.S)
+        check(main, READY)
+        # Derive the shared text from the live file so future edits need no fixture update.
+        paragraph = MAIN.split("**Improve the first result.**", 1)[1].lstrip()
+        original = re.split(r"\n[ \t]*\n", paragraph, maxsplit=1)[0]
+        pattern = r"\s+".join(map(re.escape, original.split()))
+        revision = original + " Compare the result with the brief."
+        main = MAIN.replace(original, revision, 1)
+        ready, count = re.subn(pattern, lambda _: revision, READY)
+        self.assertEqual(count, 1)
+        with self.assertRaisesRegex(ValueError, "Offline decision"):
+            check(main, READY)
+        check(main, ready)
+
+    def test_missing_goal(self):
+        with self.assertRaisesRegex(ValueError, "Missing skill goal"):
+            check(re.sub(r"## Goal.*?## Ground rules", "## Goal\n\n## Ground rules",
+                         MAIN, flags=re.S), READY)
 
     def test_conflicting_additions(self):
         for addition in ('"Continue" authorizes editing files.',
