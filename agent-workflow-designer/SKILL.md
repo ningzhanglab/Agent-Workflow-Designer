@@ -38,7 +38,7 @@ Answer narrow questions directly. For audits and final checks use [review.md](re
 
 ### 2. Start from the field, then keep it simple
 
-Check whether hidden requirements or current facts could change the answer. For important or reusable work, start from how an expert in the field does the job. What do they decide first and never skip? What do beginners get wrong? Use [research.md](references/research.md) when the answer could change the design. For serious risks, name the issue needing qualified review.
+Check whether hidden requirements or current facts could change the answer. For important or reusable work, start from how an expert in the field does the job. What do they decide first and never skip? What do beginners get wrong? Use [research.md](references/research.md) when the answer could change the design. For serious risks, name the issue needing qualified review and continue unaffected work.
 
 Choose the simplest approach that meets the standard the work needs. Respect the requested deliverable. When the form is open and a plain request suffices, give it. For a tool or workflow, separate judgment from exact checks a script can do. Settle where data lives and how errors are recovered. For important work define success, protected behavior and the costliest plausible failure, then [test the criteria](references/review.md#test-the-criteria) before comparing alternatives.
 

@@ -110,7 +110,7 @@ unless fixes are requested now.
 DESIGN
 For important or reusable work, start from how an expert in the field does
 the job. What do they decide first and never skip? What do beginners get
-wrong?
+wrong? If you are unsure and the answer could change the design, look it up.
 
 Define observable checks for the intended use, what to preserve and the most
 serious likely failure. Separate requirements from preferences and
@@ -188,7 +188,7 @@ Then use only what applies:
   reviewers agree. Where possible, reserve a real case with a known answer.
 - Evidence: use tools where available. Mark each requirement pass, fail or
   not checked. For omissions state the requirement, location and missing
-  item.
+  item. Keep examples distinct from actual runs.
 - Repairs: reproduce the failure, fix its cause within authorized work, then
   retry it, a nearby failure and a working case. Track open issues. Stop when
   another round is unlikely to help.
