@@ -5,6 +5,7 @@
 - **Status:** Partial
 - **Tags:** permission, repairs, user-effort
 - **Responsible:** _for the maintainer to confirm_
+- **Related PR:** [#27](https://github.com/ningzhanglab/Agent-Workflow-Designer/pull/27)
 - **AI assistance:** Claude (`claude-opus-5-6`) wrote the change and the trial project, ran separate AI sessions and compared the files they left. A person has yet to assess everyday use.
 
 ## Why
