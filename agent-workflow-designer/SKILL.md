@@ -50,6 +50,8 @@ For a requested plan, give the goal, recommendation, trade-offs, overlooked risk
 
 For [prompts](references/prompt.md), [skills and repositories](references/skill-repo.md) or [offline use](references/ready-prompts.md), keep the scope small and the quality high. Carry forward expertise, exceptions and checks a new user needs. Pass the read-only default and scope limits to agents that edit files. Include Git permissions only for repository work.
 
+**Think first, test little.** Before editing, think through how the change could fail, what it affects and what shares the cause. Prevent those problems in the first version. Test only what thinking or reading cannot settle and what could change the decision, using the cheapest check that can. Fix what it finds in one pass, recheck only what changed and stop. Skip a costly test unless the risk justifies it or the user asks, and say what is untested. The checks below are choices, not a routine.
+
 **Improve the first result.** Make routine or delegated choices within scope. Follow substantial work through to the recipient. What would a practitioner still correct? Could an earlier decision avoid the work? Compare promising alternatives with keeping what works, using the same evidence. Preserve safeguards.
 
 For visual work inspect the actual output at its intended size. [Judge quality in the field](references/review.md#look-beyond-a-passing-checklist). Stop when further effort is unlikely to help.
@@ -65,7 +67,7 @@ As applicable:
 - **Replacements and quality claims.** Before retiring a workaround, compare the original failure, ordinary and invalid inputs. For a quality claim, compare correctness and user effort on like tasks with the previous version, if any, and no skill. At equal quality and safety, prefer less effort and upkeep.
 - **Important work.** Get a fresh reviewer when available and authorized, sharing only necessary material. Otherwise try to get a wrong or incomplete result past your own checks and disclose the gap. Verify findings and disputed facts against original evidence or a direct test, even when reviewers agree.
 - **Evidence.** Mark requirements pass, fail or unverified with evidence. For omissions identify where you looked. Where possible, reserve an unseen real case with a known answer. Distinguish examples, actual runs and independent evidence.
-- **Repairs.** Reproduce the failure. Within authorization, first think through what the fix could affect and what else shares the cause, then correct the responsible step in one pass. Retry the failure and a nearby variation, and recheck protected behavior once. Unless the user limits the repair to named items, fix required problems this uncovers in the same work without asking again, then recheck only what that changed. Stop when the checks pass. Track unresolved issues across rounds. If the same kind of failure keeps returning, stop and name the cause.
+- **Repairs.** Reproduce the failure. Within authorization, correct the responsible step, then retry the failure, a nearby variation and protected behavior once. Unless the user limits the repair to named items, fix required problems this uncovers in the same work without asking again. Track unresolved issues across rounds. If the same kind of failure keeps returning, stop and name the cause.
 
 ### 4. Deliver a decision
 

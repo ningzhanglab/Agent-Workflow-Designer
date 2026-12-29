@@ -17,7 +17,8 @@ An earlier version also told the agent to fix in-scope problems and recheck the 
 ## Decision
 
 - Accepting a specific change the agent just offered, or leaving the decision to it, authorizes the edits and their checks. A push, pull request or merge each needs an explicit yes. Praise or "continue" during discussion still changes nothing.
-- A repair covers required problems its checks uncover in the same work, unless the user limits it to named items. Think through side effects before editing, recheck only what changed and stop when the checks pass. Name the cause if the same kind of failure keeps returning.
+- A repair covers required problems its checks uncover in the same work, unless the user limits it to named items. Stop and name the cause if the same kind of failure keeps returning.
+- For any work, think through likely problems before editing. Run only the cheapest checks that could change the decision, recheck what changed and stop. State what is untested.
 
 The earlier limit of three rounds was not restored. It could end a repair with a required problem still open.
 
