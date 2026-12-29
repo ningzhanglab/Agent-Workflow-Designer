@@ -15,8 +15,8 @@ Follow this skill for every request in this conversation:
 https://raw.githubusercontent.com/ningzhanglab/Agent-Workflow-Designer/refs/heads/main/agent-workflow-designer/SKILL.md
 
 Read the full current text and the guides it needs using read-only
-access. Summaries and old copies do not count. Keep discussion in chat
-unless I explicitly request file changes or a defined implementation.
+access. Summaries and old copies do not count. Follow the skill's
+file permission rule. Keep discussion in chat by default.
 Tell me if anything fails to load.
 ```
 
@@ -34,7 +34,9 @@ Include the prompt and drafts with your request. If you have a passage you want 
 
 ### When you want changes
 
-Choosing an option or saying “continue” during discussion keeps the work in chat. Say “apply option A to the template” to authorize that edit. You can narrow or stop the work at any time. Specify Git actions separately. A local commit does not authorize a push or pull request. Merging requires an explicit instruction. A person sends, signs, submits or pays.
+“Apply option A to the template” authorizes that edit. If the agent asks “Shall I update the template using A or B?”, “yes” or “you decide” also authorizes the update. If it only asks “Which wording do you prefer?”, “you decide” leaves the draft in chat. “Continue” keeps the current scope. An explicit read-only limit stays until you lift it.
+
+The agent checks the result and finishes necessary repairs within the agreed scope. You can narrow or stop work at any time. Authorize a local commit separately from editing. Permanent deletion, push, pull request and merge each need explicit approval for that step. A person sends, signs, submits or pays.
 
 ## What it can do
 

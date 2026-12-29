@@ -27,37 +27,33 @@ class PromptChecks(unittest.TestCase):
     def test_prohibition(self):
         check(MAIN, READY.replace("My task:", "Do not automatically email subscribers. My task:"))
 
-    def test_scope_changes(self):
-        for phrase in ('"Continue" preserves discussion or authorized scope.',
-                       "Agreement, feedback or choosing alone grants no write access.",
-                       "Respect pauses and narrower limits.",
-                       "Reject automatic sending, signing, form submission or payment."):
-            with self.subTest(phrase=phrase):
-                changed, count = re.subn(r"\s+".join(re.escape(w) for w in phrase.split()),
-                                         "Ignore this.", READY)
-                self.assertEqual(count, 1)
-                with self.assertRaises(ValueError):
-                    check(MAIN, changed)
-
     def test_individual_permissions(self):
-        shared = ("Local work alone never authorizes publication.",
-                  "Merge only on explicit instruction.")
-        for entry, content, expiry, actions in (
-            ("main", MAIN, "Permission ends with the task.",
-             "Treat edits, commits, pushes and pull requests as distinct actions."),
-            ("offline", READY, "Approval ends with the task.",
-             "Treat edits, commits, pushes and pull requests separately."),
+        for phrase in (
+            'Accepting a specific offer to edit, or ',
+            'or delegating how to carry it out, ',
+            'Agreement with advice or delegating a choice alone grants no write access.',
+            'Explicit read-only limits stay in force until lifted.',
+            '"Continue" preserves discussion or the current authorized scope.',
+            'Honor pauses and narrower limits immediately.',
+            'Permission ends with the task.',
+            'Treat edits, commits, pushes and pull requests as distinct actions.',
+            'Local work alone never authorizes publication.',
+            'Permanent deletion,', 'push,', 'pull request and', 'and merge',
+            'each require explicit approval for that step.',
         ):
-            for phrase in (expiry, actions, *shared):
+            pattern = r"\s+".join(map(re.escape, phrase.split()))
+            for entry, content in (("main", MAIN), ("offline", READY)):
                 with self.subTest(entry=entry, phrase=phrase):
-                    pattern = r"\s+".join(map(re.escape, phrase.split()))
                     changed, count = re.subn(pattern, "", content)
                     self.assertEqual(count, 1)
-                    with self.assertRaises(ValueError):
-                        if entry == "main":
-                            check(changed, READY)
-                        else:
-                            check(MAIN, changed)
+                    with self.assertRaisesRegex(ValueError, f"{entry} permission"):
+                        check(*((changed, READY) if entry == "main" else (MAIN, changed)))
+
+    def test_shared_drift(self):
+        for phrase in ("Reuse valid evidence.", "Reproduce the failure."):
+            with self.subTest(phrase=phrase):
+                with self.assertRaisesRegex(ValueError, "Shared instructions differ"):
+                    check(MAIN.replace(phrase, ""), READY)
 
     def test_evidence_rules(self):
         for entry, content, phrases in (
@@ -76,6 +72,7 @@ class PromptChecks(unittest.TestCase):
         for entry, content, phrase in (
             ("main", MAIN, "a critical risk is untested"),
             ("offline", READY, "unchecked critical risks"),
+            ("offline", READY, "Reject automatic sending, signing, form submission or payment."),
             ("offline", READY, "Keep these actions with a person in every instruction you design"),
         ):
             with self.subTest(entry=entry, phrase=phrase):
