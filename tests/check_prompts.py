@@ -75,6 +75,26 @@ def check(main, ready):
             if section.count(clause) != 1:
                 raise ValueError(f"Check {entry} permission: {clause!r}")
 
+    # A redesign once dropped these without any check failing.
+    recheck = normalized.partition("**Asked to review, check or check again.**")[2].partition("### 4.")[0]
+    if "Leave files unchanged unless repairs are requested now." not in recheck:
+        raise ValueError("Rechecks must state the read-only boundary")
+    recheck = block.partition("If I ask you to review, check or check again")[2].partition("4. DELIVER")[0]
+    if "Leave files unchanged unless fixes are requested now." not in recheck:
+        raise ValueError("Offline rechecks must state the read-only boundary")
+    for entry, content, clauses in (
+        ("main", normalized, ("hidden requirements, professional standards or current facts",)),
+        ("offline", block, (
+            "hidden requirements, professional standards or current facts",
+            "preserve required historical snapshots",
+            "Capture a working case and plan recovery without losing other work.",
+            "Verify disputed facts against original evidence or a direct test",
+        )),
+    ):
+        for clause in clauses:
+            if content.count(clause) != 1:
+                raise ValueError(f"Check {entry} safeguard: {clause!r}")
+
     # Narrow tripwires for known conflicts. Paraphrases need behavioral review.
     for entry, content in (("main", normalized), ("offline", block)):
         for conflict in (

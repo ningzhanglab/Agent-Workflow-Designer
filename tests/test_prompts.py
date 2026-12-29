@@ -49,6 +49,21 @@ class PromptChecks(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, f"{entry} permission"):
                         check(*((changed, READY) if entry == "main" else (MAIN, changed)))
 
+    def test_dropped_safeguards(self):
+        for entry, content, phrase in (
+            ("main", MAIN, "professional standards"),
+            ("main", MAIN, "Leave files unchanged unless repairs are requested now."),
+            ("offline", READY, "professional standards"),
+            ("offline", READY, "historical snapshots"),
+            ("offline", READY, "Capture a working case"),
+            ("offline", READY, "Verify disputed facts"),
+        ):
+            with self.subTest(entry=entry, phrase=phrase):
+                changed, count = re.subn(r"\s+".join(map(re.escape, phrase.split())), "", content)
+                self.assertGreaterEqual(count, 1)
+                with self.assertRaises(ValueError):
+                    check(*((changed, READY) if entry == "main" else (MAIN, changed)))
+
     def test_shared_drift(self):
         for phrase in ("Reuse valid evidence.", "Reproduce the failure."):
             with self.subTest(phrase=phrase):

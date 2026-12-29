@@ -6,6 +6,16 @@ Identify what is worth changing and what should be preserved. Consider a redesig
 
 Apply ground rule 2 in SKILL.md. Before recommending a substantial change, compare it with keeping the current result. Check relevant decisions and actual outputs, especially before restoring something deliberately removed. What changed since that decision? Preserve the user's intent even when the method changes. If history is missing, say what remains uncertain. Distinguish observed failures, demonstrated opportunities and ideas still worth testing. A review can end with no changes.
 
+For a whole review, work from the list in SKILL.md step 1. Put on it at least these kinds that are easy to miss.
+
+- The material breaks a rule it teaches or sets.
+- A rewrite dropped a rule, safeguard or exception. Compare it with the previous version line by line.
+- Connected parts disagree. Follow each link or example that relies on another file to its exact target.
+- An answer or check accepts something wrong, or leaves out part of the problem.
+- The finished result differs from its source. Open it as its reader sees it and use each kind of interactive part. Reading the source alone misses this.
+
+State the kinds covered and any gaps. If a later check finds a missed kind, add it to the list and check every file for it once.
+
 For shared changes, check protected behavior and affected projects using [continuity.md](continuity.md). Apply the priorities in SKILL.md step 4 to findings and optional improvements. A recommendation to remove something is separate from permission to remove it.
 
 If the existing checklist could miss a domain requirement or a simpler proven alternative, use [research.md](research.md). Test the current output against the evidence before proposing changes.
@@ -39,6 +49,12 @@ For important or recurring work, try both directions against the intended outcom
 
 Use the evidence to refine proposed checks. Keep agreed requirements visible and report conflicts separately. Never relax a requirement to pass a draft. If a check changes, explain why and apply it to each option, including the original.
 
+## Checks for demanding work
+
+- **Replacements and quality claims.** Before retiring a workaround, compare the original failure, ordinary and invalid inputs. For a quality claim, compare correctness and user effort on like tasks with the previous version, if any, and no skill. At equal quality and safety, prefer less effort and upkeep.
+- **Important work.** Get a fresh reviewer when available and authorized, sharing only necessary material. Otherwise try to get a wrong or incomplete result past your own checks and disclose the gap. Verify findings and disputed facts against original evidence or a direct test, even when reviewers agree.
+- **Evidence.** Mark requirements pass, fail or unverified with evidence. For omissions identify where you looked. Where possible, reserve an unseen real case with a known answer. Distinguish examples, actual runs and independent evidence.
+
 ## Look beyond a passing checklist
 
 Choose a check that could change the decision. For writing, identify the specific insight a reader gains and check the evidence and voice. For visuals, inspect what someone notices first at the intended size. For research, try to disprove the decisive claim. For engineering, run the affected path with a nearby failure and a working input.
@@ -68,7 +84,7 @@ For example, if a missing field breaks an import, try a field of the wrong type 
 
 Use SKILL.md step 1 to distinguish a factual question from an audit. For an audit alone, give the step 4 readiness verdict, the main reason and all findings with evidence, effects and suggested fixes. Report coverage limits and stop.
 
-For requested edits, follow SKILL.md steps 2 through 4. For larger reviews, group findings by impact and connect the evidence to what the recipient experiences. Distinguish observed problems from untested opportunities. Compare the costs and benefits of a targeted change, a redesign or leaving things alone when the choice matters. Recommend the best supported option.
+For requested edits, follow SKILL.md steps 1 through 4. For larger reviews, group findings by impact and connect the evidence to what the recipient experiences. Distinguish observed problems from untested opportunities. Compare the costs and benefits of a targeted change, a redesign or leaving things alone when the choice matters. Recommend the best supported option.
 
 ## Take care
 

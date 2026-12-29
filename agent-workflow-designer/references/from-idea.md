@@ -8,7 +8,7 @@ Use available examples and authorized sources to infer the intended result. Chec
 
 ## Step 2: Clarify what matters
 
-Start with the expert's first decisions from SKILL.md step 2. They show which questions matter. [Learn from examples](review.md#learn-from-examples-and-feedback). Infer audience, purpose, output and frequency where possible. Ask only about unresolved choices that would change the result, following Defaults.
+Start with the expert's first decisions from SKILL.md step 1. They show which questions matter. [Learn from examples](review.md#learn-from-examples-and-feedback). Infer audience, purpose, output and frequency where possible. Ask only about unresolved choices that would change the result, following Defaults.
 
 ## Step 3: Recommend a direction
 
