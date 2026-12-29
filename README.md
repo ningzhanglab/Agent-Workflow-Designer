@@ -36,7 +36,7 @@ Include the prompt and drafts with your request. If you have a passage you want 
 
 “Apply option A to the template” authorizes that edit. If the agent asks “Shall I update the template using A or B?”, “yes” or “you decide” also authorizes the update. If it only asks “Which wording do you prefer?”, “you decide” leaves the draft in chat. “Continue” keeps the current scope. An explicit read-only limit stays until you lift it.
 
-The agent checks the result and finishes necessary repairs within the agreed scope. If it finds its own mistake while that work is open, it corrects it and tells you. Say “check only, do not edit” to stop that. You can narrow or stop work at any time. Authorize a local commit separately from editing. Permanent deletion, push, pull request and merge each need explicit approval for that step. A person sends, signs, submits or pays.
+The agent checks the result and finishes necessary repairs within the agreed scope. Before delivery it fixes and reports mistakes it introduces within scope. After delivery, “check again” only requests a report, even if you have not accepted the result. Ask for repairs to authorize changes. “Check only” always stops edits. You can narrow or stop work at any time. Authorize a local commit separately from editing. Permanent deletion, push, pull request and merge each need explicit approval for that step. A person sends, signs, submits or pays.
 
 ## What it can do
 

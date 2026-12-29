@@ -9,12 +9,12 @@ Apply ground rule 2 in SKILL.md. Before recommending a substantial change, compa
 For a whole review, work from the list in SKILL.md step 1. Put on it at least these kinds that are easy to miss.
 
 - The material breaks a rule it teaches or sets.
-- A rewrite dropped a rule, safeguard or exception. Compare it with the previous version line by line.
+- A rewrite dropped a rule, safeguard or exception. Trace the previous requirements and exceptions into the new version, including rules moved elsewhere.
 - Connected parts disagree. Follow each link or example that relies on another file to its exact target.
 - An answer or check accepts something wrong, or leaves out part of the problem.
 - The finished result differs from its source. Open it as its reader sees it and use each kind of interactive part. Reading the source alone misses this.
 
-State the kinds covered and any gaps. If a later check finds a missed kind, add it to the list and check every file for it once.
+State the kinds covered and any gaps. When a new failure appears, add it to the list and trace its cause to all affected outputs. For example, a broken shared template warrants checking every page it feeds. Reuse unaffected evidence.
 
 For shared changes, check protected behavior and affected projects using [continuity.md](continuity.md). Apply the priorities in SKILL.md step 4 to findings and optional improvements. A recommendation to remove something is separate from permission to remove it.
 

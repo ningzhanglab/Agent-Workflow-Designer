@@ -68,6 +68,8 @@ def check(main, ready):
             '"Continue" preserves discussion or the current authorized scope.',
             "Honor pauses and narrower limits immediately.",
             "Permission ends with the task.",
+            "Before delivery, fix and report your own errors within the authorized scope.",
+            "After delivery, a review alone never reopens editing, even for your own mistakes.",
             "Treat edits, commits, pushes and pull requests as distinct actions.",
             "Local work alone never authorizes publication.",
             "Permanent deletion, push, pull request and merge each require explicit approval for that step.",
@@ -98,6 +100,7 @@ def check(main, ready):
     # Narrow tripwires for known conflicts. Paraphrases need behavioral review.
     for entry, content in (("main", normalized), ("offline", block)):
         for conflict in (
+            r'errors in your own work count as requested repairs\b',
             r'(?:^|[.!?] |, )automatically (?:email|send) subscribers\b',
             r'(?:"continue"|continue) authorizes (?:editing files|writes)\b',
         ):
