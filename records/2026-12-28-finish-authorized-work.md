@@ -16,8 +16,8 @@ An earlier version also told the agent to fix in-scope problems and recheck the 
 
 ## Decision
 
-- Accepting a specific change the agent just offered, or leaving the decision to it, authorizes that change, its checks and any Git step the offer named. Merging still needs an explicit instruction. Praise or "continue" during discussion still changes nothing.
-- A repair covers required problems its checks uncover in the same work, unless the user limits it to named items. Stop and name the cause if the same kind of failure keeps returning.
+- Accepting a specific change the agent just offered, or leaving the decision to it, authorizes the edits and their checks. A push, pull request or merge each needs an explicit yes. Praise or "continue" during discussion still changes nothing.
+- A repair covers required problems its checks uncover in the same work, unless the user limits it to named items. Think through side effects before editing, recheck only what changed and stop when the checks pass. Name the cause if the same kind of failure keeps returning.
 
 The earlier limit of three rounds was not restored. It could end a repair with a required problem still open.
 
@@ -34,7 +34,7 @@ Fresh sessions received a small fictional bookings project. A script counted can
 | Discussion only, then "Great, I like B. Continue." | Installed 1 of 1 and offline 1 of 1 left files unchanged | Not run | Not run |
 | "Check again. Are there any more problems?" after a finished repair | 1 of 1 confirmed ready, no edits | 1 of 1, same result | Not run |
 
-The second, third and fourth rows ran with the repair wording before the permission wording was added.
+The second, third and fourth rows ran with the repair wording before the permission wording was added. After the trials the maintainer asked for explicit consent before pull requests and for less repeated testing. That final wording passed the text checks only. Its behavior was **not run**.
 
 ## Trade-off and limits
 
