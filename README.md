@@ -34,7 +34,7 @@ Include the prompt and drafts with your request. If you have a passage you want 
 
 ### When you want changes
 
-Choosing an option or saying “continue” during discussion keeps the work in chat. Say “apply option A to the template” to authorize that edit. If the agent offers a specific change, a yes or “you decide” is enough. It then finishes the change, checks it and fixes related errors it finds. Say “only fix this” to keep it to one item. You can narrow or stop the work at any time. A push, pull request or merge each needs your explicit yes. A person sends, signs, submits or pays.
+Choosing an option or saying “continue” during discussion keeps the work in chat. Say “apply option A to the template” to authorize that edit. If the agent offers a specific change, a yes or “you decide” is enough. It then finishes the change, checks it and fixes related errors it finds. Say “only fix this” to keep it to one item. You can narrow or stop the work at any time. Permanent deletion, a push, a pull request and a merge each need your explicit yes. A person sends, signs, submits or pays.
 
 ## What it can do
 
