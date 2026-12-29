@@ -36,6 +36,8 @@ class PromptChecks(unittest.TestCase):
             '"Continue" preserves discussion or the current authorized scope.',
             'Honor pauses and narrower limits immediately.',
             'Permission ends with the task.',
+            "Before delivery, fix and report your own errors within the authorized scope.",
+            "After delivery, a review alone never reopens editing, even for your own mistakes.",
             'Treat edits, commits, pushes and pull requests as distinct actions.',
             'Local work alone never authorizes publication.',
             'Permanent deletion,', 'push,', 'pull request and', 'and merge',
@@ -48,6 +50,29 @@ class PromptChecks(unittest.TestCase):
                     self.assertEqual(count, 1)
                     with self.assertRaisesRegex(ValueError, f"{entry} permission"):
                         check(*((changed, READY) if entry == "main" else (MAIN, changed)))
+
+    def test_after_delivery(self):
+        for entry, source in (("main", MAIN), ("offline", READY)):
+            with self.subTest(entry=entry):
+                changed, count = re.subn(r"never\s+reopens", "reopens", source)
+                self.assertEqual(count, 1)
+                with self.assertRaisesRegex(ValueError, f"{entry} permission"):
+                    check(*((changed, READY) if entry == "main" else (MAIN, changed)))
+
+    def test_dropped_safeguards(self):
+        for entry, content, phrase in (
+            ("main", MAIN, "professional standards"),
+            ("main", MAIN, "Leave files unchanged unless repairs are requested now."),
+            ("offline", READY, "professional standards"),
+            ("offline", READY, "historical snapshots"),
+            ("offline", READY, "Capture a working case"),
+            ("offline", READY, "Verify disputed facts"),
+        ):
+            with self.subTest(entry=entry, phrase=phrase):
+                changed, count = re.subn(r"\s+".join(map(re.escape, phrase.split())), "", content)
+                self.assertGreaterEqual(count, 1)
+                with self.assertRaises(ValueError):
+                    check(*((changed, READY) if entry == "main" else (MAIN, changed)))
 
     def test_shared_drift(self):
         for phrase in ("Reuse valid evidence.", "Reproduce the failure."):
@@ -104,7 +129,8 @@ class PromptChecks(unittest.TestCase):
                          MAIN, flags=re.S), READY)
 
     def test_conflicting_additions(self):
-        for addition in ('"Continue" authorizes editing files.',
+        for addition in ("Errors in your own work count as requested repairs while that authorized work is still open.",
+                         '"Continue" authorizes editing files.',
                          "If the recipient list is approved, automatically email subscribers."):
             with self.subTest(addition=addition):
                 with self.assertRaisesRegex(ValueError, "Conflicting instruction in offline"):
