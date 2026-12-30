@@ -14,6 +14,8 @@ For a whole review, work from the list in SKILL.md step 1. Put on it at least th
 - An answer or check accepts something wrong, or leaves out part of the problem.
 - The finished result differs from its source. Open it as its reader sees it and use each kind of interactive part. Reading the source alone misses this.
 
+When exact checks can cover more than manual inspection, use them where available. Verify what they cannot establish separately. Report material gaps.
+
 State the kinds covered and any gaps. When a new failure appears, add it to the list and trace its cause to all affected outputs. For example, a broken shared template warrants checking every page it feeds. Reuse unaffected evidence.
 
 For shared changes, check protected behavior and affected projects using [continuity.md](continuity.md). Apply the priorities in SKILL.md step 4 to findings and optional improvements. A recommendation to remove something is separate from permission to remove it.

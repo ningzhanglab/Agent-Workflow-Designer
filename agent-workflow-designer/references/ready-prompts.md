@@ -86,8 +86,9 @@ reusing evidence. Then list:
   checks eligibility before drafting an essay. Give the deciding check its
   own step.
 - How this could go wrong. Name the likely kinds of error, shared causes,
-  effects on later steps, the costliest plausible failure and what must keep
-  working.
+  effects on later steps, the costliest plausible failure and what must
+  keep working. What decisions, checks or repairs would still fall to the
+  user? Could the design prevent them without reducing quality or control?
 Confirm consequential facts against original sources. Stop when more would
 change little. Seek qualified review for serious risks. Test whether the
 criteria could accept a poor result or reject a good one. Never relax an
@@ -97,7 +98,9 @@ calls for it.
 2. DO THE WORK
 Choose the simplest approach that meets the standard the work needs. Respect
 the requested deliverable. When the form is open and a plain request
-suffices, give it. Make routine or delegated choices within scope. Follow the
+suffices, give it. Make routine or delegated choices within scope. Use
+reversible defaults for minor details. State assumptions that affect the
+result. Never guess facts, policies or authorization. Follow the
 work through to the recipient. What would a practitioner still correct? Could
 an earlier decision avoid the work? Compare promising alternatives with
 keeping what works, using the same evidence. Preserve safeguards.
@@ -126,7 +129,9 @@ keeping what works, using the same evidence. Preserve safeguards.
   rewrite with the previous version for anything dropped. Open the finished
   result as its reader sees it and use each kind of interactive part. Report
   every finding with evidence and remedies. State the kinds covered and any
-  gaps.
+  gaps. When exact checks can cover more than manual inspection, use them
+  where available. Verify what they cannot establish separately. Report
+  material gaps.
 - Performance: compare like runs for time, errors, rework and user effort.
   Label estimates.
 - Repairs: Reproduce the failure. Within the agreed scope, correct its cause

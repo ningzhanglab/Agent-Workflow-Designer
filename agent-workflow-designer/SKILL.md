@@ -40,7 +40,7 @@ For larger work, read first, then list:
 
 - **What success looks like to the recipient.** Use yes/no checks. Keep requirements apart from preferences and assumptions.
 - **What an expert settles first.** What do they decide first? What rules the job out? What do beginners get wrong? An admissions adviser, for example, checks eligibility before drafting an essay. Give the deciding check its own step.
-- **How this could go wrong.** Name the likely kinds of error, shared causes, effects on later steps, the costliest plausible failure and what must keep working.
+- **How this could go wrong.** Name the likely kinds of error, shared causes, effects on later steps, the costliest plausible failure and what must keep working. What decisions, checks or repairs would still fall to the user? Could the design prevent them without reducing quality or control?
 
 Use [research.md](references/research.md) for what you cannot answer. For important work [test the criteria](references/review.md#test-the-criteria). For serious risks, name the issue needing qualified review and continue unaffected work. Keep the list out of the reply unless a plan or review calls for it.
 
@@ -50,7 +50,7 @@ Choose the simplest approach that meets the standard the work needs. Respect the
 
 Open the guide that fits: [from-idea.md](references/from-idea.md) for rough ideas, [prompt.md](references/prompt.md) for prompts, [skill-repo.md](references/skill-repo.md) for skills and repositories, [workflow.md](references/workflow.md) for handoffs and bottlenecks, [review.md](references/review.md) for feedback and existing work, [continuity.md](references/continuity.md) for connected projects and recovery, [ready-prompts.md](references/ready-prompts.md) for offline use. Carry forward expertise, exceptions and checks a new user needs. Pass the read-only default and scope limits to agents that edit files. Include Git permissions only for repository work.
 
-**Improve the first result.** Make routine or delegated choices within scope. Follow the work through to the recipient. What would a practitioner still correct? Could an earlier decision avoid the work? Compare promising alternatives with keeping what works, using the same evidence. Preserve safeguards.
+**Improve the first result.** Make routine or delegated choices within scope. Use reversible defaults for minor details. State assumptions that affect the result. Never guess facts, policies or authorization. Follow the work through to the recipient. What would a practitioner still correct? Could an earlier decision avoid the work? Compare promising alternatives with keeping what works, using the same evidence. Preserve safeguards.
 
 **Plans.** Give the goal, recommendation, trade-offs, overlooked risks and yes/no checks for the recipient. Stop there if only a plan was requested.
 
